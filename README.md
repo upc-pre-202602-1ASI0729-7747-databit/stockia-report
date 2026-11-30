@@ -5,7 +5,7 @@ Universidad Peruana de Ciencias Aplicadas
 Facultad de Ingeniería
 Carrera de Ingeniería de Software
 
-**1ASI0729** 
+**1ASI0729**
 
 **Desarrollo de Aplicaciones Open Source**
 
@@ -160,6 +160,35 @@ Proyecto:
     <br>
     </td>
   </tr>
+  <tr>
+    <td style="text-align: center;">
+    Cuarta Entrega (TB2)
+    </td>
+    <td style="text-align: center;">
+    30/11/2026
+    </td>
+    <td>
+      Gallardo Morales,Carla Alejandra
+      <br>
+      <p></p>
+      Huaman Oscco, Aldo Jesus
+      <br>
+      <p></p>
+      Miranda Cordova, Jesus Angel Yvan
+      <br>
+      <p></p>
+      Ortiz Laura, Leyla Alisson
+      <br>
+      <p></p>
+      Toro Turpo, Ronal
+    </td>
+    <td style="text-align: justify;">
+    Corrección del reporte AV2<br>
+    Corrección de formato: portada, registros, Student Outcome<br>
+    Capítulo V: Product Implementation, Validation & Deployment (Sprint 4)<br>
+    Conclusiones y Anexos finales
+    </td>
+  </tr>
   </table>
 
  ---
@@ -230,6 +259,9 @@ del ABET – EAC - Student Outcome 3.
             <br>
             <u>AV2</u><br>
             Durante la entrega del AV2 realicé la elaboracioón del backend de mi bounded context Suscription, además que se realiza la mejora continua del TB1, desarrollando mejoras en nuestra webapp y website. Me comuniqué de manera efectiva con la ayuda de la eleboración de los videos y entrevistas de validación y apartir de ellas realizar la mejora continua de la webapp.
+            <br>
+            <u>TB2</u><br>
+            ...
             <br><br>            
             <b>Huaman Oscco, Aldo Jesus</b><br>
             <u>AV1</u><br>
@@ -240,6 +272,9 @@ del ABET – EAC - Student Outcome 3.
             <br>
             <u>AV2</u><br>
             Durante esta entrega expuse el bounded context de ML & Recommendations y el despliegue de la solución, explicando el pronóstico de demanda y las recomendaciones de compra en términos de beneficios para el restaurante ante audiencias no técnicas, y detallando la arquitectura por capas, la integración con el servicio de clima Open-Meteo y el despliegue en Render, Vercel y AWS ante audiencias técnicas. Asimismo, realicé y presenté una entrevista de validación, comunicando de forma clara a la entrevistada el objetivo de la sesión y las tareas a realizar sin inducir sus respuestas.
+            <br>
+            <u>TB2</u><br>
+            ...
             <br><br> 
             <b>Miranda Cordova, Jesus Angel Yvan</b><br>
             <u>AV1</u><br>
@@ -250,6 +285,9 @@ del ABET – EAC - Student Outcome 3.
             <br>
             <u>AV2</u><br>
             Durante esta entrega expuse el diseño y la ejecución de la entrevista de validación junto con su respectivo análisis, adaptando la comunicación para que los hallazgos fueran comprensibles tanto para perfiles técnicos como comerciales. Asimismo, presenté las mejoras y el desarrollo técnico implementado en los módulos del backend y frontend (Stock Management y Recipes Management), explicando la integración funcional de los componentes y respaldando la exposición con evidencias de ejecución y código para validar el cumplimiento de los objetivos del sprint.
+            <br>
+            <u>TB2</u><br>
+            ...
             <br><br> 
             <b>Ortiz Laura, Leyla Alisson</b><br>
             <u>AV1</u><br>
@@ -260,16 +298,22 @@ del ABET – EAC - Student Outcome 3.
             <br>
             <u>AV2</u><br>
             Durante esta entrega presenté los avances relacionados con los bounded contexts de Notifications & Messaging, Analytics y Dashboard, explicando su funcionamiento e integración dentro de la arquitectura del sistema de manera comprensible para audiencias técnicas y no técnicas. Asimismo, expuse las mejoras realizadas en la nueva versión de la Web Application Frontend y compartí los resultados obtenidos en las entrevistas de validación, adaptando el nivel de detalle de la comunicación según la audiencia para facilitar la comprensión de los hallazgos y decisiones tomadas.
+            <br>
+            <u>TB2</u><br>
+            Durante esta entrega comuniqué al equipo los avances relacionados con la implementación de nuevas funcionalidades en la Platform API, incluyendo la gestión de planes y pagos, recomendaciones basadas en clima, predicciones de demanda por períodos y métricas de ganancias para el dashboard. Asimismo, expliqué la integración de estos cambios con la Web Application y participé en la validación de los resultados obtenidos, adaptando el nivel de detalle técnico según la audiencia para facilitar la comprensión de las decisiones tomadas.
             <br><br> 
             <b>Toro Turpo, Ronal</b><br>
             <u>AV1</u><br>
             Presenté la descripción de la startup, los antecedentes y segmentos empleando un lenguaje accesible para audiencias no técnicas. Al exponer el EventStorming y los diagramas C4 y UML, adaptó el nivel técnico del discurso a la audiencia evaluadora, utilizando diagramas como apoyo audiovisual para validar la comprensión de la arquitectura. También explicó el diseño de base de datos enfocando cada explicación hacia el objetivo específico del artefacto expuesto.
-            <br>           
+            <br>
             <u>TB1</u><br>
             Realicé las correcciones realizadas en el proceso de Lean UX, segmentos objetivos y arquitectura, según las observaciones. Esto ayuda a que el lector tenga una mejor idea de los usuarios; además, el Lean UX Canvas ayuda a validar el dominio del negocio.
             <br>
             <u>AV2</u><br>
             En esta entrega expuse los avances de los módulos de registro de restaurante y de autenticación y equipo, explicando cómo el usuario crea su cuenta, inicia sesión, recupera su contraseña y administra los roles de su equipo, adaptando el nivel de detalle para audiencias técnicas y no técnicas y apoyándome en la aplicación en ejecución.
+            <br>
+            <u>TB2</u><br>
+            ...
             <br><br>
         </td>
         <td>
@@ -280,6 +324,9 @@ del ABET – EAC - Student Outcome 3.
             <br>
             <u>AV2</u><br>
             Durante el AV2, el equipo adaptó su comunicación a dos audiencias distintas: con los usuarios del segmento objetivo, en las entrevistas de validación, utilizó un lenguaje cotidiano y tareas basadas en sus objetivos, sin términos técnicos; con los evaluadores, explicó la arquitectura del RESTful API, sus bounded contexts y el despliegue de la solución con el nivel técnico adecuado. Además, los videos About-the-Product y About-the-Team permitieron comunicar la propuesta de valor y el proceso de trabajo a visitantes del Landing Page sin perfil técnico.
+            <br>
+            <u>TB2</u><br>
+            ...
             <br><br>
         </td>
     </tr>
@@ -289,12 +336,15 @@ del ABET – EAC - Student Outcome 3.
             <b>Gallardo Morales, Carla Alejandra</b><br>
             <u>AV1</u><br>
             Redacté el Ubiquitous Language y las Style Guidelines con un lenguaje claro y centrado en la experiencia del usuario, verificando que la redacción fuera coherente con el público objetivo del informe. Documentó la Information Architecture y los prototipos con descripciones escritas que complementaban los diagramas visuales, permitiendo que lectores con diferentes perfiles comprendieran la lógica de navegación y diseño de la aplicación.
-            <br>           
+            <br>
             <u>TB1</u><br>
             Redacté las correcciones del AV1 en el informe, principalmente las referidas a los diseños UX/UI, con un lenguaje claro y estructurado, asegurando que los ajustes fueran comprensibles para lectores con distintos perfiles. Documenté mediante commits el desarrollo del frontend de la aplicación web con descripciones precisas, garantizando trazabilidad entre los diseños corregidos y las vistas implementadas. Mi redacción permitió mantener coherencia entre la documentación del informe y el estado funcional del producto.
             <br>
             <u>AV2</u><br>
             Para el desarrollo de esta competencia lo apliqué mediante la redacción del informe, asimismo de las entrevistas de validación hice un resumen apropiado y que validé las necesidades del usuario. También producí el video about the team y about the product con las características principales de nuestro proyecto. Finalmente documenté la información necesario para cada video.
+            <br>
+            <u>TB2</u><br>
+            ...
             <br><br>
             <b>Huaman Oscco, Aldo Jesus</b><br>
             <u>AV1</u><br>
@@ -305,6 +355,9 @@ del ABET – EAC - Student Outcome 3.
             <br>
             <u>AV2</u><br>
             En esta entrega documenté la implementación del bounded context de ML & Recommendations (US18), la estructura base del proyecto (TS11) y los perfiles de persistencia (TS13), y registré la entrevista de validación que realicé con su resumen descriptivo. Además, redacté guías de despliegue y de flujo de trabajo con GitFlow y Conventional Commits, con rutas y comandos paso a paso, para que los integrantes del equipo pudieran integrar sus ramas y desplegar la solución de forma autónoma.
+            <br>
+            <u>TB2</u><br>
+            ...
             <br><br>
             <b>Miranda Cordova, Jesus Angel Yvan</b><br>
             <u>AV1</u><br>
@@ -315,6 +368,9 @@ del ABET – EAC - Student Outcome 3.
             <br>
             <u>AV2</u><br>
             En esta entrega documenté la realización y el análisis de la entrevista de validación, elaboré el apartado de diseño de entrevistas y participé en la actualización y corrección integral del informe para asegurar su consistencia narrativa. Además, registré formalmente los avances técnicos y la lógica desarrollada en el backend y el frontend para los módulos de Stock Management y Recipes Management, empleando una redacción clara y estructurada que garantizó la trazabilidad entre la documentación escrita y la implementación funcional del sistema.
+            <br>
+            <u>TB2</u><br>
+            ...
             <br><br>
             <b>Ortiz Laura, Leyla Alisson</b><br>
             <u>AV1</u><br>
@@ -325,6 +381,9 @@ del ABET – EAC - Student Outcome 3.
             <br>
             <u>AV2</u><br>
             Durante esta entrega documenté las entrevistas de validación realizadas, redacté el Sprint 3 y participé en la actualización y corrección de distintas secciones del informe para mejorar su claridad y consistencia. Además, registré los avances relacionados con los bounded contexts de Notifications & Messaging, Analytics, Dashboard y la nueva versión de la Web Application Frontend, utilizando un lenguaje claro y estructurado que permitió comunicar adecuadamente los aspectos técnicos y funcionales del proyecto a distintos tipos de lectores.
+            <br>
+            <u>TB2</u><br>
+            Durante esta entrega participé en el refinamiento del informe mediante la corrección y mejora de distintas secciones, asegurando mayor claridad, coherencia y consistencia en la documentación. Además, redacté el Sprint 4 describiendo los resultados alcanzados tras la implementación de funcionalidades relacionadas con Notifications & Messaging, Analytics & Dashboard, predicción de demanda, recomendaciones inteligentes y gestión de planes de suscripción, utilizando un lenguaje adecuado tanto para lectores técnicos como no técnicos.
             <br><br>
             <b>Toro Turpo, Ronal</b><br>
             <u>AV1</u><br>
@@ -335,6 +394,9 @@ del ABET – EAC - Student Outcome 3.
             <br>
             <u>AV2</u><br>
             En esta entrega documenté los módulos de registro de restaurante y de autenticación y equipo, describiendo sus funcionalidades principales y sus reglas de negocio, y registré los avances mediante commits descriptivos, asegurando que la documentación fuera comprensible para distintos perfiles de lector.
+            <br>
+            <u>TB2</u><br>
+            ...
             <br><br>
         </td>
         <td>
@@ -345,6 +407,9 @@ del ABET – EAC - Student Outcome 3.
             <br>
             <u>AV2</u><br>
             En la documentación del AV2, el equipo registró el Sprint 3 con evidencias verificables (commits, Pull Requests, capturas de Swagger y del despliegue), documentó el RESTful API con OpenAPI para que otros desarrolladores puedan consumirlo, y redactó las entrevistas de validación y la evaluación heurística con un lenguaje descriptivo y orientado a la mejora del producto. Las conclusiones y recomendaciones se actualizaron contrastando los supuestos del Lean UX con los resultados obtenidos de los usuarios.
+            <br>
+            <u>TB2</u><br>
+            ...
             <br><br>
         </td>
     </tr>
