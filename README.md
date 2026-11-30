@@ -5,7 +5,7 @@ Universidad Peruana de Ciencias Aplicadas
 Facultad de Ingeniería
 Carrera de Ingeniería de Software
 
-**1ASI0729** 
+**1ASI0729**
 
 **Desarrollo de Aplicaciones Open Source**
 
@@ -158,6 +158,35 @@ Proyecto:
     <br>
       Validation Interviews
     <br>
+    </td>
+  </tr>
+  <tr>
+    <td style="text-align: center;">
+    Cuarta Entrega (TB2)
+    </td>
+    <td style="text-align: center;">
+    30/11/2026
+    </td>
+    <td>
+      Gallardo Morales,Carla Alejandra
+      <br>
+      <p></p>
+      Huaman Oscco, Aldo Jesus
+      <br>
+      <p></p>
+      Miranda Cordova, Jesus Angel Yvan
+      <br>
+      <p></p>
+      Ortiz Laura, Leyla Alisson
+      <br>
+      <p></p>
+      Toro Turpo, Ronal
+    </td>
+    <td style="text-align: justify;">
+    Corrección del reporte AV2<br>
+    Corrección de formato: portada, registros, Student Outcome<br>
+    Capítulo V: Product Implementation, Validation & Deployment (Sprint 4)<br>
+    Conclusiones y Anexos finales
     </td>
   </tr>
   </table>
