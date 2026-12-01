@@ -5457,6 +5457,255 @@ En el Sprint 3 el equipo trabajó por Bounded Context: cada integrante implement
 
 <p align="center"><img alt="Contributors webapp" src="assets/img/chapter-05/s3-contributors-webapp.png" width="800" /><br/><i>Artefacto: contribuciones en stockia-webapp</i></p>
 
+## 5.2.4. Sprint 4
+
+El Sprint 4 se dedicó a convertir StockIA en un producto que un restaurante puede contratar y pagar, y a darle al administrador información de negocio más útil, a partir de lo aprendido en las entrevistas de validación (5.3). Se reemplazó el checkout simulado por **Stripe Checkout en modo de prueba** (US22), se aplicaron los **límites de cada plan** publicados en la Landing Page (US19), se agregaron las **ganancias por día, semana y mes** con el precio de venta de cada plato (US23), las **recomendaciones de preparación según el clima del día** (US24) y el **pronóstico de demanda para hoy, la semana o el mes** (US25), y se **conectó la Landing Page con la Web Application** (TS18). Los cambios se publicaron como la **versión 1.1.0** del RESTful API y de la Web Application (TS19). Cada integrante trabajó con ramas `feature/*` o `fix/*` y Pull Requests hacia `develop`, y todo llegó a `main` solo desde `develop` (GitFlow).
+
+**Alcance y exclusiones.** La importación de ventas desde el punto de venta (US20), el envío real de alertas críticas por correo con SendGrid (US21) y las correcciones de la evaluación heurística (TS15, TS16 y TS17) quedan priorizadas en el Product Backlog para el siguiente Sprint. Stripe funciona en **modo de prueba**: no se mueve dinero real y el API nunca recibe el número de la tarjeta. El clima sigue viniendo de un servicio real de terceros (Open-Meteo).
+
+#### 5.2.4.1. Sprint Planning 4
+
+| **Sprint #** | Sprint 4 |
+| :--- | :--- |
+| **Sprint Planning Background** | |
+| **Date** | 16/11/2026 |
+| **Time** | 11:00 am |
+| **Location** | Google Meet (virtual) |
+| **Prepared By** | Huaman Oscco, Aldo Jesus (Jesusho22) |
+| **Attendees (to planning meeting)** | Gallardo Morales, Carla Alejandra / Huaman Oscco, Aldo Jesus / Miranda Cordova, Jesus Angel Yvan / Ortiz Laura, Leyla Alisson / Toro Turpo, Ronal |
+| **Sprint 3 Review Summary** | Se presentó la versión 1.0.0 del RESTful API de StockIA en Spring Boot, con los ocho Bounded Contexts, persistencia en MySQL (AWS RDS), autenticación JWT, documentación OpenAPI y despliegue con Docker en Render, consumido por la Web Application en Vercel. Se completaron 46 de los 50 Story Points comprometidos; quedaron en proceso T-TS12-2 (anotar los controladores con OpenAPI) y T-US19-1 (protección de los datos de pago). Las entrevistas de validación y la evaluación heurística (5.3) mostraron que los administradores quieren saber cuánto gana su restaurante y qué preparar cada día, y que el pago de la suscripción y los límites de cada plan debían ser reales para que la oferta de la Landing Page tenga sentido. |
+| **Sprint 3 Retrospective Summary** | Funcionó: el trabajo por Bounded Context con una rama y un Pull Request por contexto, la integración continua con GitHub Actions y la prueba de humo contra MySQL. A mejorar: (1) dos contextos del API se integraron en `develop` sin Pull Request, por lo que todo cambio entra por PR; (2) la Web Application y el API se probaron juntos recién al final, por lo que la prueba de punta a punta del CI se corre contra el API de `main` en cada PR de la Web Application; y (3) el paso a `main` se hizo al cierre del Sprint, por lo que se agrega un CHANGELOG y una versión por publicación. |
+| **Sprint Goal & User Stories** | |
+| **Sprint 4 Goal** | **Contexto:** Con el RESTful API y la Web Application en producción, el equipo convierte StockIA en un producto que el restaurante puede contratar, pagar y usar para decidir: cuánto gana, qué preparar hoy según el clima y cuánto vender en la semana o el mes.<br><br>**Sprint Goal:**<br>*"Our focus is on turning StockIA into a product a restaurant can subscribe to and pay for, and on giving administrators clearer business information: real card payments with Stripe, limits per plan, earnings per period, preparation recommendations based on today's weather and a demand forecast for today, the week or the month, with the Landing Page connected to the Web Application. We believe it delivers to restaurant administrators a plan they can choose and pay online that defines what they can use, a clear view of how much they earn, and a daily guide of what to prepare. This will be confirmed when, in the deployed application, an administrator chooses a plan from the Landing Page, pays it in Stripe test mode, sees the earnings of the day, the week and the month, and generates the forecast for the chosen period together with today's weather recommendations."* |
+| **Sprint 4 Velocity** | 46 Story Points (completados en el Sprint 3). |
+| **Sum of Story Points** | 28 Story Points comprometidos en 9 ítems (5 US y 4 TS) |
+
+El compromiso del Sprint 4 (28 SP) es la suma de los Story Points que el Product Backlog (sección 3.3) asigna a los 9 ítems del Sprint: US22, US23, US24, US25 y US19 (que se completa con los límites por plan y la protección de los datos de pago), TS10 (verificación de la Web Application contra el API real), TS12 (que continúa con T-TS12-2), TS18 y TS19. El compromiso es menor que la velocidad porque en este Sprint el equipo también realizó las entrevistas de validación, la evaluación heurística, los videos *About the Product* y *About the Team* y la documentación del informe. Se mantiene la disponibilidad de 45 horas por integrante: las 57.5 horas planificadas en el Sprint Backlog equivalen al 26 % de la capacidad (225 horas).
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+En esta sección se presenta la **Leadership-and-Collaboration Matrix (LACX)** del Sprint 4. Los aspectos corresponden a los Bounded Contexts que cambiaron en este Sprint, a las dos aplicaciones de frontend y a los aspectos transversales de pagos, documentación y despliegue.
+
+| Team Member | GitHub Username | Subscription & Payments (Stripe y límites por plan) | ML & Recommendations (periodo y clima) | Analytics & Dashboard (ganancias) | Recipes Management (precio de venta) | Web Application | Landing Page | Seguridad de los datos de pago | OpenAPI y videos | Integración, pruebas y despliegue |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Ortiz Laura, Leyla Alisson | Leylaa-O | L | L | L | L | C | C | C | C | C |
+| Toro Turpo, Ronal | Ronal345 | C | C | C | C | C | C | L | C | C |
+| Huaman Oscco, Aldo Jesus | Jesusho22 | C | C | C | C | C | L | C | C | L |
+| Miranda Cordova, Jesus Angel Yvan | Jesus-Miranda-678 | C | C | C | C | L | C | C | C | C |
+| Gallardo Morales, Carla Alejandra | Carlsss28 | C | C | C | C | C | C | C | L | C |
+
+> **Leyenda:** **L:** Líder del aspecto · **C:** Colaborador
+
+#### 5.2.4.3. Sprint Backlog 4
+
+**Periodo:** 16/11/2026 – 03/12/2026
+
+**Objetivo del Sprint:** Cobrar los planes con Stripe Checkout en modo de prueba y aplicar sus límites de usuarios, insumos e inteligencia artificial; mostrar las ganancias del restaurante por día, semana y mes; recomendar qué preparar según el clima de hoy; pronosticar la demanda de hoy, la semana o el mes; conectar la Landing Page con la Web Application, y publicar la versión 1.1.0 del RESTful API y de la Web Application.
+
+| **User Story Id** | **Título de la Historia** | **Task Id** | **Título de la Tarea** | **Descripción de la Tarea** | **Est. (Hrs)** | **Asignado** | **Status** |
+| :--- | :--- | :--- | :--- | :--- | :---: | :--- | :---: |
+| **US22** | Pagar la suscripción con tarjeta mediante Stripe | T-US22-1 | Integrar Stripe Checkout en modo de prueba | Crear el puerto `PaymentGateway`, `StripePaymentGateway` con la API REST de Stripe (Checkout Session de un mes del plan en soles, clave `sk_test_` solo en Render) y `SimulatedPaymentGateway` para desarrollo local y pruebas (`STOCKIA_PAYMENTS_PROVIDER`). | 4 | Leyla | Done |
+|  |  | T-US22-2 | Confirmar el pago consultando la sesión de Stripe | Crear `POST /api/v1/subscriptions/stripe-checkout/{sessionId}/confirmation`, que consulta la Checkout Session en Stripe, verifica `payment_status = paid` y que la sesión sea del restaurante del token, y recién entonces activa el plan por 30 días. | 3 | Leyla | Done |
+|  |  | T-US22-3 | Manejar el pago cancelado o no confirmado | Responder `CheckoutRequired` (409), `CheckoutNotPaid` (402) y `PaymentProviderUnavailable` (502) en inglés y español, y volver a la Web Application con `checkout=cancelled` sin cambiar el plan. | 2 | Leyla | Done |
+|  |  | T-US22-4 | Redirigir al checkout desde la Web Application | Botón **Pagar con Stripe** en Settings → Plans: pide la sesión al API, redirige a la página de pago de Stripe y, al volver con `checkout=success&session_id=…`, confirma el pago y muestra el plan activo. | 3 | Jesús | Done |
+| **US19** | Elegir o cambiar el plan de suscripción | T-US19-1 | Proteger los datos de pago | Verificar que con Stripe Checkout la plataforma no recibe ni almacena números de tarjeta: el pago se hace en la página de Stripe y StockIA guarda solo el método de pago y la referencia de la sesión. | 1.5 | Ronal | Done |
+|  |  | T-US19-8 | Limitar usuarios, insumos e inteligencia artificial según el plan | Crear `PlanLimits` (Esencial: 1 usuario, 50 insumos, sin IA; Profesional: 5 usuarios, insumos ilimitados e IA; IoT Completo: ilimitado), exponerlo a los demás contextos con la fachada ACL y verificarlo en IAM (`409 PlanLimitReached`), Stock Management (`409 PlanLimitReached`) y ML & Recommendations (`403 PlanUpgradeRequired`); exponer `GET /api/v1/subscriptions/current/limits`. | 4 | Leyla | Done |
+|  |  | T-US19-9 | Mostrar los límites del plan y el plan elegido en la Landing Page | Mostrar los avisos de límite en Roles & permissions, Inventory y Demand forecast, y abrir Settings → Plans con el plan elegido en la Landing Page marcado al registrarse con `/auth/sign-up?plan=…`. | 3 | Jesús | Done |
+| **US23** | Consultar las ganancias del restaurante por día, semana y mes | T-US23-1 | Registrar el precio de venta de cada plato | Agregar `salePrice` al aggregate `Recipe` (columna `sale_price`), a sus comandos y a los endpoints de `/api/v1/recipes`, y exponer las ventas por día y plato en la fachada ACL de Recipes Management. | 2.5 | Leyla | Done |
+|  |  | T-US23-2 | Calcular las ganancias por periodo | Crear el Earnings Calculator (ventas a precio de carta, costo de insumos, ganancia bruta, margen, comparación con el periodo anterior, ganancia por día y 5 platos con más ganancia) y `GET /api/v1/dashboard/earnings?period=DAY\|WEEK\|MONTH`. | 3.5 | Leyla | Done |
+|  |  | T-US23-3 | Mostrar las ganancias y el precio de venta en la Web Application | Reemplazar la tarjeta Ahorro semanal del dashboard por la tarjeta Ganancias (Hoy / 7 días / 30 días) y agregar el campo Precio de venta con la ganancia por porción en Recipes. | 3.5 | Jesús | Done |
+| **US24** | Recibir recomendaciones de preparación según el clima del día | T-US24-1 | Implementar el algoritmo de recomendaciones por clima | Crear `WeatherRecommendationPolicy`: efecto del modelo ONNX con el clima de hoy frente al clima usual del mes, perfil térmico del plato (WARM, COOL, NEUTRAL), ajuste de ±4 % por °C y ±10 % por lluvia, umbral de ±10 % para preparar más o menos e insumos a revisar. | 4 | Leyla | Done |
+|  |  | T-US24-2 | Exponer el clima del día y sus recomendaciones | Crear `GET /api/v1/weather-recommendations/today` con el clima de Open-Meteo, la climatología de Lima como clima usual y el stock utilizable de Stock Management. | 2.5 | Leyla | Done |
+|  |  | T-US24-3 | Mostrar el clima de hoy y qué preparar en la Web Application | Agregar la tarjeta «Clima de hoy y qué preparar» en Demand forecast con la acción, el cambio en porcentaje, el motivo traducido y los insumos a revisar de cada plato. | 3 | Jesús | Done |
+| **US25** | Elegir el periodo del pronóstico: hoy, semana o mes | T-US25-1 | Pronosticar de 1 a 31 días con rezagos recursivos | Aceptar `period` DAY, WEEK o MONTH en `POST /api/v1/demand-forecasts`, pronosticar día por día usando las proyecciones como rezagos después del día 7, Open-Meteo hasta 16 días y climatología después, y comparar las recomendaciones de menú con el periodo anterior de la misma duración. | 3.5 | Leyla | Done |
+|  |  | T-US25-2 | Elegir el periodo en la Web Application | Agregar el selector Hoy / Semana / Mes en Demand forecast y un gráfico compacto con desplazamiento horizontal para 30 días. | 2 | Jesús | Done |
+| **TS10** | Conectar la Web Application al RESTful API real | T-TS10-1 | Verificar la Web Application contra el RESTful API real con la prueba de punta a punta | Ejecutar en el CI la prueba e2e que levanta el RESTful API de `main` con datos demo y recorre la Web Application con el token JWT en cada solicitud; actualizarla para las ganancias y el pago con Stripe. | 1.5 | Aldo | Done |
+| **TS12** | Documentar el RESTful API con OpenAPI y Swagger UI | T-TS12-2 | Documentar controladores y resources | Anotar controladores y resources con resúmenes, códigos de respuesta y ejemplos de request y response. | 2 | Carla | In Progress |
+| **TS18** | Conectar la Landing Page con la Web Application | T-TS18-1 | Reemplazar el logo y agregar el menú móvil | Usar `assets/img/logo.png` en el menú, el footer y el favicon de las 4 páginas sin repetir el nombre como texto, y agregar el menú ☰ desde 1024 px. | 2.5 | Aldo | Done |
+|  |  | T-TS18-2 | Enlazar los botones y los planes a la Web Application | Enlazar Iniciar sesión, Crear cuenta y los botones de cada plan (`?plan=esencial\|profesional\|iot-completo`), el cambio de plan con sesión iniciada y Términos y Privacidad hacia `/terms`. | 2 | Aldo | Done |
+|  |  | T-TS18-3 | Insertar los videos About the Product y About the Team | Insertar el video de demostración del producto en el Home y el video de presentación del equipo en Nosotros. | 1 | Carla | Done |
+| **TS19** | Publicar la versión 1.1.0 del RESTful API y la Web Application | T-TS19-1 | Corregir la integración de la versión 1.1.0 | Guardar los mensajes en español en UTF-8, dar un nombre propio al bean `iamExternalSubscriptionService` y actualizar la prueba e2e a la tarjeta de ganancias y al pago con Stripe. | 2 | Aldo | Done |
+|  |  | T-TS19-2 | Desplegar la versión 1.1.0 en Render y Vercel | Agregar el CHANGELOG 1.1.0, abrir los Pull Requests `develop` → `main` del RESTful API y de la Web Application, verificar el despliegue automático en Render y Vercel y cargar las variables de Stripe en Render. | 1.5 | Aldo | Done |
+| **TOTAL** | | | | **Esfuerzo total estimado para el Sprint** | **57.5** | | |
+
+**Capacidad del Sprint 4**
+
+| Integrante | Disponibilidad declarada (h) | Horas asignadas | N.° de tareas | Uso de la capacidad |
+| :--- | :---: | :---: | :---: | :---: |
+| Gallardo Morales, Carla Alejandra | 45 | 3 | 2 | 7 % |
+| Huaman Oscco, Aldo Jesus | 45 | 9.5 | 5 | 21 % |
+| Miranda Cordova, Jesus Angel Yvan | 45 | 14.5 | 5 | 32 % |
+| Ortiz Laura, Leyla Alisson | 45 | 29 | 9 | 64 % |
+| Toro Turpo, Ronal | 45 | 1.5 | 1 | 3 % |
+| **Total** | **225** | **57.5** | **22** | **26 %** |
+
+ **Resumen Técnico**
+
+- **Total de horas:** 57.5 horas en 22 tareas.
+- **Distribución:** la capacidad libre se dedicó a las entrevistas de validación y la evaluación heurística (5.3), a los videos (5.4 y *About-the-Team*) y a la documentación del Sprint en el informe, que no forman parte del Sprint Backlog del producto.
+- **Story Points:** 28 comprometidos; 26 Story Points completados al 30/11/2026. T-TS12-2 (anotar controladores con OpenAPI) continúa en proceso.
+- **Entregable principal:** versión 1.1.0 del RESTful API y de la Web Application, con pago por Stripe en modo de prueba, límites por plan, ganancias por periodo, recomendaciones por clima y pronóstico de hoy, la semana o el mes, más la Landing Page conectada a la Web Application.
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+En esta sección se presentan los avances de implementación del Sprint 4 mediante los commits que los respaldan, relacionados con el ítem del Sprint Backlog 4 que implementan.
+
+**Resumen de avances por producto**
+
+- **Web Services (`stockia-platform-api`):** Subscription & Payments incorporó `PlanLimits`, el puerto `PaymentGateway` con `StripePaymentGateway` (Stripe Checkout en modo de prueba, en soles) y `SimulatedPaymentGateway`, y la confirmación del pago consultando la sesión en Stripe; IAM, Stock Management y ML & Recommendations consultan los límites del plan mediante la fachada ACL de Subscription & Payments. ML & Recommendations agregó el periodo del pronóstico (1, 7 o 30 días con rezagos recursivos) y la política de recomendaciones por clima; Recipes Management agregó el precio de venta de cada plato y Analytics & Dashboard el cálculo de ganancias. Se agregaron pruebas unitarias y de integración de cada cambio y el CHANGELOG de la versión 1.1.0.
+- **Web Application (`stockia-webapp`):** pago con Stripe en Settings → Plans, avisos de límite del plan, plan preseleccionado desde la Landing Page, tarjeta de ganancias en el dashboard, precio de venta en Recipes, selector de periodo y tarjeta del clima de hoy en Demand forecast, con textos en inglés y español; la prueba de punta a punta del CI se actualizó a estos flujos. Versión 1.1.0.
+- **Landing Page (`stockia-website`):** logo final en las 4 páginas, menú móvil, botones de Iniciar sesión, Crear cuenta y de cada plan enlazados a la Web Application, y videos *About the Product* y *About the Team*.
+
+**Distribución del código por Bounded Context y aplicación**
+
+| **Bounded Context / aplicación** | **Responsable** | **Paquete o carpeta** | **Rama y Pull Request** | **Ítems del Sprint Backlog 4** |
+| :--- | :--- | :--- | :--- | :--- |
+| Subscription & Payments, IAM y Stock Management (límites) | Leyla | `subscriptionpayments`, `iam`, `stockmanagement` | `feature/plan-limits-and-stripe` (API, PR #16) | US22, US19 |
+| ML & Recommendations | Leyla | `mlrecommendations` | `feature/forecast-period-and-weather` (API, PR #17) | US24, US25 |
+| Recipes Management y Analytics & Dashboard | Leyla | `recipesmanagement`, `analyticsdashboard` | `feature/earnings-dashboard` (API, PR #18) | US23 |
+| Correcciones de la versión 1.1.0 | Aldo | `messages_es.properties`, `iam`, `CHANGELOG.md` | `fix/messages-es-encoding` (API, PR #19) y `develop` → `main` (PR #20) | TS19 |
+| Web Application: suscripción, IAM, inventario y registro | Jesús | `src/app/subscription-payments`, `iam`, `stock-management`, `restaurant-registration` | `feature/plan-limits-and-stripe` (Web App, PR #42) | US22, US19 |
+| Web Application: pronóstico y clima | Jesús | `src/app/ml-recommendations` | `feature/forecast-period-and-weather` (Web App, PR #43) | US24, US25 |
+| Web Application: ganancias y precio de venta | Jesús | `src/app/analytics-dashboard`, `recipes-management` | `feature/earnings-dashboard` (Web App, PR #44) | US23 |
+| Prueba de punta a punta | Aldo | `e2e/e2e.mjs` | `fix/e2e-earnings-and-plans` (Web App, PR #46) y `develop` → `main` (PR #45) | TS10, TS19 |
+| Landing Page | Aldo y Carla (videos) | `index.html`, `features.html`, `pricing.html`, `about.html`, `css`, `js`, `assets` | `feature/videos-about` (PR #8 y #9), `feature/webapp-links` (PR #10) y `develop` → `main` (PR #11) | TS18 |
+
+**Repositorio del RESTful API (`stockia-platform-api`)**
+
+*Commits reales del Sprint 4, con el hash corto de 7 caracteres. La columna **Commit Message Body** indica el ítem y la tarea del Sprint Backlog 4 que respalda el commit y su autor. Identidades de Git: `Jesus` y `Aldo_Jesus` corresponden a Aldo (Jesusho22); `Jesus-Miranda-678`, a Jesús; `Leylaa-O` y `Leyla Ortiz`, a Leyla; `Ronal345`, a Ronal; y `Carlsss28`, a Carla.*
+
+| **Repository** | **Branch** | **Commit Id** | **Commit Message** | **Commit Message Body** | **Committed on (Date)** |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| stockia-platform-api | feature/plan-limits-and-stripe | `6cf076a` | feat(plan-limits): add plan limits value object | US19 · T-US19-8 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `410f4fd` | feat(plan-limits): update plan aggregate | US19 · T-US19-8 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `d8c1b78` | feat(plan-limits): update payment gateway & simulated payment gateway | US22 · T-US22-1 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `bb69c8c` | feat(plan-limits): add stripe payment gateway | US22 · T-US22-1 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `ceb8ec0` | feat(subscription-payments): add the stripe checkout commands and the current plan query | US22 · T-US22-1, T-US22-2 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `8ff9abd` | feat(subscription-payments): update subscriptions payments error | US22 · T-US22-3 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `a87dd0d` | feat(subscription-payments): update command services | US22 · T-US22-2 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `f81b03a` | feat(subscription-payments): update queries services | US19 · T-US19-8 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `399d689` | feat(subscription-payments): expose the plan limits to the other bounded contexts | US19 · T-US19-8 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `fefea2b` | feat(subscription-payments): add resources files for plan limits and stripe | US22, US19 · T-US22-1, T-US19-8 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `46aecfa` | feat(subscription-payments): update transform files for plan limits and stripe | US22, US19 · T-US22-1, T-US19-8 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `6918f1e` | feat(subscription-payments): expose the stripe checkout and plan limits endpoints | US22, US19 · T-US22-2, T-US19-8 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `ece7ab6` | feat(iam): limit the members of the team by plan | US19 · T-US19-8 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `40923a2` | feat(stock-management): limit the different supplies by plan | US19 · T-US19-8 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `7f837fb` | feat(ml-recommendations): require a plan with the ai demand forecast | US19 · T-US19-8 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `f06f0a7` | chore(seeding): give the demo restaurant the profesional plan | US19 · T-US19-8 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `80b34ce` | feat(config): add the payment provider settings and the plan limit messages | US22 · T-US22-1, T-US22-3 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `903cd76` | test(subscription-payments): cover the plan limits and the stripe checkout flow | US22, US19 · T-US22-2, T-US19-8 (Leyla) | 29/11/2026 |
+| stockia-platform-api | develop | `ca0e365` | Merge pull request #16 from upc-pre-202602-1ASI0729-7747-databit/feature/plan-limits-and-stripe | Integración de `feature/plan-limits-and-stripe` (PR #16) (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/forecast-period-and-weather | `6c46351` | feat(ml-recommendations): add the forecast period and the weather recommendation value objects | US25, US24 · T-US25-1, T-US24-1 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/forecast-period-and-weather | `f8fe0f3` | feat(ml-recommendations): add the weather recommendation policy | US24 · T-US24-1 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/forecast-period-and-weather | `bac1488` | feat(ml-recommendations): read the usual weather of the month and the usable stock | US24 · T-US24-2 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/forecast-period-and-weather | `769cafa` | feat(ml-recommendations): forecast a day, a week or a month with recursive lags | US25 · T-US25-1 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/forecast-period-and-weather | `3ed64e5` | feat(ml-recommendations): compute the weather recommendations of today | US24 · T-US24-1 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/forecast-period-and-weather | `529fee0` | feat(ml-recommendations): expose the forecast period and the weather recommendations endpoints | US25, US24 · T-US25-1, T-US24-2 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/forecast-period-and-weather | `07a70d4` | feat(i18n): add the forecast period messages | US25, US24 · T-US25-1, T-US24-2 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/forecast-period-and-weather | `6418ba1` | test(ml-recommendations): cover the weather policy and the forecast periods | US24, US25 · T-US24-1, T-US25-1 (Leyla) | 29/11/2026 |
+| stockia-platform-api | develop | `42e51d9` | Merge pull request #17 from upc-pre-202602-1ASI0729-7747-databit/feature/forecast-period-and-weather | Integración de `feature/forecast-period-and-weather` (PR #17) (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/earnings-dashboard | `f6743b8` | feat(recipes-management): add the sale price of a dish | US23 · T-US23-1 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/earnings-dashboard | `b79a0f9` | feat(recipes-management): save the sale price of a recipe | US23 · T-US23-1 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/earnings-dashboard | `c19863a` | feat(recipes-management): expose the sale price in the recipes endpoints | US23 · T-US23-1 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/earnings-dashboard | `be64520` | feat(recipes-management): expose the sales per day and dish | US23 · T-US23-1 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/earnings-dashboard | `9054acf` | feat(analytics-dashboard): add the earnings calculator | US23 · T-US23-2 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/earnings-dashboard | `8eda45a` | feat(analytics-dashboard): query the earnings by day, week or month | US23 · T-US23-2 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/earnings-dashboard | `9a8e37a` | feat(analytics-dashboard): expose the earnings endpoint | US23 · T-US23-2 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/earnings-dashboard | `f6dee85` | chore(seeding): set the menu price of the demo dishes | US23 · T-US23-1 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/earnings-dashboard | `e1c0d35` | feat(i18n): add the sale price and earnings messages | US23 · T-US23-2 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/earnings-dashboard | `a30dcf9` | test(analytics-dashboard): cover the earnings calculator and endpoint | US23 · T-US23-2 (Leyla) | 29/11/2026 |
+| stockia-platform-api | develop | `fb87417` | Merge pull request #18 from upc-pre-202602-1ASI0729-7747-databit/feature/earnings-dashboard | Integración de `feature/earnings-dashboard` (PR #18) (Leyla) | 29/11/2026 |
+| stockia-platform-api | fix/messages-es-encoding | `60dad72` | fix(i18n): save the spanish messages as utf-8 | TS19 · T-TS19-1 (Aldo) | 30/11/2026 |
+| stockia-platform-api | fix/messages-es-encoding | `77ac64e` | docs: add the changelog for version 1.1.0 | TS19 · T-TS19-2 (Aldo) | 30/11/2026 |
+| stockia-platform-api | fix/messages-es-encoding | `1e66fd0` | fix(iam): give the subscription acl service its own bean name | TS19 · T-TS19-1 (Aldo) | 30/11/2026 |
+| stockia-platform-api | develop | `95b0af7` | Merge pull request #19 from upc-pre-202602-1ASI0729-7747-databit/fix/messages-es-encoding | Integración de `fix/messages-es-encoding` (PR #19) (Aldo) | 30/11/2026 |
+| stockia-platform-api | main | `1e89489` | Merge pull request #20 from upc-pre-202602-1ASI0729-7747-databit/develop | Publicación de la versión 1.1.0: `develop` en `main` (PR #20) · TS19 · T-TS19-2 (Aldo) | 30/11/2026 |
+
+**Repositorio de la Web Application (`stockia-webapp`)**
+
+| **Repository** | **Branch** | **Commit Id** | **Commit Message** | **Commit Message Body** | **Committed on (Date)** |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| stockia-webapp | feature/plan-limits-and-stripe | `3e883dd` | feat(subscription-payments): add the plan limits entity | US19 · T-US19-9 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/plan-limits-and-stripe | `fe029ff` | feat(subscription-payments): call the stripe checkout and plan limits endpoints | US22, US19 · T-US22-4, T-US19-9 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/plan-limits-and-stripe | `7af0b43` | feat(subscription-payments): keep the plan limits and the stripe checkout state | US22, US19 · T-US22-4, T-US19-9 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/plan-limits-and-stripe | `951b079` | feat(subscription-payments): pay the plans with stripe checkout and show the plan limits | US22, US19 · T-US22-4, T-US19-9 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/plan-limits-and-stripe | `ee05d25` | feat(iam): block invitations when the plan reaches its users | US19 · T-US19-9 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/plan-limits-and-stripe | `0cf9b0e` | feat(stock-management): show the supplies the plan allows | US19 · T-US19-9 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/plan-limits-and-stripe | `3ab433d` | feat(restaurant-registration): open the plans page with the plan chosen on the landing page | US19 · T-US19-9 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/plan-limits-and-stripe | `201cd98` | feat(i18n): add the stripe checkout and plan limit texts | US22, US19 · T-US22-4, T-US19-9 (Jesús) | 30/11/2026 |
+| stockia-webapp | develop | `ed127a3` | Merge pull request #42 from upc-pre-202602-1ASI0729-7747-databit/feature/plan-limits-and-stripe | Integración de `feature/plan-limits-and-stripe` (PR #42) (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/forecast-period-and-weather | `d50a11b` | chore(config): add the weather recommendations endpoint path | US24 · T-US24-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/forecast-period-and-weather | `48f5f1b` | feat(ml-recommendations): add the forecast period and the weather of today | US25, US24 · T-US25-2, T-US24-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/forecast-period-and-weather | `a2f807d` | feat(ml-recommendations): call the forecast period and weather recommendations endpoints | US25, US24 · T-US25-2, T-US24-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/forecast-period-and-weather | `4a4f8c2` | feat(ml-recommendations): keep the weather recommendations of today | US24 · T-US24-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/forecast-period-and-weather | `625f128` | feat(ml-recommendations): choose the forecast period and show what to prepare for the weather | US25, US24 · T-US25-2, T-US24-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/forecast-period-and-weather | `e9b0fef` | feat(i18n): add the forecast period and weather recommendation texts | US25, US24 · T-US25-2, T-US24-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | develop | `3ce1464` | Merge pull request #43 from upc-pre-202602-1ASI0729-7747-databit/feature/forecast-period-and-weather | Integración de `feature/forecast-period-and-weather` (PR #43) (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/earnings-dashboard | `b88a0a6` | feat(analytics-dashboard): add the earnings entity | US23 · T-US23-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/earnings-dashboard | `c6727b5` | feat(analytics-dashboard): call the earnings endpoint | US23 · T-US23-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/earnings-dashboard | `52b4c7e` | feat(analytics-dashboard): keep the earnings of the chosen period | US23 · T-US23-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/earnings-dashboard | `d0c6deb` | feat(analytics-dashboard): replace the weekly savings card with the earnings by day, week and month | US23 · T-US23-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/earnings-dashboard | `09d8065` | feat(recipes-management): add the sale price of a recipe | US23 · T-US23-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/earnings-dashboard | `a093aa2` | feat(recipes-management): edit the sale price and show the profit per portion | US23 · T-US23-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/earnings-dashboard | `3e735f8` | feat(i18n): add the earnings and sale price texts | US23 · T-US23-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | develop | `5b09333` | Merge pull request #44 from upc-pre-202602-1ASI0729-7747-databit/feature/earnings-dashboard | Integración de `feature/earnings-dashboard` (PR #44) (Jesús) | 30/11/2026 |
+| stockia-webapp | fix/e2e-earnings-and-plans | `673a1a3` | test(e2e): check the earnings card and pay the iot completo plan | TS10, TS19 · T-TS10-1, T-TS19-1 (Aldo) | 30/11/2026 |
+| stockia-webapp | develop | `88e13c7` | Merge pull request #46 from upc-pre-202602-1ASI0729-7747-databit/fix/e2e-earnings-and-plans | Integración de `fix/e2e-earnings-and-plans` (PR #46) (Aldo) | 30/11/2026 |
+| stockia-webapp | main | `7d49fb1` | Merge pull request #45 from upc-pre-202602-1ASI0729-7747-databit/develop | Publicación de la versión 1.1.0: `develop` en `main` (PR #45) · TS19 · T-TS19-2 (Aldo) | 30/11/2026 |
+
+**Repositorio de la Landing Page (`stockia-website`)**
+
+*Los videos se integraron el 14/11/2026, al cierre de la entrega anterior, y se publicaron con la Landing Page de este Sprint.*
+
+| **Repository** | **Branch** | **Commit Id** | **Commit Message** | **Commit Message Body** | **Committed on (Date)** |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| stockia-website | feature/videos-about | `0e3db92` | feat(about the product):embed product demo video in landing page | TS18 · T-TS18-3 (Carla) | 14/11/2026 |
+| stockia-website | feature/videos-about | `a97d911` | feat(about the team):embed team introduction video in about page | TS18 · T-TS18-3 (Carla) | 14/11/2026 |
+| stockia-website | develop | `6a2726f` | Merge pull request #8 from upc-pre-202602-1ASI0729-7747-databit/feature/videos-about | Integración de `feature/videos-about` (PR #8) (Carla) | 14/11/2026 |
+| stockia-website | main | `7e765a5` | Merge pull request #9 from upc-pre-202602-1ASI0729-7747-databit/develop | Publicación de los videos: `develop` en `main` (PR #9) (Leyla) | 15/11/2026 |
+| stockia-website | feature/webapp-links | `5c5d66a` | feat(brand): add the StockIA logo as an png  asset | TS18 · T-TS18-1 (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `4c0276b` | style(layout): replace the logo placeholder and add the mobile menu and web app button styles | TS18 · T-TS18-1 (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `b70ad19` | feat(navbar): add the mobile menu toggle | TS18 · T-TS18-1 (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `59893f3` | feat(i18n): add the sign-in, sign-up, menu and plan sign-in labels | TS18 · T-TS18-2 (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `b3e4dd9` | feat(home): link the navbar, hero, banner and footer to the web application | TS18 · T-TS18-2 (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `115e496` | feat(features): link the navbar, banner and footer to the web application | TS18 · T-TS18-2 (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `cc37cc5` | feat(about): link the navbar, banner and footer to the web application | TS18 · T-TS18-2 (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `71f510a` | feat(pricing): add plan buttons that open the web application sign-up with the chosen plan | TS18 · T-TS18-2 (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `9477e03` | feat(home): link the navbar, hero, banner and footer to the web application | TS18 · T-TS18-1, T-TS18-2 (logo sin el nombre repetido) (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `2cccfe4` | feat(features): link the navbar, banner and footer to the web application | TS18 · T-TS18-1, T-TS18-2 (logo sin el nombre repetido) (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `eb2bebc` | feat(pricing): add plan buttons that open the web application sign-up with the chosen plan | TS18 · T-TS18-1, T-TS18-2 (logo sin el nombre repetido) (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `b7b06b1` | feat(about): link the navbar, banner and footer to the web application | TS18 · T-TS18-1, T-TS18-2 (logo sin el nombre repetido) (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `5f46662` | style(layout): add the logo image, mobile menu and web app button styles | TS18 · T-TS18-1 (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `89975cc` | feat(navbar): add the mobile menu toggle | TS18 · T-TS18-1 (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `b45a738` | feat(i18n): add the sign-in, sign-up, menu and plan sign-in labels | TS18 · T-TS18-2 (Aldo) | 29/11/2026 |
+| stockia-website | develop | `4462c4d` | Merge pull request #10 from upc-pre-202602-1ASI0729-7747-databit/feature/webapp-links | Integración de `feature/webapp-links` (PR #10) (Aldo) | 29/11/2026 |
+| stockia-website | main | `06f77d2` | Merge pull request #11 from upc-pre-202602-1ASI0729-7747-databit/develop | Publicación de la Landing Page conectada: `develop` en `main` (PR #11) · TS18 (Aldo) | 29/11/2026 |
+
+**Repositorio del informe (`stockia-report`)**
+
+*Las filas con `xxxxxxx` se completan con el hash real después de cada commit (`git log --oneline`).*
+
+| **Repository** | **Branch** | **Commit Id** | **Commit Message** | **Commit Message Body** | **Committed on (Date)** |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| stockia-report | feature/student-outcome-leyla | `fd907c0` | docs(logs): add TB2 section in report log | Registro de versiones del informe para la entrega (Leyla) | 30/11/2026 |
+| stockia-report | feature/student-outcome-leyla | `e468cba` | docs(outcome): add TB2 Leyla's outcome | Student Outcome de Leyla (Leyla) | 30/11/2026 |
+| stockia-report | develop | `8736a02` | Merge pull request #91 from upc-pre-202602-1ASI0729-7747-databit/feature/student-outcome-leyla | Integración de `feature/student-outcome-leyla` (PR #91) (Leyla) | 30/11/2026 |
+| stockia-report | feature/sprint-4 | `xxxxxxx` | docs(user-stories): add US23, US24, US25 and TS15 to TS19 | Historias y Technical Stories del Sprint 4 en el Capítulo III (Aldo) | 01/12/2026 |
+| stockia-report | feature/sprint-4 | `xxxxxxx` | docs(product-backlog): add the sprint 4 items | Ítems 46 a 53 del Product Backlog (Aldo) | 01/12/2026 |
+| stockia-report | feature/sprint-4 | `xxxxxxx` | docs(sprint-4): add sprint planning 4 | 5.2.4 y 5.2.4.1 (Aldo) | 01/12/2026 |
+| stockia-report | feature/sprint-4 | `xxxxxxx` | docs(sprint-4): add aspect leaders and collaborators for sprint 4 | 5.2.4.2 (Aldo) | 01/12/2026 |
+| stockia-report | feature/sprint-4 | `xxxxxxx` | docs(sprint-4): add sprint backlog 4 | 5.2.4.3 (Aldo) | 01/12/2026 |
+| stockia-report | feature/sprint-4 | `xxxxxxx` | docs(sprint-4): add development evidence for sprint review 4 | 5.2.4.4 (Aldo) | 01/12/2026 |
+| stockia-report | feature/sprint-4-evidence | `xxxxxxx` | docs(assets): add the sprint 4 execution and swagger screenshots | Imágenes `s4-exec-*` y `s4-swagger-*` (Carla) | 01/12/2026 |
+| stockia-report | feature/sprint-4-evidence | `xxxxxxx` | docs(sprint-4): add execution evidence for sprint review 4 | 5.2.4.5 (Carla) | 01/12/2026 |
+| stockia-report | feature/sprint-4-evidence | `xxxxxxx` | docs(sprint-4): add services documentation evidence for sprint 4 | 5.2.4.6 (Carla) | 01/12/2026 |
+| stockia-report | feature/sprint-4-deployment | `xxxxxxx` | docs(assets): add the sprint 4 deployment and collaboration screenshots | Imágenes `s4-deploy-*`, `s4-jira-*`, `s4-contributors-*` y `s4-network-*` (Ronal) | 01/12/2026 |
+| stockia-report | feature/sprint-4-deployment | `xxxxxxx` | docs(sprint-4): add software deployment evidence for sprint review 4 | 5.2.4.7 (Ronal) | 01/12/2026 |
+| stockia-report | feature/sprint-4-deployment | `xxxxxxx` | docs(sprint-4): add team collaboration insights during sprint 4 | 5.2.4.8 (Ronal) | 01/12/2026 |
+| stockia-report | feature/sprint-4-deployment | `xxxxxxx` | docs(content-table): add sprint 4 to the table of contents | Índice del Capítulo V (Ronal) | 01/12/2026 |
+
+---
+
 ## 5.3. Validation Interviews
 
 ### 5.3.1. Diseño de Entrevistas
