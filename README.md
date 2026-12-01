@@ -5,20 +5,21 @@ Universidad Peruana de Ciencias Aplicadas
 
 Carrera de Ingeniería de Software
 
-**1ASI0729** 
+<br>
+
+**1ASI0729**
 
 **Desarrollo de Aplicaciones Open Source**
 
-NRC 
+NRC
 
 **7747**
 
-**Informe del AV2**
+**Informe del Trabajo Final**
 
 Docente:
-**Robles Fernández, Ivan**
 
-<br>
+**Robles Fernández, Ivan**
 
 Equipo:
 
@@ -28,12 +29,10 @@ Proyecto:
 
 **StockIA**
 
-<br>
-
 **Integrantes:**
 
-| Código | Apellidos y Nombres |
-|---|---|
+| **Código** | **Apellidos y Nombres** |
+|:---|:---|
 | U202414970 | Gallardo Morales, Carla Alejandra|
 | U20231H067 | Huaman Oscco, Aldo Jesus |
 | U202411261 | Miranda Cordova, Jesus Angel Yvan |
@@ -128,7 +127,7 @@ Proyecto:
   </tr>
 <tr>
     <td><b>Tercera Entrega (AV2)</b></td>
-    <td>12/11/2026</td>
+    <td>16/11/2026</td>
     <td>
       Gallardo Morales,Carla Alejandra
       <br>
@@ -160,12 +159,41 @@ Proyecto:
     <br>
     </td>
   </tr>
+  <tr>
+    <td style="text-align: center;">
+    Cuarta Entrega (TB2)
+    </td>
+    <td style="text-align: center;">
+    30/11/2026
+    </td>
+    <td>
+      Gallardo Morales,Carla Alejandra
+      <br>
+      <p></p>
+      Huaman Oscco, Aldo Jesus
+      <br>
+      <p></p>
+      Miranda Cordova, Jesus Angel Yvan
+      <br>
+      <p></p>
+      Ortiz Laura, Leyla Alisson
+      <br>
+      <p></p>
+      Toro Turpo, Ronal
+    </td>
+    <td style="text-align: justify;">
+    Corrección del reporte AV2<br>
+    Corrección de formato: portada, registros, Student Outcome<br>
+    Capítulo V: Product Implementation, Validation & Deployment (Sprint 4)<br>
+    Conclusiones y Anexos finales
+    </td>
+  </tr>
   </table>
 
  ---
  # Project Report Collaboration Insights
 
-URL del repositorio (report): https://github.com/upc-pre-202602-1ASI0729-7747-databit<br>
+URL de la organización: https://github.com/upc-pre-202602-1ASI0729-7747-databit<br>
 
 **Primera Entrega (AV1)**
 
@@ -198,7 +226,20 @@ Los avances técnicos fueron documentados en el Capítulo V: Product Implementat
 Finalmente, se llevaron a cabo las Validation Interviews, permitiendo recopilar retroalimentación de usuarios potenciales respecto a la propuesta de valor y a los artefactos desarrollados. Los resultados obtenidos proporcionaron información relevante para identificar oportunidades de mejora, validar decisiones de diseño y orientar las siguientes iteraciones del proyecto. La gestión colaborativa continuó realizándose mediante GitHub, asegurando la trazabilidad de cambios, la coordinación del equipo y el registro cronológico de las contribuciones realizadas por cada integrante.
 ![insight-av2](assets/img/chapter-01/insight-av2.png)
 
+**Cuarta Entrega (TB2)**
+
+Durante esta última etapa, el equipo realizó diversas correcciones al informe con el objetivo de fortalecer la calidad académica y técnica del documento, incorporando mejoras de redacción, consistencia, sustentación de decisiones y presentación general. Asimismo, se desarrollaron las secciones de Conclusiones y Recomendaciones, las cuales sintetizan los principales resultados alcanzados durante el proyecto y plantean oportunidades de mejora y continuidad para futuras iteraciones.
+
+En paralelo, se ejecutaron las actividades correspondientes al Sprint 4, consolidando el desarrollo del producto mediante la implementación de nuevas funcionalidades en los distintos componentes de la solución. Se desplegó una nueva versión de la Landing Page, incorporando mejoras orientadas a la experiencia del usuario y a la comunicación de la propuesta de valor. De igual forma, se integró la plataforma de pagos Stripe con la Web Application, permitiendo establecer una base funcional para la gestión de suscripciones y servicios dentro del ecosistema de la solución.
+
+Adicionalmente, se desarrollaron nuevas funcionalidades en la Web Application y en el Web Services (Platform API), ampliando las capacidades del sistema y fortaleciendo la integración entre sus componentes. Estas mejoras permitieron consolidar una versión más completa y robusta del producto, alineada con los requerimientos funcionales y los objetivos planteados desde el inicio del proyecto.
+
+La gestión colaborativa se mantuvo a través de GitHub, herramienta que permitió coordinar el desarrollo, registrar los cambios efectuados mediante commits y asegurar la trazabilidad de las contribuciones realizadas por cada integrante. El historial de versiones y las métricas de colaboración evidencian el trabajo continuo del equipo durante la culminación del proyecto y la preparación de la entrega final.
+
+![insight-tb2](assets/img/chapter-01/insight-tb2.png)
+
 ---
+
 # Student Outcome
 
 El curso contribuye al cumplimiento del Student Outcome ABET:
@@ -223,53 +264,68 @@ del ABET – EAC - Student Outcome 3.
       <td>
             <b>Gallardo Morales, Carla Alejandra</b><br>
             <u>AV1</u><br>
-            Sustenté el Ubiquitous Language y las Style Guidelines empleando un lenguaje centrado en la experiencia del usuario, comprensible tanto para audiencias técnicas como para evaluadores sin perfil de diseño. Al exponer la Information Architecture y los prototipos navegables, orientó su comunicación hacia la validación de la interfaz, utilizando wireframes y mockups como medios audiovisuales que facilitaron la comprensión de la propuesta de diseño.
+            Sustenté el Ubiquitous Language y las Style Guidelines empleando un lenguaje centrado en la experiencia del usuario, comprensible tanto para audiencias técnicas como para evaluadores sin perfil de diseño. Al exponer la Information Architecture y los prototipos navegables, orienté mi comunicación hacia la validación de la interfaz, utilizando wireframes y mockups como medios audiovisuales que facilitaron la comprensión de la propuesta de diseño.
             <br>           
             <u>TB1</u><br>
             Expuse el frontend de la aplicación web desarrollado para esta entrega, empleando un lenguaje claro y accesible que permitió a audiencias técnicas y no técnicas comprender el funcionamiento de las vistas implementadas. Al presentar las correcciones del AV1, en especial las de los diseños UX/UI, orienté la comunicación hacia la justificación de los cambios realizados, utilizando la aplicación en ejecución y los mockups actualizados como apoyo audiovisual para validar la coherencia entre el diseño y la implementación.
             <br>
             <u>AV2</u><br>
-            ...
+            Durante la entrega del AV2 elaboré el backend de mi bounded context Subscription & Payments, además de continuar la mejora del TB1, desarrollando mejoras en nuestra webapp y website. Me comuniqué de manera efectiva con la ayuda de la elaboración de los videos y de las entrevistas de validación, y a partir de ellas continué la mejora de la webapp.
+            <br>
+            <u>TB2</u><br>
+            En el TB2 expuse los videos About the Product y About the Team, ya insertados en la Landing Page, explicando a visitantes sin perfil técnico qué problema resuelve StockIA y quiénes lo construyen. Ante los evaluadores presenté las evidencias de ejecución de la versión 1.1.0 y la documentación de los servicios nuevos del RESTful API (planes, pagos, ganancias y clima), mostrando en Swagger UI cada endpoint con su request y su response para que el equipo y el docente pudieran probarlos sin leer el código.
             <br><br>            
             <b>Huaman Oscco, Aldo Jesus</b><br>
             <u>AV1</u><br>
-            Expuse las Lean UX Hypothesis y las User Stories empleando un lenguaje accesible que permitió a audiencias generales comprender los criterios de aceptación. Al presentar el Product Backlog y el diseño de la landing page, orientó la comunicación hacia la priorización de funcionalidades y la coherencia visual del sistema, utilizando diagramas y prototipos como apoyo audiovisual.
+            Expuse las Lean UX Hypothesis y las User Stories empleando un lenguaje accesible que permitió a audiencias generales comprender los criterios de aceptación. Al presentar el Product Backlog y el diseño de la landing page, orienté la comunicación hacia la priorización de funcionalidades y la coherencia visual del sistema, utilizando diagramas y prototipos como apoyo audiovisual.
             <br>           
             <u>TB1</u><br>
             Expuse a mis equipo el metodo de trabajo a emplear para el entregable siguiendo la metodologia Scrum para un trabajo colaborativo eficaz, empleando un lenguaje claro y accesible que permitió a audiencias técnicas y no técnicas comprender el funcionamiento de las vistas implementadas. Comunique eficazmente los puntos a corregir del informe anterior para seguir un trabajo escalable.
             <br>
             <u>AV2</u><br>
             Durante esta entrega expuse el bounded context de ML & Recommendations y el despliegue de la solución, explicando el pronóstico de demanda y las recomendaciones de compra en términos de beneficios para el restaurante ante audiencias no técnicas, y detallando la arquitectura por capas, la integración con el servicio de clima Open-Meteo y el despliegue en Render, Vercel y AWS ante audiencias técnicas. Asimismo, realicé y presenté una entrevista de validación, comunicando de forma clara a la entrevistada el objetivo de la sesión y las tareas a realizar sin inducir sus respuestas.
+            <br>
+            <u>TB2</u><br>
+            En el TB2 dirigí el Sprint Planning 4: expuse al equipo el Sprint Goal, el reparto de tareas y su alineación con el tablero de Jira, y coordiné la integración final con revisiones de Pull Request. Ante audiencias no técnicas expliqué el recorrido completo del cliente, desde elegir un plan en la Landing Page hasta pagarlo y usar la Web Application; ante los evaluadores detallé la publicación de la versión 1.1.0, la integración continua con la prueba de punta a punta y la configuración segura de Stripe en Render, reconociendo los errores de integración encontrados y cómo se corrigieron.
             <br><br> 
             <b>Miranda Cordova, Jesus Angel Yvan</b><br>
             <u>AV1</u><br>
-            Expuse el análisis de competidores y el Needfinding con un lenguaje claro y centrado en el usuario, diferenciando hallazgos de hipótesis. Durante la presentación del EventStorming y los diagramas C4 y UML, orientó la comunicación hacia la delimitación de bounded contexts, empleando tableros y diagramas como medios visuales que facilitaron la comprensión de la estructura técnica del sistema.
+            Expuse el análisis de competidores y el Needfinding con un lenguaje claro y centrado en el usuario, diferenciando hallazgos de hipótesis. Durante la presentación del EventStorming y los diagramas C4 y UML, orienté la comunicación hacia la delimitación de bounded contexts, empleando tableros y diagramas como medios visuales que facilitaron la comprensión de la estructura técnica del sistema.
             <br>           
             <u>TB1</u><br>
              Expuse las correcciones realizadas al AV1 en los diagramas de clases y en el análisis competitivo, empleando un lenguaje claro que permitió a audiencias técnicas y no técnicas comprender los cambios y su justificación. Al presentar el modelo de dominio, expliqué que los diagramas de clases pasaron de describir solo la estructura del Front-End a representar el dominio de cada Bounded Context, con sus Aggregate Roots, Entities, Value Objects, Domain Services, Domain Events, Repositories, invariantes y Enums, y que el material de Front-End se conservó como complemento
             <br>
             <u>AV2</u><br>
             Durante esta entrega expuse el diseño y la ejecución de la entrevista de validación junto con su respectivo análisis, adaptando la comunicación para que los hallazgos fueran comprensibles tanto para perfiles técnicos como comerciales. Asimismo, presenté las mejoras y el desarrollo técnico implementado en los módulos del backend y frontend (Stock Management y Recipes Management), explicando la integración funcional de los componentes y respaldando la exposición con evidencias de ejecución y código para validar el cumplimiento de los objetivos del sprint.
+            <br>
+            <u>TB2</u><br>
+            En el TB2 presenté las nuevas pantallas de la Web Application: el pago del plan con Stripe, los avisos de límite de cada plan, la tarjeta de ganancias del dashboard y el pronóstico por periodo con la recomendación del clima de hoy. Expliqué cada pantalla en términos del negocio del restaurante (cuánto gana, qué platos dejan más margen y qué preparar hoy) para audiencias no técnicas, y detallé ante los evaluadores cómo cada vista consume los endpoints del RESTful API desde la capa de infraestructura de su bounded context.
             <br><br> 
             <b>Ortiz Laura, Leyla Alisson</b><br>
             <u>AV1</u><br>
-            Presenté las User Stories y el Impact Mapping empleando un lenguaje accesible que articuló metas de negocio con funcionalidades técnicas. Al exponer el diseño de entrevistas y las interfaces de la aplicación web, utilizó prototipos y diagramas como apoyo audiovisual, validando con el equipo y evaluadores la experiencia de usuario. Además, explicó los lineamientos de Software Configuration Management enfocando la comunicación en la organización del trabajo colaborativo.
+            Presenté las User Stories y el Impact Mapping empleando un lenguaje accesible que articuló metas de negocio con funcionalidades técnicas. Al exponer el diseño de entrevistas y las interfaces de la aplicación web, utilicé prototipos y diagramas como apoyo audiovisual, validando con el equipo y evaluadores la experiencia de usuario. Además, expliqué los lineamientos de Software Configuration Management enfocando la comunicación en la organización del trabajo colaborativo.
             <br>           
             <u>TB1</u><br>
             Expuse las correcciones realizadas en Interviews & Needfinding, la propuesta de valor y en todo el reporte en general para mejorar la comunicación y su calidad, empleando un lenguaje claro y accesible que permitió a audiencias técnicas y no técnicas comprender los ajustes realizados. Al presentar la parte del dashboard y los alerts en el repositorio de la web app, orienté la comunicación hacia la validación del funcionamiento real de los componentes.
             <br>
             <u>AV2</u><br>
             Durante esta entrega presenté los avances relacionados con los bounded contexts de Notifications & Messaging, Analytics y Dashboard, explicando su funcionamiento e integración dentro de la arquitectura del sistema de manera comprensible para audiencias técnicas y no técnicas. Asimismo, expuse las mejoras realizadas en la nueva versión de la Web Application Frontend y compartí los resultados obtenidos en las entrevistas de validación, adaptando el nivel de detalle de la comunicación según la audiencia para facilitar la comprensión de los hallazgos y decisiones tomadas.
+            <br>
+            <u>TB2</u><br>
+            Durante esta entrega comuniqué al equipo los avances relacionados con la implementación de nuevas funcionalidades en la Platform API, incluyendo la gestión de planes y pagos, recomendaciones basadas en clima, predicciones de demanda por períodos y métricas de ganancias para el dashboard. Asimismo, expliqué la integración de estos cambios con la Web Application y participé en la validación de los resultados obtenidos, adaptando el nivel de detalle técnico según la audiencia para facilitar la comprensión de las decisiones tomadas.
             <br><br> 
             <b>Toro Turpo, Ronal</b><br>
             <u>AV1</u><br>
-            Presenté la descripción de la startup, los antecedentes y segmentos empleando un lenguaje accesible para audiencias no técnicas. Al exponer el EventStorming y los diagramas C4 y UML, adaptó el nivel técnico del discurso a la audiencia evaluadora, utilizando diagramas como apoyo audiovisual para validar la comprensión de la arquitectura. También explicó el diseño de base de datos enfocando cada explicación hacia el objetivo específico del artefacto expuesto.
-            <br>           
+            Presenté la descripción de la startup, los antecedentes y segmentos empleando un lenguaje accesible para audiencias no técnicas. Al exponer el EventStorming y los diagramas C4 y UML, adapté el nivel técnico del discurso a la audiencia evaluadora, utilizando diagramas como apoyo audiovisual para validar la comprensión de la arquitectura. También expliqué el diseño de base de datos enfocando cada explicación hacia el objetivo específico del artefacto expuesto.
+            <br>
             <u>TB1</u><br>
             Realize las correcciones realizadas en el proceso de lean ux, segmentos objetivos y arquitectura, segun a las observaciones. Esto ayuda a que el lector tenga una mejor idea de los usuarios ademas el lean ux canvas ayuda a validar el dominio del negocio.
             <br>
             <u>AV2</u><br>
             En esta entrega expuse los avances de los módulos de registro de restaurante y de autenticación y equipo, explicando cómo el usuario crea su cuenta, inicia sesión, recupera su contraseña y administra los roles de su equipo, adaptando el nivel de detalle para audiencias técnicas y no técnicas y apoyándome en la aplicación en ejecución.
+            <br>
+            <u>TB2</u><br>
+            En el TB2 expliqué con un lenguaje sencillo por qué el pago con Stripe Checkout protege al restaurante: la tarjeta se ingresa en la página de Stripe y StockIA solo guarda el método de pago y la referencia de la sesión. Además, presenté las evidencias de despliegue de la versión 1.1.0 y la dinámica de trabajo del equipo en el Sprint 4, adaptando el detalle técnico según la audiencia.
             <br><br>
         </td>
         <td>
@@ -280,6 +336,9 @@ del ABET – EAC - Student Outcome 3.
             <br>
             <u>AV2</u><br>
             Durante el AV2, el equipo adaptó su comunicación a dos audiencias distintas: con los usuarios del segmento objetivo, en las entrevistas de validación, utilizó un lenguaje cotidiano y tareas basadas en sus objetivos, sin términos técnicos; con los evaluadores, explicó la arquitectura del RESTful API, sus bounded contexts y el despliegue de la solución con el nivel técnico adecuado. Además, los videos About-the-Product y About-the-Team permitieron comunicar la propuesta de valor y el proceso de trabajo a visitantes del Landing Page sin perfil técnico.
+            <br>
+            <u>TB2</u><br>
+            Durante el TB2, el equipo presentó el producto completo como una propuesta que un restaurante puede contratar: elegir un plan en la Landing Page, pagarlo con Stripe y usar en la Web Application las ganancias por periodo, la recomendación de qué preparar según el clima y el pronóstico de hoy, la semana o el mes. Ante usuarios y visitantes, el equipo habló en términos del negocio del restaurante (ganancia, margen, desperdicio); ante los evaluadores, explicó la arquitectura por bounded contexts, el puerto de pagos con su implementación de Stripe y el flujo de integración y despliegue continuo. El equipo también comunicó con transparencia lo que quedó pendiente y lo aprendido en el Sprint.
             <br><br>
         </td>
     </tr>
@@ -288,53 +347,68 @@ del ABET – EAC - Student Outcome 3.
       <td>
             <b>Gallardo Morales, Carla Alejandra</b><br>
             <u>AV1</u><br>
-            Redacté el Ubiquitous Language y las Style Guidelines con un lenguaje claro y centrado en la experiencia del usuario, verificando que la redacción fuera coherente con el público objetivo del informe. Documentó la Information Architecture y los prototipos con descripciones escritas que complementaban los diagramas visuales, permitiendo que lectores con diferentes perfiles comprendieran la lógica de navegación y diseño de la aplicación.
-            <br>           
+            Redacté el Ubiquitous Language y las Style Guidelines con un lenguaje claro y centrado en la experiencia del usuario, verificando que la redacción fuera coherente con el público objetivo del informe. Documenté la Information Architecture y los prototipos con descripciones escritas que complementaban los diagramas visuales, permitiendo que lectores con diferentes perfiles comprendieran la lógica de navegación y diseño de la aplicación.
+            <br>
             <u>TB1</u><br>
             Redacté las correcciones del AV1 en el informe, principalmente las referidas a los diseños UX/UI, con un lenguaje claro y estructurado, asegurando que los ajustes fueran comprensibles para lectores con distintos perfiles. Documenté mediante commits el desarrollo del frontend de la aplicación web con descripciones precisas, garantizando trazabilidad entre los diseños corregidos y las vistas implementadas. Mi redacción permitió mantener coherencia entre la documentación del informe y el estado funcional del producto.
             <br>
             <u>AV2</u><br>
-            ...
+            Desarrollé esta competencia mediante la redacción del informe, asimismo, hice un resumen de las entrevistas de validación con el que validé las necesidades del usuario. También produje los videos About the Team y About the Product con las características principales de nuestro proyecto. Finalmente, documenté la información necesaria para cada video.
+            <br>
+            <u>TB2</u><br>
+            En el TB2 inserté en la Landing Page los videos About the Product y About the Team, y redacté en el informe las evidencias de ejecución (5.2.4.5) y la documentación de los servicios (5.2.4.6) del Sprint 4, describiendo cada endpoint con sus parámetros, respuestas y errores en un formato que pueden usar tanto desarrolladores como lectores no técnicos. Además, continué la anotación OpenAPI de los controladores para que la documentación de Swagger explique por sí sola cada servicio.
             <br><br>
             <b>Huaman Oscco, Aldo Jesus</b><br>
             <u>AV1</u><br>
-            Redacté las Lean UX Hypothesis y las User Stories siguiendo el formato estándar del informe, utilizando un lenguaje orientado al usuario que permitió a lectores no técnicos comprender las hipótesis y criterios de aceptación. Documentó el Product Backlog y el diseño de la landing page con descripciones escritas estructuradas, asegurando que los objetivos técnicos fueran comprensibles para diferentes rangos de audiencia. Su redacción integró coherencia entre la planificación del sprint y la implementación de la aplicación y servicios.
+            Redacté las Lean UX Hypothesis y las User Stories siguiendo el formato estándar del informe, utilizando un lenguaje orientado al usuario que permitió a lectores no técnicos comprender las hipótesis y criterios de aceptación. Documenté el Product Backlog y el diseño de la landing page con descripciones escritas estructuradas, asegurando que los objetivos técnicos fueran comprensibles para diferentes rangos de audiencia. Mi redacción integró coherencia entre la planificación del sprint y la implementación de la aplicación y servicios.
             <br>           
             <u>TB1</u><br>
             Redacté las correcciones del AV1 en el informe, me enfoque en desarrollar y corregir lo relacionado a la parte documentaria de la metodologia agil scrum, desde las user storys hasta los sprint, dividiendo el trabajo de manera eficaz con la metodologia aplicada. Documenté mediante commits el desarrollo del scrum para el trabajo colaborativo eficaz.
             <br>
             <u>AV2</u><br>
             En esta entrega documenté la implementación del bounded context de ML & Recommendations (US18), la estructura base del proyecto (TS11) y los perfiles de persistencia (TS13), y registré la entrevista de validación que realicé con su resumen descriptivo. Además, redacté guías de despliegue y de flujo de trabajo con GitFlow y Conventional Commits, con rutas y comandos paso a paso, para que los integrantes del equipo pudieran integrar sus ramas y desplegar la solución de forma autónoma.
+            <br>
+            <u>TB2</u><br>
+            En el TB2 redacté el Sprint Planning 4, el Sprint Backlog 4 y las evidencias de desarrollo del Sprint 4, con tablas de commits reales que el lector puede verificar en GitHub y con el mismo Sprint Goal, historias y responsables que el tablero de Jira. También agregué al Product Backlog y a las User Stories los ítems nuevos con criterios de aceptación en formato Given/When/Then, escribí el CHANGELOG de la versión 1.1.0 con Conventional Commits y preparé guías paso a paso para que cada integrante integrara y documentara su parte de forma autónoma.
             <br><br>
             <b>Miranda Cordova, Jesus Angel Yvan</b><br>
             <u>AV1</u><br>
-            Redacté el análisis de competidores y el Needfinding con un lenguaje centrado en el usuario, permitiendo que lectores sin perfil técnico comprendieran las hipótesis planteadas. Documentó el EventStorming y los diagramas C4 y UML con descripciones escritas que acompañaban cada vista del sistema, utilizando un lenguaje técnico preciso para evaluadores de ingeniería, pero comprensible para audiencias generales. Su redacción aseguró trazabilidad y coherencia entre bounded contexts y artefactos técnicos.
+            Redacté el análisis de competidores y el Needfinding con un lenguaje centrado en el usuario, permitiendo que lectores sin perfil técnico comprendieran las hipótesis planteadas. Documenté el EventStorming y los diagramas C4 y UML con descripciones escritas que acompañaban cada vista del sistema, utilizando un lenguaje técnico preciso para evaluadores de ingeniería, pero comprensible para audiencias generales. Mi redacción aseguró trazabilidad y coherencia entre bounded contexts y artefactos técnicos.
             <br>           
             <u>TB1</u><br>
-             Redacté las correcciones del AV1 correspondientes a los diagramas de clases y al análisis competitivo.En el modelo de dominio, documenté para cada Bounded Context sus agregados, entidades, objetos de valor, servicios de dominio, eventos, repositorios, enumeraciones e invariantes, separando de forma explícita el modelo de dominio de los diagramas del Front-End y manteniendo la correspondencia con el Event Storming, el C4 y la base de datos. En el análisis competitivo, reescribí el enfoque y reemplacé la afirmación de ser el "único que combina" estas capacidades por una formulación sustentada en las fuentes del análisis. Esta redacción permitió mantener la trazabilidad y la coherencia entre los artefactos técnicos y la propuesta de valor del informe.
+             Redacté las correcciones del AV1 correspondientes a los diagramas de clases y al análisis competitivo. En el modelo de dominio, documenté para cada Bounded Context sus agregados, entidades, objetos de valor, servicios de dominio, eventos, repositorios, enumeraciones e invariantes, separando de forma explícita el modelo de dominio de los diagramas del Front-End y manteniendo la correspondencia con el Event Storming, el C4 y la base de datos. En el análisis competitivo, reescribí el enfoque y reemplacé la afirmación de ser el "único que combina" estas capacidades por una formulación sustentada en las fuentes del análisis. Esta redacción permitió mantener la trazabilidad y la coherencia entre los artefactos técnicos y la propuesta de valor del informe.
             <br>
             <u>AV2</u><br>
             En esta entrega documenté la realización y el análisis de la entrevista de validación, elaboré el apartado de diseño de entrevistas y participé en la actualización y corrección integral del informe para asegurar su consistencia narrativa. Además, registré formalmente los avances técnicos y la lógica desarrollada en el backend y el frontend para los módulos de Stock Management y Recipes Management, empleando una redacción clara y estructurada que garantizó la trazabilidad entre la documentación escrita y la implementación funcional del sistema.
+            <br>
+            <u>TB2</u><br>
+            En el TB2 escribí en inglés y en español todos los textos de las pantallas nuevas de la Web Application (pago, límites del plan, ganancias, periodo del pronóstico y clima de hoy), cuidando que los avisos y mensajes de error indicaran al usuario qué pasó y qué puede hacer, por ejemplo mejorar el plan. Además, registré mis avances con commits descriptivos por bounded context, lo que permitió vincular cada cambio de la interfaz con su historia de usuario en el informe.
             <br><br>
             <b>Ortiz Laura, Leyla Alisson</b><br>
             <u>AV1</u><br>
-            Redacté las User Stories y el Impact Mapping con un lenguaje claro y estructurado, articulando metas de negocio con funcionalidades técnicas. Documentó el diseño de entrevistas y las interfaces de la aplicación web con descripciones escritas que acompañaban los prototipos, permitiendo que lectores sin experiencia en diseño comprendieran la propuesta. Además, elaboró los lineamientos de Software Configuration Management con un lenguaje técnico preciso, asegurando orden y trazabilidad en el trabajo colaborativo.
+            Redacté las User Stories y el Impact Mapping con un lenguaje claro y estructurado, articulando metas de negocio con funcionalidades técnicas. Documenté el diseño de entrevistas y las interfaces de la aplicación web con descripciones escritas que acompañaban los prototipos, permitiendo que lectores sin experiencia en diseño comprendieran la propuesta. Además, elaboré los lineamientos de Software Configuration Management con un lenguaje técnico preciso, asegurando orden y trazabilidad en el trabajo colaborativo.
             <br>           
             <u>TB1</u><br>
             Redacté las correcciones de Interviews & Needfinding, la propuesta de valor siguiendo un formato técnico estructurado, asegurando que los cambios fueran comprensibles para distintos rangos de audiencia. Documenté mediante commits la implementación del dashboard y los alerts en la web app con descripciones claras garantizando trazabilidad con los objetivos del sprint. Mi escritura permitió mantener coherencia entre la documentación técnica y el estado funcional del sistema.
             <br>
             <u>AV2</u><br>
             Durante esta entrega documenté las entrevistas de validación realizadas, redacté el Sprint 3 y participé en la actualización y corrección de distintas secciones del informe para mejorar su claridad y consistencia. Además, registré los avances relacionados con los bounded contexts de Notifications & Messaging, Analytics, Dashboard y la nueva versión de la Web Application Frontend, utilizando un lenguaje claro y estructurado que permitió comunicar adecuadamente los aspectos técnicos y funcionales del proyecto a distintos tipos de lectores.
+            <br>
+            <u>TB2</u><br>
+            Durante esta entrega participé en el refinamiento del informe mediante la corrección y mejora de distintas secciones, asegurando mayor claridad, coherencia y consistencia en la documentación. Además, redacté el Sprint 4 describiendo los resultados alcanzados tras la implementación de funcionalidades relacionadas con Notifications & Messaging, Analytics & Dashboard, predicción de demanda, recomendaciones inteligentes y gestión de planes de suscripción, utilizando un lenguaje adecuado tanto para lectores técnicos como no técnicos.
             <br><br>
             <b>Toro Turpo, Ronal</b><br>
             <u>AV1</u><br>
-            Redacté la descripción de la startup y el análisis de antecedentes y problemática siguiendo los estándares del informe técnico, sintetizando la propuesta de valor y el contexto del sistema en un lenguaje claro y accesible. Documentó los segmentos objetivo y el EventStorming con descripciones escritas estructuradas, y elaboró los diagramas C4, UML y de base de datos con notaciones estandarizadas, garantizando que fueran comprensibles tanto para perfiles técnicos como para revisores del proyecto.
+            Redacté la descripción de la startup y el análisis de antecedentes y problemática siguiendo los estándares del informe técnico, sintetizando la propuesta de valor y el contexto del sistema en un lenguaje claro y accesible. Documenté los segmentos objetivo y el EventStorming con descripciones escritas estructuradas, y elaboré los diagramas C4, UML y de base de datos con notaciones estandarizadas, garantizando que fueran comprensibles tanto para perfiles técnicos como para revisores del proyecto.
             <br>           
             <u>TB1</u><br>
             Redacte las correcciones del Lean ux canvas de manera que los segmentos objetivos y los bussines outcomes tengan mas formas y evidenica de medición y no solo estadísticas, ademas que en la parte de arquitectura se realizaron las correciones con respecto a inconsistencias y mejoras en el modelo de clases y bases de datos.
             <br>
             <u>AV2</u><br>
             En esta entrega documenté los módulos de registro de restaurante y de autenticación y equipo, describiendo sus funcionalidades principales y sus reglas de negocio, y registré los avances mediante commits descriptivos, asegurando que la documentación fuera comprensible para distintos perfiles de lector.
+            <br>
+            <u>TB2</u><br>
+            En el TB2 documenté la verificación de la protección de los datos de pago con Stripe Checkout y redacté en el informe las evidencias de despliegue (5.2.4.7) y los Team Collaboration Insights del Sprint 4 (5.2.4.8), incluido el índice del capítulo, con un lenguaje claro y con evidencias verificables para distintos perfiles de lector.
             <br><br>
         </td>
         <td>
@@ -345,10 +419,14 @@ del ABET – EAC - Student Outcome 3.
             <br>
             <u>AV2</u><br>
             En la documentación del AV2, el equipo registró el Sprint 3 con evidencias verificables (commits, Pull Requests, capturas de Swagger y del despliegue), documentó el RESTful API con OpenAPI para que otros desarrolladores puedan consumirlo, y redactó las entrevistas de validación y la evaluación heurística con un lenguaje descriptivo y orientado a la mejora del producto. Las conclusiones y recomendaciones se actualizaron contrastando los supuestos del Lean UX con los resultados obtenidos de los usuarios.
+            <br>
+            <u>TB2</u><br>
+            En la documentación del TB2, el equipo registró el Sprint 4 con evidencias verificables (commits, Pull Requests, ejecuciones de la integración continua, capturas de la Landing Page, de la Web Application y de Swagger) y mantuvo el informe alineado con el tablero de Jira en historias, responsables y Story Points. Las User Stories nuevas se redactaron con criterios de aceptación medibles, la Web Application y los mensajes del RESTful API se ofrecieron en inglés y en español, y el informe distinguió con honestidad lo implementado, lo pendiente y los errores de integración que el equipo corrigió, contrastando los resultados con los supuestos del Lean UX.
             <br><br>
         </td>
     </tr>
 </table>
+
 
 ---
 # Contenido
@@ -453,13 +531,21 @@ del ABET – EAC - Student Outcome 3.
       - [5.2.3.6. Services Documentation Evidence for Sprint Review](#5236-services-documentation-evidence-for-sprint-review)
       - [5.2.3.7. Software Deployment Evidence for Sprint Review](#5237-software-deployment-evidence-for-sprint-review)
       - [5.2.3.8. Team Collaboration Insights during Sprint](#5238-team-collaboration-insights-during-sprint)
+    - [5.2.4. Sprint 4](#524-sprint-4)
+      - [5.2.4.1. Sprint Planning 4](#5241-sprint-planning-4)
+      - [5.2.4.2. Aspect Leaders and Collaborators](#5242-aspect-leaders-and-collaborators)
+      - [5.2.4.3. Sprint Backlog 4](#5243-sprint-backlog-4)
+      - [5.2.4.4. Development Evidence for Sprint Review](#5244-development-evidence-for-sprint-review)
+      - [5.2.4.5. Execution Evidence for Sprint Review](#5245-execution-evidence-for-sprint-review)
+      - [5.2.4.6. Services Documentation Evidence for Sprint Review](#5246-services-documentation-evidence-for-sprint-review)
+      - [5.2.4.7. Software Deployment Evidence for Sprint Review](#5247-software-deployment-evidence-for-sprint-review)
+      - [5.2.4.8. Team Collaboration Insights during Sprint](#5248-team-collaboration-insights-during-sprint) 
   - [5.3. Validation Interviews](#53-validation-interviews)
     - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
     - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
     - [5.3.3. Evaluaciones según heurísticas](#533-evaluaciones-según-heurísticas)
   - [5.4. Video About-the-Product](#54-video-about-the-product)
 
-- [Conclusiones](#conclusiones)
 - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
 - [Video About-the-Team](#video-about-the-team)
 - [Bibliografía](#bibliografía)
@@ -472,9 +558,9 @@ del ABET – EAC - Student Outcome 3.
 ## 1.1. Startup Profile
 
 ### 1.1.1. Descripción de la Startup
-DataBite Corp es una startup tecnológica innovadora que aunque su creacion es reciente su enfoque está en liderar la transformación digital del sector gastronómico en el país y Latinoamérica. Nuestro enfoque principal radica en el desarrollo de soluciones de software as a Service (SaaS) que integran analítica predictiva asistida por Machine Learning (ML) y, en un futuro, tecnologías de Internet de las Cosas (IoT).
+DataBites una startup tecnológica innovadora que aunque su creacion es reciente su enfoque está en liderar la transformación digital del sector gastronómico en el país y Latinoamérica. Nuestro enfoque principal radica en el desarrollo de soluciones de software as a Service (SaaS) que integran analítica predictiva asistida por Machine Learning (ML) y, en un futuro, tecnologías de Internet de las Cosas (IoT).
 
-Nacemos con el propósito de democratizar el acceso a herramientas tecnológicas avanzadas para pequeñas y medianas cadenas de restaurantes, permitiendo optimizar sus operaciones y tomar decisiones basadas en datos en tiempo real. A través de nuestro producto estrella, "StockIA", buscamos resolver problemas críticos de la industria como el descontrol de inventarios, los quiebres de stock y las mermas financieras. Nos motiva generar un impacto directo tanto económico como ambiental, ayudando a las empresas a reducir el desperdicio de alimentos y a maximizar sus márgenes de rentabilidad, todo centralizado en un ecosistema web unificado, accesible y altamente escalable.
+Nacemos con el propósito de democratizar el acceso a herramientas tecnológicas avanzadas para los restaurantes, permitiendo que cada administrador optimice la operación de su local y tome decisiones basadas en datos en tiempo real. A través de nuestro producto estrella, "StockIA", buscamos resolver problemas críticos de la industria como el descontrol de inventarios, los quiebres de stock y las mermas financieras. Nos motiva generar un impacto directo tanto económico como ambiental, ayudando a los restaurantes a reducir el desperdicio de alimentos y a maximizar sus márgenes de rentabilidad, todo centralizado en un ecosistema web unificado, accesible y altamente escalable.
 
 ### 1.1.2. Perfiles de integrantes del equipo
 <table>
@@ -571,7 +657,7 @@ Nacemos con el propósito de democratizar el acceso a herramientas tecnológicas
 ## 1.2. Solution Profile
 
 ### 1.2.1. Antecedentes y problemática
-En el día a día, la gestión de restaurantes especialmente cuando el negocio crece y suma nuevas sucursales se ha convertido en un verdadero dolor de cabeza logístico. Hoy en día, la mayoría de los locales intentan resolver su operatividad usando sistemas de punto de venta que, si bien cumplen su función transaccional al momento de cobrar, operan de forma aislada y no se comunican con la gestión real del almacén. Es crucial destacar que la solución a este problema no pasa por reemplazar el POS actual ni crear un nuevo sistema de ventas, sino por aprovechar la información que estos ya generan.  
+En el día a día, la gestión de un restaurante, especialmente cuando el negocio crece y aumentan sus platos, proveedores y personal, se ha convertido en un verdadero dolor de cabeza logístico. Hoy en día, la mayoría de los locales intentan resolver su operatividad usando sistemas de punto de venta que, si bien cumplen su función transaccional al momento de cobrar, operan de forma aislada y no se comunican con la gestión real del almacén. Es crucial destacar que la solución a este problema no pasa por reemplazar el POS actual ni crear un nuevo sistema de ventas, sino por aprovechar la información que estos ya generan.
 
 El desperdicio alimentario y la ineficiencia detrás de esta desconexión son problemas estadísticamente comprobados. Según el Programa de las Naciones Unidas para el Medio Ambiente (PNUMA, 2024), en América Latina se desperdician millones de toneladas de alimentos al año. En la industria restaurantera, diversos estudios revelan que los locales tiran a la basura entre el 4% y el 10% de todos los alimentos que compran (Gunders et al., 2017). A pesar de estas enormes pérdidas, los restaurantes se ven obligados a llevar el control en cuadernos o excels aislados porque no existe una "capa de inteligencia" accesible que reciba los datos de ventas de sus sistemas actuales, los procese mediante Machine Learning y les diga exactamente qué y cuándo comprar para evitar que falten ingredientes o se echen a perder.
 
@@ -579,9 +665,9 @@ El desperdicio alimentario y la ineficiencia detrás de esta desconexión son pr
 
 | Elemento | Preguntas | Definición |
 |---|---|---|
-| **(“Who?”) ¿Quién?** | ¿Quién sufre este problema? | Los administradores de los restaurantes y sucursales, quienes están en la "primera línea" administrando y lidiando con las compras, el inventario y el personal. |
+| **(“Who?”) ¿Quién?** | ¿Quién sufre este problema? | Los administradores y dueños de restaurantes, quienes están en la "primera línea" administrando y lidiando con las compras, el inventario y el personal. |
 | **(“What?”) ¿Qué?** | ¿Cuál es el problema exacto? | Sufren de pérdidas económicas porque las herramientas de ventas actuales no les dan una visión operativa real. Al depender de un control de stock manual, se enfrentan a mermas invisibles ya que no existe un ecosistema que reciba el dato de la venta y descuente automáticamente los ingredientes usados. |
-| **(“Where?”) ¿Dónde?** | ¿Dónde ocurre el problema? | Nace en los almacenes y en el ajetreo de las cocinas de las sucursales, pero termina impactando directamente en la caja registradora y en la oficina de administración. |
+| **(“Where?”) ¿Dónde?** | ¿Dónde ocurre el problema? | Nace en el almacén y en el ajetreo de la cocina del restaurante, pero termina impactando directamente en la caja registradora y en la oficina de administración. |
 | **(“When?”) ¿Cuándo?** | ¿Cuándo sucede el problema? | Ocurre todos los días cada vez que el sistema de ventas emite un ticket sin que el inventario se entere, y explota en los momentos de crisis cuando descubren que falta un insumo clave y tienen que salir a comprarlo de urgencia. |
 | **(“Why?”) ¿Por qué?** | ¿Por qué ocurre este problema? | Porque las soluciones actuales se quedan solo en la transacción de la venta y mantienen el resto de los procesos logísticos desconectados. Los administradores no cuentan con una herramienta predictiva que se alimente de ese historial de ventas para recomendarles automáticamente su próxima compra. |
 | **(“How?”) ¿Cómo?** | ¿Cómo se evidencia el problema? | Se nota rápidamente en el descontrol de los almacenes, en los errores humanos al llenar los reportes semanales y en la frustración del administrador al detectar pérdidas de insumos por la falta de roles y permisos digitales en la cocina. |
@@ -595,33 +681,31 @@ Nuestro objetivo principal es crear y lanzar una plataforma web (Web Application
 
 #### 1.2.2.1. Lean UX Problem Statements
 
-**The current state of**  la gestión de restaurantes y la administración de servicios de alimentación multiunidad has focused mainly on los gerentes generales de restaurantes, supervisores de sucursales y personal administrativo, abordando puntos problemáticos como los registros manuales de inventario, las operaciones de punto de venta no integradas y la comunicación fragmentada entre sucursales mediante software de escritorio aislado o registros de cocina basados en papel.
+**The current state of**  la gestión de restaurantes has focused mainly on los administradores, dueños y personal de cocina de cada restaurante, abordando puntos problemáticos como los registros manuales de inventario, las operaciones de punto de venta no integradas con el almacén y la comunicación fragmentada entre la cocina y la administración mediante hojas de cálculo o registros en papel.
 
+**What existing products/services fail to address is** un mecanismo integrado y en tiempo real que conecte las ventas con el inventario del restaurante, con trazabilidad del stock por lote, deducción automatizada de ingredientes de recetas por cada venta e inteligencia predictiva basada en la demanda histórica para prevenir quiebres de stock y desperdicio de alimentos.
 
-
-**What existing products/services fail to address is** un mecanismo integrado y en tiempo real para regular la automatización de múltiples cadenas con trazabilidad centralizada del inventario, deducción automatizada de ingredientes de recetas por cada venta e inteligencia predictiva basada en la demanda histórica para prevenir quiebres de stock y desperdicio de alimentos entre distintas ubicaciones.
-
-**Our product/service will address this gap by** ofreciendo un ecosistema web unificado de gestión multi-cadena que vincula el inventario de las sucursales con las recetas de los platos (deduciendo automáticamente los ingredientes al momento de crear una orden), aplica seguridad basada en roles de acceso, proporciona dashboards de monitoreo operativo y utiliza modelos de Machine Learning para pronosticar la demanda de los clientes y generar recomendaciones automatizadas de reposición de inventario.
+**Our product/service will address this gap by** ofreciendo un ecosistema web unificado de gestión de inventario que vincula el stock del restaurante con las recetas de los platos (deduciendo automáticamente los ingredientes al registrar una venta), aplica seguridad basada en roles de acceso, proporciona dashboards de monitoreo operativo y utiliza modelos de Machine Learning para pronosticar la demanda de los clientes y generar recomendaciones automatizadas de reposición de inventario.
 
 **Our initial focus will be** los administradores y dueños de restaurantes de servicios de alimentación en crecimiento (2 o más ubicaciones) que buscan estandarización operativa, reducción de desperdicios y supervisión en tiempo real.
 
 **We’ll know we are successful when we see** los siguientes comportamientos medibles en nuestro público objetivo:
-1. Una reducción del 40% en los reportes semanales de discrepancias de inventario en todas las sucursales conectadas durante los primeros 60 días posteriores a la incorporación.
+1. Una reducción del 40% en los reportes semanales de discrepancias de inventario del restaurante durante los primeros 60 días posteriores a la incorporación.
 2. Al menos el 75% de las órdenes de compra de suministros programadas están siendo generadas directamente a partir de las recomendaciones automatizadas de reposición mediante ML.
 3. Interacción semanal activa con los dashboards por parte de más del 85% de los administradores de operaciones de restaurantes inscritos.
 
 #### 1.2.2.2. Lean UX Assumptions
-1. Creemos que existe una demanda creciente por parte de pequeñas y medianas cadenas de restaurantes que buscan transformar digitalmente sus operaciones para evitar mermas financieras causadas por el descontrol de inventario.
+1. Creemos que existe una demanda creciente por parte de los administradores y dueños de restaurantes que buscan transformar digitalmente sus operaciones para evitar mermas financieras causadas por el descontrol de inventario.
 
-2. Creemos que nuestro modelo de negocio basado en suscripción mensual (**SaaS B2B por sucursal conectada**) es económicamente viable y atractivo para los directores y dueños de cadenas de comida.
+2. Creemos que nuestro modelo de negocio basado en suscripción mensual (**SaaS B2B por restaurante**) es económicamente viable y atractivo para los dueños y administradores de restaurantes.
 
 3. Creemos que la ventaja competitiva clave frente a soluciones tradicionales radica en la incorporación de analítica predictiva asistida por Machine Learning sin requerir configuraciones complejas de software empresarial costoso.
 
-4. Creemos que las cadenas de restaurantes están dispuestas a migrar sus recetas e inventarios a un entorno web seguro en la nube para obtener visibilidad centralizada.
+4. Creemos que los restaurantes están dispuestos a migrar sus recetas e inventarios a un entorno web seguro en la nube para obtener visibilidad centralizada de su operación.
 
 **User outcomes:**
 
-1. Creemos que los dueños de restaurantes lograrán visibilidad integral e inmediata del estado de inventario, consumo de ingredientes y actividad del personal en todas las sucursales sin depender de llamadas o reportes manuales en hojas de cálculo.
+1. Creemos que los dueños de restaurantes lograrán visibilidad integral e inmediata del estado de inventario, consumo de ingredientes y actividad del personal de su restaurante sin depender de llamadas o reportes manuales en hojas de cálculo.
 
 2. Creemos que los restaurantes reducirán el desperdicio de alimentos perecibles hasta en un **25%** al ajustar sus compras y producción a las proyecciones de demanda de comensales.
 
@@ -630,11 +714,11 @@ Nuestro objetivo principal es crear y lanzar una plataforma web (Web Application
 4. Creemos que los líderes del negocio mitigarán pérdidas financieras no autorizadas mediante la restricción de privilegios por roles de trabajo.
 
 #### 1.2.2.3. Lean UX Hypothesis Statements
-1. Creemos que lograremos un aumento del **20%** en la retención semanal de la plataforma por parte de los ejecutivos de restaurantes **si** los administradores y dueños de restaurantes **obtienen** visibilidad instantánea y consolidada de los niveles de inventario y el rendimiento de las ventas en todas las sucursales **con** un dashboard operativo interactivo para múltiples cadenas.
+1. Creemos que lograremos un aumento del **20%** en la retención semanal de la plataforma por parte de los administradores de restaurantes **si** los administradores y dueños de restaurantes **obtienen** visibilidad instantánea y consolidada de los niveles de inventario y el rendimiento de las ventas de su restaurante **con** un dashboard operativo interactivo.
 
 2. Creemos que lograremos una reducción del **30%** en los incidentes de seguridad y los reportes de pérdidas internas **si** los dueños de restaurantes **obtienen** delegación segura de tareas y control detallado sobre las operaciones críticas de inventario **con** un sistema de gestión de configuración de roles y permisos.
 
-3. Creemos que lograremos una disminución del **35%** en las discrepancias de las auditorías manuales de inventario **si** los gerentes de tienda y operadores de inventario **obtienen** un seguimiento rápido y sin errores de las entradas, transferencias y modificaciones de materias primas **con** un módulo centralizado de gestión de inventario en tiempo real.
+3. Creemos que lograremos una disminución del **35%** en las discrepancias de las auditorías manuales de inventario **si** los administradores y operadores de inventario **obtienen** un seguimiento rápido y sin errores de las entradas, salidas y modificaciones de materias primas **con** un módulo centralizado de gestión de inventario en tiempo real.
 
 #### 1.2.2.4. Lean UX Canvas
 <td rowspan="3" align="center">
@@ -5394,6 +5478,418 @@ En el Sprint 3 el equipo trabajó por Bounded Context: cada integrante implement
 
 <p align="center"><img alt="Contributors webapp" src="assets/img/chapter-05/s3-contributors-webapp.png" width="800" /><br/><i>Artefacto: contribuciones en stockia-webapp</i></p>
 
+## 5.2.4. Sprint 4
+
+El Sprint 4 se dedicó a convertir StockIA en un producto que un restaurante puede contratar y pagar, y a darle al administrador información de negocio más útil, a partir de lo aprendido en las entrevistas de validación (5.3). Se reemplazó el checkout simulado por **Stripe Checkout en modo de prueba** (US22), se aplicaron los **límites de cada plan** publicados en la Landing Page (US19), se agregaron las **ganancias por día, semana y mes** con el precio de venta de cada plato (US23), las **recomendaciones de preparación según el clima del día** (US24) y el **pronóstico de demanda para hoy, la semana o el mes** (US25), y se **conectó la Landing Page con la Web Application** (TS18). Los cambios se publicaron como la **versión 1.1.0** del RESTful API y de la Web Application (TS19). Cada integrante trabajó con ramas `feature/*` o `fix/*` y Pull Requests hacia `develop`, y todo llegó a `main` solo desde `develop` (GitFlow).
+
+**Alcance y exclusiones.** La importación de ventas desde el punto de venta (US20), el envío real de alertas críticas por correo con SendGrid (US21) y las correcciones de la evaluación heurística (TS15, TS16 y TS17) quedan priorizadas en el Product Backlog para el siguiente Sprint. Stripe funciona en **modo de prueba**: no se mueve dinero real y el API nunca recibe el número de la tarjeta. El clima sigue viniendo de un servicio real de terceros (Open-Meteo).
+
+#### 5.2.4.1. Sprint Planning 4
+
+| **Sprint #** | Sprint 4 |
+| :--- | :--- |
+| **Sprint Planning Background** | |
+| **Date** | 16/11/2026 |
+| **Time** | 11:00 am |
+| **Location** | Google Meet (virtual) |
+| **Prepared By** | Huaman Oscco, Aldo Jesus (Jesusho22) |
+| **Attendees (to planning meeting)** | Gallardo Morales, Carla Alejandra / Huaman Oscco, Aldo Jesus / Miranda Cordova, Jesus Angel Yvan / Ortiz Laura, Leyla Alisson / Toro Turpo, Ronal |
+| **Sprint 3 Review Summary** | Se presentó la versión 1.0.0 del RESTful API de StockIA en Spring Boot, con los ocho Bounded Contexts, persistencia en MySQL (AWS RDS), autenticación JWT, documentación OpenAPI y despliegue con Docker en Render, consumido por la Web Application en Vercel. Se completaron 46 de los 50 Story Points comprometidos; quedaron en proceso T-TS12-2 (anotar los controladores con OpenAPI) y T-US19-1 (protección de los datos de pago). Las entrevistas de validación y la evaluación heurística (5.3) mostraron que los administradores quieren saber cuánto gana su restaurante y qué preparar cada día, y que el pago de la suscripción y los límites de cada plan debían ser reales para que la oferta de la Landing Page tenga sentido. |
+| **Sprint 3 Retrospective Summary** | Funcionó: el trabajo por Bounded Context con una rama y un Pull Request por contexto, la integración continua con GitHub Actions y la prueba de humo contra MySQL. A mejorar: (1) dos contextos del API se integraron en `develop` sin Pull Request, por lo que todo cambio entra por PR; (2) la Web Application y el API se probaron juntos recién al final, por lo que la prueba de punta a punta del CI se corre contra el API de `main` en cada PR de la Web Application; y (3) el paso a `main` se hizo al cierre del Sprint, por lo que se agrega un CHANGELOG y una versión por publicación. |
+| **Sprint Goal & User Stories** | |
+| **Sprint 4 Goal** | **Contexto:** Con el RESTful API y la Web Application en producción, el equipo convierte StockIA en un producto que el restaurante puede contratar, pagar y usar para decidir: cuánto gana, qué preparar hoy según el clima y cuánto vender en la semana o el mes.<br><br>**Sprint Goal:**<br>*"Our focus is on turning StockIA into a product a restaurant can subscribe to and pay for, and on giving administrators clearer business information: real card payments with Stripe, limits per plan, earnings per period, preparation recommendations based on today's weather and a demand forecast for today, the week or the month, with the Landing Page connected to the Web Application. We believe it delivers to restaurant administrators a plan they can choose and pay online that defines what they can use, a clear view of how much they earn, and a daily guide of what to prepare. This will be confirmed when, in the deployed application, an administrator chooses a plan from the Landing Page, pays it in Stripe test mode, sees the earnings of the day, the week and the month, and generates the forecast for the chosen period together with today's weather recommendations."* |
+| **Sprint 4 Velocity** | 46 Story Points (completados en el Sprint 3). |
+| **Sum of Story Points** | 28 Story Points comprometidos en 9 ítems (5 US y 4 TS) |
+
+El compromiso del Sprint 4 (28 SP) es la suma de los Story Points que el Product Backlog (sección 3.3) asigna a los 9 ítems del Sprint: US22, US23, US24, US25 y US19 (que se completa con los límites por plan y la protección de los datos de pago), TS10 (verificación de la Web Application contra el API real), TS12 (que continúa con T-TS12-2), TS18 y TS19. El compromiso es menor que la velocidad porque en este Sprint el equipo también realizó las entrevistas de validación, la evaluación heurística, los videos *About the Product* y *About the Team* y la documentación del informe. Se mantiene la disponibilidad de 45 horas por integrante: las 57.5 horas planificadas en el Sprint Backlog equivalen al 26 % de la capacidad (225 horas).
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+En esta sección se presenta la **Leadership-and-Collaboration Matrix (LACX)** del Sprint 4. Los aspectos corresponden a los Bounded Contexts que cambiaron en este Sprint, a las dos aplicaciones de frontend y a los aspectos transversales de pagos, documentación y despliegue.
+
+| Team Member | GitHub Username | Subscription & Payments (Stripe y límites por plan) | ML & Recommendations (periodo y clima) | Analytics & Dashboard (ganancias) | Recipes Management (precio de venta) | Web Application | Landing Page | Seguridad de los datos de pago | OpenAPI y videos | Integración, pruebas y despliegue |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Ortiz Laura, Leyla Alisson | Leylaa-O | L | L | L | L | C | C | C | C | C |
+| Toro Turpo, Ronal | Ronal345 | C | C | C | C | C | C | L | C | C |
+| Huaman Oscco, Aldo Jesus | Jesusho22 | C | C | C | C | C | L | C | C | L |
+| Miranda Cordova, Jesus Angel Yvan | Jesus-Miranda-678 | C | C | C | C | L | C | C | C | C |
+| Gallardo Morales, Carla Alejandra | Carlsss28 | C | C | C | C | C | C | C | L | C |
+
+> **Leyenda:** **L:** Líder del aspecto · **C:** Colaborador
+
+#### 5.2.4.3. Sprint Backlog 4
+
+**Periodo:** 16/11/2026 – 03/12/2026
+
+**Objetivo del Sprint:** Cobrar los planes con Stripe Checkout en modo de prueba y aplicar sus límites de usuarios, insumos e inteligencia artificial; mostrar las ganancias del restaurante por día, semana y mes; recomendar qué preparar según el clima de hoy; pronosticar la demanda de hoy, la semana o el mes; conectar la Landing Page con la Web Application, y publicar la versión 1.1.0 del RESTful API y de la Web Application.
+
+| **User Story Id** | **Título de la Historia** | **Task Id** | **Título de la Tarea** | **Descripción de la Tarea** | **Est. (Hrs)** | **Asignado** | **Status** |
+| :--- | :--- | :--- | :--- | :--- | :---: | :--- | :---: |
+| **US22** | Pagar la suscripción con tarjeta mediante Stripe | T-US22-1 | Integrar Stripe Checkout en modo de prueba | Crear el puerto `PaymentGateway`, `StripePaymentGateway` con la API REST de Stripe (Checkout Session de un mes del plan en soles, clave `sk_test_` solo en Render) y `SimulatedPaymentGateway` para desarrollo local y pruebas (`STOCKIA_PAYMENTS_PROVIDER`). | 4 | Leyla | Done |
+|  |  | T-US22-2 | Confirmar el pago consultando la sesión de Stripe | Crear `POST /api/v1/subscriptions/stripe-checkout/{sessionId}/confirmation`, que consulta la Checkout Session en Stripe, verifica `payment_status = paid` y que la sesión sea del restaurante del token, y recién entonces activa el plan por 30 días. | 3 | Leyla | Done |
+|  |  | T-US22-3 | Manejar el pago cancelado o no confirmado | Responder `CheckoutRequired` (409), `CheckoutNotPaid` (402) y `PaymentProviderUnavailable` (502) en inglés y español, y volver a la Web Application con `checkout=cancelled` sin cambiar el plan. | 2 | Leyla | Done |
+|  |  | T-US22-4 | Redirigir al checkout desde la Web Application | Botón **Pagar con Stripe** en Settings → Plans: pide la sesión al API, redirige a la página de pago de Stripe y, al volver con `checkout=success&session_id=…`, confirma el pago y muestra el plan activo. | 3 | Jesús | Done |
+| **US19** | Elegir o cambiar el plan de suscripción | T-US19-1 | Proteger los datos de pago | Verificar que con Stripe Checkout la plataforma no recibe ni almacena números de tarjeta: el pago se hace en la página de Stripe y StockIA guarda solo el método de pago y la referencia de la sesión. | 1.5 | Ronal | Done |
+|  |  | T-US19-8 | Limitar usuarios, insumos e inteligencia artificial según el plan | Crear `PlanLimits` (Esencial: 1 usuario, 50 insumos, sin IA; Profesional: 5 usuarios, insumos ilimitados e IA; IoT Completo: ilimitado), exponerlo a los demás contextos con la fachada ACL y verificarlo en IAM (`409 PlanLimitReached`), Stock Management (`409 PlanLimitReached`) y ML & Recommendations (`403 PlanUpgradeRequired`); exponer `GET /api/v1/subscriptions/current/limits`. | 4 | Leyla | Done |
+|  |  | T-US19-9 | Mostrar los límites del plan y el plan elegido en la Landing Page | Mostrar los avisos de límite en Roles & permissions, Inventory y Demand forecast, y abrir Settings → Plans con el plan elegido en la Landing Page marcado al registrarse con `/auth/sign-up?plan=…`. | 3 | Jesús | Done |
+| **US23** | Consultar las ganancias del restaurante por día, semana y mes | T-US23-1 | Registrar el precio de venta de cada plato | Agregar `salePrice` al aggregate `Recipe` (columna `sale_price`), a sus comandos y a los endpoints de `/api/v1/recipes`, y exponer las ventas por día y plato en la fachada ACL de Recipes Management. | 2.5 | Leyla | Done |
+|  |  | T-US23-2 | Calcular las ganancias por periodo | Crear el Earnings Calculator (ventas a precio de carta, costo de insumos, ganancia bruta, margen, comparación con el periodo anterior, ganancia por día y 5 platos con más ganancia) y `GET /api/v1/dashboard/earnings?period=DAY\|WEEK\|MONTH`. | 3.5 | Leyla | Done |
+|  |  | T-US23-3 | Mostrar las ganancias y el precio de venta en la Web Application | Reemplazar la tarjeta Ahorro semanal del dashboard por la tarjeta Ganancias (Hoy / 7 días / 30 días) y agregar el campo Precio de venta con la ganancia por porción en Recipes. | 3.5 | Jesús | Done |
+| **US24** | Recibir recomendaciones de preparación según el clima del día | T-US24-1 | Implementar el algoritmo de recomendaciones por clima | Crear `WeatherRecommendationPolicy`: efecto del modelo ONNX con el clima de hoy frente al clima usual del mes, perfil térmico del plato (WARM, COOL, NEUTRAL), ajuste de ±4 % por °C y ±10 % por lluvia, umbral de ±10 % para preparar más o menos e insumos a revisar. | 4 | Leyla | Done |
+|  |  | T-US24-2 | Exponer el clima del día y sus recomendaciones | Crear `GET /api/v1/weather-recommendations/today` con el clima de Open-Meteo, la climatología de Lima como clima usual y el stock utilizable de Stock Management. | 2.5 | Leyla | Done |
+|  |  | T-US24-3 | Mostrar el clima de hoy y qué preparar en la Web Application | Agregar la tarjeta «Clima de hoy y qué preparar» en Demand forecast con la acción, el cambio en porcentaje, el motivo traducido y los insumos a revisar de cada plato. | 3 | Jesús | Done |
+| **US25** | Elegir el periodo del pronóstico: hoy, semana o mes | T-US25-1 | Pronosticar de 1 a 31 días con rezagos recursivos | Aceptar `period` DAY, WEEK o MONTH en `POST /api/v1/demand-forecasts`, pronosticar día por día usando las proyecciones como rezagos después del día 7, Open-Meteo hasta 16 días y climatología después, y comparar las recomendaciones de menú con el periodo anterior de la misma duración. | 3.5 | Leyla | Done |
+|  |  | T-US25-2 | Elegir el periodo en la Web Application | Agregar el selector Hoy / Semana / Mes en Demand forecast y un gráfico compacto con desplazamiento horizontal para 30 días. | 2 | Jesús | Done |
+| **TS10** | Conectar la Web Application al RESTful API real | T-TS10-1 | Verificar la Web Application contra el RESTful API real con la prueba de punta a punta | Ejecutar en el CI la prueba e2e que levanta el RESTful API de `main` con datos demo y recorre la Web Application con el token JWT en cada solicitud; actualizarla para las ganancias y el pago con Stripe. | 1.5 | Aldo | Done |
+| **TS12** | Documentar el RESTful API con OpenAPI y Swagger UI | T-TS12-2 | Documentar controladores y resources | Anotar controladores y resources con resúmenes, códigos de respuesta y ejemplos de request y response. | 2 | Carla | In Progress |
+| **TS18** | Conectar la Landing Page con la Web Application | T-TS18-1 | Reemplazar el logo y agregar el menú móvil | Usar `assets/img/logo.png` en el menú, el footer y el favicon de las 4 páginas sin repetir el nombre como texto, y agregar el menú ☰ desde 1024 px. | 2.5 | Aldo | Done |
+|  |  | T-TS18-2 | Enlazar los botones y los planes a la Web Application | Enlazar Iniciar sesión, Crear cuenta y los botones de cada plan (`?plan=esencial\|profesional\|iot-completo`), el cambio de plan con sesión iniciada y Términos y Privacidad hacia `/terms`. | 2 | Aldo | Done |
+|  |  | T-TS18-3 | Insertar los videos About the Product y About the Team | Insertar el video de demostración del producto en el Home y el video de presentación del equipo en Nosotros. | 1 | Carla | Done |
+| **TS19** | Publicar la versión 1.1.0 del RESTful API y la Web Application | T-TS19-1 | Corregir la integración de la versión 1.1.0 | Guardar los mensajes en español en UTF-8, dar un nombre propio al bean `iamExternalSubscriptionService` y actualizar la prueba e2e a la tarjeta de ganancias y al pago con Stripe. | 2 | Aldo | Done |
+|  |  | T-TS19-2 | Desplegar la versión 1.1.0 en Render y Vercel | Agregar el CHANGELOG 1.1.0, abrir los Pull Requests `develop` → `main` del RESTful API y de la Web Application, verificar el despliegue automático en Render y Vercel y cargar las variables de Stripe en Render. | 1.5 | Aldo | Done |
+| **TOTAL** | | | | **Esfuerzo total estimado para el Sprint** | **57.5** | | |
+
+**Capacidad del Sprint 4**
+
+| Integrante | Disponibilidad declarada (h) | Horas asignadas | N.° de tareas | Uso de la capacidad |
+| :--- | :---: | :---: | :---: | :---: |
+| Gallardo Morales, Carla Alejandra | 45 | 3 | 2 | 7 % |
+| Huaman Oscco, Aldo Jesus | 45 | 9.5 | 5 | 21 % |
+| Miranda Cordova, Jesus Angel Yvan | 45 | 14.5 | 5 | 32 % |
+| Ortiz Laura, Leyla Alisson | 45 | 29 | 9 | 64 % |
+| Toro Turpo, Ronal | 45 | 1.5 | 1 | 3 % |
+| **Total** | **225** | **57.5** | **22** | **26 %** |
+
+ **Resumen Técnico**
+
+- **Total de horas:** 57.5 horas en 22 tareas.
+- **Distribución:** la capacidad libre se dedicó a las entrevistas de validación y la evaluación heurística (5.3), a los videos (5.4 y *About-the-Team*) y a la documentación del Sprint en el informe, que no forman parte del Sprint Backlog del producto.
+- **Story Points:** 28 comprometidos; 26 Story Points completados al 30/11/2026. T-TS12-2 (anotar controladores con OpenAPI) continúa en proceso.
+- **Entregable principal:** versión 1.1.0 del RESTful API y de la Web Application, con pago por Stripe en modo de prueba, límites por plan, ganancias por periodo, recomendaciones por clima y pronóstico de hoy, la semana o el mes, más la Landing Page conectada a la Web Application.
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+En esta sección se presentan los avances de implementación del Sprint 4 mediante los commits que los respaldan, relacionados con el ítem del Sprint Backlog 4 que implementan.
+
+**Resumen de avances por producto**
+
+- **Web Services (`stockia-platform-api`):** Subscription & Payments incorporó `PlanLimits`, el puerto `PaymentGateway` con `StripePaymentGateway` (Stripe Checkout en modo de prueba, en soles) y `SimulatedPaymentGateway`, y la confirmación del pago consultando la sesión en Stripe; IAM, Stock Management y ML & Recommendations consultan los límites del plan mediante la fachada ACL de Subscription & Payments. ML & Recommendations agregó el periodo del pronóstico (1, 7 o 30 días con rezagos recursivos) y la política de recomendaciones por clima; Recipes Management agregó el precio de venta de cada plato y Analytics & Dashboard el cálculo de ganancias. Se agregaron pruebas unitarias y de integración de cada cambio y el CHANGELOG de la versión 1.1.0.
+- **Web Application (`stockia-webapp`):** pago con Stripe en Settings → Plans, avisos de límite del plan, plan preseleccionado desde la Landing Page, tarjeta de ganancias en el dashboard, precio de venta en Recipes, selector de periodo y tarjeta del clima de hoy en Demand forecast, con textos en inglés y español; la prueba de punta a punta del CI se actualizó a estos flujos. Versión 1.1.0.
+- **Landing Page (`stockia-website`):** logo final en las 4 páginas, menú móvil, botones de Iniciar sesión, Crear cuenta y de cada plan enlazados a la Web Application, y videos *About the Product* y *About the Team*.
+
+**Distribución del código por Bounded Context y aplicación**
+
+| **Bounded Context / aplicación** | **Responsable** | **Paquete o carpeta** | **Rama y Pull Request** | **Ítems del Sprint Backlog 4** |
+| :--- | :--- | :--- | :--- | :--- |
+| Subscription & Payments, IAM y Stock Management (límites) | Leyla | `subscriptionpayments`, `iam`, `stockmanagement` | `feature/plan-limits-and-stripe` (API, PR #16) | US22, US19 |
+| ML & Recommendations | Leyla | `mlrecommendations` | `feature/forecast-period-and-weather` (API, PR #17) | US24, US25 |
+| Recipes Management y Analytics & Dashboard | Leyla | `recipesmanagement`, `analyticsdashboard` | `feature/earnings-dashboard` (API, PR #18) | US23 |
+| Correcciones de la versión 1.1.0 | Aldo | `messages_es.properties`, `iam`, `CHANGELOG.md` | `fix/messages-es-encoding` (API, PR #19) y `develop` → `main` (PR #20) | TS19 |
+| Web Application: suscripción, IAM, inventario y registro | Jesús | `src/app/subscription-payments`, `iam`, `stock-management`, `restaurant-registration` | `feature/plan-limits-and-stripe` (Web App, PR #42) | US22, US19 |
+| Web Application: pronóstico y clima | Jesús | `src/app/ml-recommendations` | `feature/forecast-period-and-weather` (Web App, PR #43) | US24, US25 |
+| Web Application: ganancias y precio de venta | Jesús | `src/app/analytics-dashboard`, `recipes-management` | `feature/earnings-dashboard` (Web App, PR #44) | US23 |
+| Prueba de punta a punta | Aldo | `e2e/e2e.mjs` | `fix/e2e-earnings-and-plans` (Web App, PR #46) y `develop` → `main` (PR #45) | TS10, TS19 |
+| Landing Page | Aldo y Carla (videos) | `index.html`, `features.html`, `pricing.html`, `about.html`, `css`, `js`, `assets` | `feature/videos-about` (PR #8 y #9), `feature/webapp-links` (PR #10) y `develop` → `main` (PR #11) | TS18 |
+
+**Repositorio del RESTful API (`stockia-platform-api`)**
+
+*Commits reales del Sprint 4, con el hash corto de 7 caracteres. La columna **Commit Message Body** indica el ítem y la tarea del Sprint Backlog 4 que respalda el commit y su autor. Identidades de Git: `Jesus` y `Aldo_Jesus` corresponden a Aldo (Jesusho22); `Jesus-Miranda-678`, a Jesús; `Leylaa-O` y `Leyla Ortiz`, a Leyla; `Ronal345`, a Ronal; y `Carlsss28`, a Carla.*
+
+| **Repository** | **Branch** | **Commit Id** | **Commit Message** | **Commit Message Body** | **Committed on (Date)** |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| stockia-platform-api | feature/plan-limits-and-stripe | `6cf076a` | feat(plan-limits): add plan limits value object | US19 · T-US19-8 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `410f4fd` | feat(plan-limits): update plan aggregate | US19 · T-US19-8 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `d8c1b78` | feat(plan-limits): update payment gateway & simulated payment gateway | US22 · T-US22-1 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `bb69c8c` | feat(plan-limits): add stripe payment gateway | US22 · T-US22-1 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `ceb8ec0` | feat(subscription-payments): add the stripe checkout commands and the current plan query | US22 · T-US22-1, T-US22-2 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `8ff9abd` | feat(subscription-payments): update subscriptions payments error | US22 · T-US22-3 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `a87dd0d` | feat(subscription-payments): update command services | US22 · T-US22-2 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `f81b03a` | feat(subscription-payments): update queries services | US19 · T-US19-8 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `399d689` | feat(subscription-payments): expose the plan limits to the other bounded contexts | US19 · T-US19-8 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `fefea2b` | feat(subscription-payments): add resources files for plan limits and stripe | US22, US19 · T-US22-1, T-US19-8 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `46aecfa` | feat(subscription-payments): update transform files for plan limits and stripe | US22, US19 · T-US22-1, T-US19-8 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `6918f1e` | feat(subscription-payments): expose the stripe checkout and plan limits endpoints | US22, US19 · T-US22-2, T-US19-8 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `ece7ab6` | feat(iam): limit the members of the team by plan | US19 · T-US19-8 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `40923a2` | feat(stock-management): limit the different supplies by plan | US19 · T-US19-8 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `7f837fb` | feat(ml-recommendations): require a plan with the ai demand forecast | US19 · T-US19-8 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `f06f0a7` | chore(seeding): give the demo restaurant the profesional plan | US19 · T-US19-8 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `80b34ce` | feat(config): add the payment provider settings and the plan limit messages | US22 · T-US22-1, T-US22-3 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/plan-limits-and-stripe | `903cd76` | test(subscription-payments): cover the plan limits and the stripe checkout flow | US22, US19 · T-US22-2, T-US19-8 (Leyla) | 29/11/2026 |
+| stockia-platform-api | develop | `ca0e365` | Merge pull request #16 from upc-pre-202602-1ASI0729-7747-databit/feature/plan-limits-and-stripe | Integración de `feature/plan-limits-and-stripe` (PR #16) (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/forecast-period-and-weather | `6c46351` | feat(ml-recommendations): add the forecast period and the weather recommendation value objects | US25, US24 · T-US25-1, T-US24-1 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/forecast-period-and-weather | `f8fe0f3` | feat(ml-recommendations): add the weather recommendation policy | US24 · T-US24-1 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/forecast-period-and-weather | `bac1488` | feat(ml-recommendations): read the usual weather of the month and the usable stock | US24 · T-US24-2 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/forecast-period-and-weather | `769cafa` | feat(ml-recommendations): forecast a day, a week or a month with recursive lags | US25 · T-US25-1 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/forecast-period-and-weather | `3ed64e5` | feat(ml-recommendations): compute the weather recommendations of today | US24 · T-US24-1 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/forecast-period-and-weather | `529fee0` | feat(ml-recommendations): expose the forecast period and the weather recommendations endpoints | US25, US24 · T-US25-1, T-US24-2 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/forecast-period-and-weather | `07a70d4` | feat(i18n): add the forecast period messages | US25, US24 · T-US25-1, T-US24-2 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/forecast-period-and-weather | `6418ba1` | test(ml-recommendations): cover the weather policy and the forecast periods | US24, US25 · T-US24-1, T-US25-1 (Leyla) | 29/11/2026 |
+| stockia-platform-api | develop | `42e51d9` | Merge pull request #17 from upc-pre-202602-1ASI0729-7747-databit/feature/forecast-period-and-weather | Integración de `feature/forecast-period-and-weather` (PR #17) (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/earnings-dashboard | `f6743b8` | feat(recipes-management): add the sale price of a dish | US23 · T-US23-1 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/earnings-dashboard | `b79a0f9` | feat(recipes-management): save the sale price of a recipe | US23 · T-US23-1 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/earnings-dashboard | `c19863a` | feat(recipes-management): expose the sale price in the recipes endpoints | US23 · T-US23-1 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/earnings-dashboard | `be64520` | feat(recipes-management): expose the sales per day and dish | US23 · T-US23-1 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/earnings-dashboard | `9054acf` | feat(analytics-dashboard): add the earnings calculator | US23 · T-US23-2 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/earnings-dashboard | `8eda45a` | feat(analytics-dashboard): query the earnings by day, week or month | US23 · T-US23-2 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/earnings-dashboard | `9a8e37a` | feat(analytics-dashboard): expose the earnings endpoint | US23 · T-US23-2 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/earnings-dashboard | `f6dee85` | chore(seeding): set the menu price of the demo dishes | US23 · T-US23-1 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/earnings-dashboard | `e1c0d35` | feat(i18n): add the sale price and earnings messages | US23 · T-US23-2 (Leyla) | 29/11/2026 |
+| stockia-platform-api | feature/earnings-dashboard | `a30dcf9` | test(analytics-dashboard): cover the earnings calculator and endpoint | US23 · T-US23-2 (Leyla) | 29/11/2026 |
+| stockia-platform-api | develop | `fb87417` | Merge pull request #18 from upc-pre-202602-1ASI0729-7747-databit/feature/earnings-dashboard | Integración de `feature/earnings-dashboard` (PR #18) (Leyla) | 29/11/2026 |
+| stockia-platform-api | fix/messages-es-encoding | `60dad72` | fix(i18n): save the spanish messages as utf-8 | TS19 · T-TS19-1 (Aldo) | 30/11/2026 |
+| stockia-platform-api | fix/messages-es-encoding | `77ac64e` | docs: add the changelog for version 1.1.0 | TS19 · T-TS19-2 (Aldo) | 30/11/2026 |
+| stockia-platform-api | fix/messages-es-encoding | `1e66fd0` | fix(iam): give the subscription acl service its own bean name | TS19 · T-TS19-1 (Aldo) | 30/11/2026 |
+| stockia-platform-api | develop | `95b0af7` | Merge pull request #19 from upc-pre-202602-1ASI0729-7747-databit/fix/messages-es-encoding | Integración de `fix/messages-es-encoding` (PR #19) (Aldo) | 30/11/2026 |
+| stockia-platform-api | main | `1e89489` | Merge pull request #20 from upc-pre-202602-1ASI0729-7747-databit/develop | Publicación de la versión 1.1.0: `develop` en `main` (PR #20) · TS19 · T-TS19-2 (Aldo) | 30/11/2026 |
+
+**Repositorio de la Web Application (`stockia-webapp`)**
+
+| **Repository** | **Branch** | **Commit Id** | **Commit Message** | **Commit Message Body** | **Committed on (Date)** |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| stockia-webapp | feature/plan-limits-and-stripe | `3e883dd` | feat(subscription-payments): add the plan limits entity | US19 · T-US19-9 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/plan-limits-and-stripe | `fe029ff` | feat(subscription-payments): call the stripe checkout and plan limits endpoints | US22, US19 · T-US22-4, T-US19-9 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/plan-limits-and-stripe | `7af0b43` | feat(subscription-payments): keep the plan limits and the stripe checkout state | US22, US19 · T-US22-4, T-US19-9 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/plan-limits-and-stripe | `951b079` | feat(subscription-payments): pay the plans with stripe checkout and show the plan limits | US22, US19 · T-US22-4, T-US19-9 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/plan-limits-and-stripe | `ee05d25` | feat(iam): block invitations when the plan reaches its users | US19 · T-US19-9 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/plan-limits-and-stripe | `0cf9b0e` | feat(stock-management): show the supplies the plan allows | US19 · T-US19-9 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/plan-limits-and-stripe | `3ab433d` | feat(restaurant-registration): open the plans page with the plan chosen on the landing page | US19 · T-US19-9 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/plan-limits-and-stripe | `201cd98` | feat(i18n): add the stripe checkout and plan limit texts | US22, US19 · T-US22-4, T-US19-9 (Jesús) | 30/11/2026 |
+| stockia-webapp | develop | `ed127a3` | Merge pull request #42 from upc-pre-202602-1ASI0729-7747-databit/feature/plan-limits-and-stripe | Integración de `feature/plan-limits-and-stripe` (PR #42) (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/forecast-period-and-weather | `d50a11b` | chore(config): add the weather recommendations endpoint path | US24 · T-US24-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/forecast-period-and-weather | `48f5f1b` | feat(ml-recommendations): add the forecast period and the weather of today | US25, US24 · T-US25-2, T-US24-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/forecast-period-and-weather | `a2f807d` | feat(ml-recommendations): call the forecast period and weather recommendations endpoints | US25, US24 · T-US25-2, T-US24-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/forecast-period-and-weather | `4a4f8c2` | feat(ml-recommendations): keep the weather recommendations of today | US24 · T-US24-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/forecast-period-and-weather | `625f128` | feat(ml-recommendations): choose the forecast period and show what to prepare for the weather | US25, US24 · T-US25-2, T-US24-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/forecast-period-and-weather | `e9b0fef` | feat(i18n): add the forecast period and weather recommendation texts | US25, US24 · T-US25-2, T-US24-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | develop | `3ce1464` | Merge pull request #43 from upc-pre-202602-1ASI0729-7747-databit/feature/forecast-period-and-weather | Integración de `feature/forecast-period-and-weather` (PR #43) (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/earnings-dashboard | `b88a0a6` | feat(analytics-dashboard): add the earnings entity | US23 · T-US23-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/earnings-dashboard | `c6727b5` | feat(analytics-dashboard): call the earnings endpoint | US23 · T-US23-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/earnings-dashboard | `52b4c7e` | feat(analytics-dashboard): keep the earnings of the chosen period | US23 · T-US23-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/earnings-dashboard | `d0c6deb` | feat(analytics-dashboard): replace the weekly savings card with the earnings by day, week and month | US23 · T-US23-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/earnings-dashboard | `09d8065` | feat(recipes-management): add the sale price of a recipe | US23 · T-US23-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/earnings-dashboard | `a093aa2` | feat(recipes-management): edit the sale price and show the profit per portion | US23 · T-US23-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | feature/earnings-dashboard | `3e735f8` | feat(i18n): add the earnings and sale price texts | US23 · T-US23-3 (Jesús) | 30/11/2026 |
+| stockia-webapp | develop | `5b09333` | Merge pull request #44 from upc-pre-202602-1ASI0729-7747-databit/feature/earnings-dashboard | Integración de `feature/earnings-dashboard` (PR #44) (Jesús) | 30/11/2026 |
+| stockia-webapp | fix/e2e-earnings-and-plans | `673a1a3` | test(e2e): check the earnings card and pay the iot completo plan | TS10, TS19 · T-TS10-1, T-TS19-1 (Aldo) | 30/11/2026 |
+| stockia-webapp | develop | `88e13c7` | Merge pull request #46 from upc-pre-202602-1ASI0729-7747-databit/fix/e2e-earnings-and-plans | Integración de `fix/e2e-earnings-and-plans` (PR #46) (Aldo) | 30/11/2026 |
+| stockia-webapp | main | `7d49fb1` | Merge pull request #45 from upc-pre-202602-1ASI0729-7747-databit/develop | Publicación de la versión 1.1.0: `develop` en `main` (PR #45) · TS19 · T-TS19-2 (Aldo) | 30/11/2026 |
+
+**Repositorio de la Landing Page (`stockia-website`)**
+
+*Los videos se integraron el 14/11/2026, al cierre de la entrega anterior, y se publicaron con la Landing Page de este Sprint.*
+
+| **Repository** | **Branch** | **Commit Id** | **Commit Message** | **Commit Message Body** | **Committed on (Date)** |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| stockia-website | feature/videos-about | `0e3db92` | feat(about the product):embed product demo video in landing page | TS18 · T-TS18-3 (Carla) | 14/11/2026 |
+| stockia-website | feature/videos-about | `a97d911` | feat(about the team):embed team introduction video in about page | TS18 · T-TS18-3 (Carla) | 14/11/2026 |
+| stockia-website | develop | `6a2726f` | Merge pull request #8 from upc-pre-202602-1ASI0729-7747-databit/feature/videos-about | Integración de `feature/videos-about` (PR #8) (Carla) | 14/11/2026 |
+| stockia-website | main | `7e765a5` | Merge pull request #9 from upc-pre-202602-1ASI0729-7747-databit/develop | Publicación de los videos: `develop` en `main` (PR #9) (Leyla) | 15/11/2026 |
+| stockia-website | feature/webapp-links | `5c5d66a` | feat(brand): add the StockIA logo as an png  asset | TS18 · T-TS18-1 (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `4c0276b` | style(layout): replace the logo placeholder and add the mobile menu and web app button styles | TS18 · T-TS18-1 (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `b70ad19` | feat(navbar): add the mobile menu toggle | TS18 · T-TS18-1 (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `59893f3` | feat(i18n): add the sign-in, sign-up, menu and plan sign-in labels | TS18 · T-TS18-2 (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `b3e4dd9` | feat(home): link the navbar, hero, banner and footer to the web application | TS18 · T-TS18-2 (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `115e496` | feat(features): link the navbar, banner and footer to the web application | TS18 · T-TS18-2 (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `cc37cc5` | feat(about): link the navbar, banner and footer to the web application | TS18 · T-TS18-2 (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `71f510a` | feat(pricing): add plan buttons that open the web application sign-up with the chosen plan | TS18 · T-TS18-2 (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `9477e03` | feat(home): link the navbar, hero, banner and footer to the web application | TS18 · T-TS18-1, T-TS18-2 (logo sin el nombre repetido) (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `2cccfe4` | feat(features): link the navbar, banner and footer to the web application | TS18 · T-TS18-1, T-TS18-2 (logo sin el nombre repetido) (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `eb2bebc` | feat(pricing): add plan buttons that open the web application sign-up with the chosen plan | TS18 · T-TS18-1, T-TS18-2 (logo sin el nombre repetido) (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `b7b06b1` | feat(about): link the navbar, banner and footer to the web application | TS18 · T-TS18-1, T-TS18-2 (logo sin el nombre repetido) (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `5f46662` | style(layout): add the logo image, mobile menu and web app button styles | TS18 · T-TS18-1 (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `89975cc` | feat(navbar): add the mobile menu toggle | TS18 · T-TS18-1 (Aldo) | 29/11/2026 |
+| stockia-website | feature/webapp-links | `b45a738` | feat(i18n): add the sign-in, sign-up, menu and plan sign-in labels | TS18 · T-TS18-2 (Aldo) | 29/11/2026 |
+| stockia-website | develop | `4462c4d` | Merge pull request #10 from upc-pre-202602-1ASI0729-7747-databit/feature/webapp-links | Integración de `feature/webapp-links` (PR #10) (Aldo) | 29/11/2026 |
+| stockia-website | main | `06f77d2` | Merge pull request #11 from upc-pre-202602-1ASI0729-7747-databit/develop | Publicación de la Landing Page conectada: `develop` en `main` (PR #11) · TS18 (Aldo) | 29/11/2026 |
+
+**Repositorio del informe (`stockia-report`)**
+
+*Las filas con `xxxxxxx` se completan con el hash real después de cada commit (`git log --oneline`).*
+
+| **Repository** | **Branch** | **Commit Id** | **Commit Message** | **Commit Message Body** | **Committed on (Date)** |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| stockia-report | feature/student-outcome-leyla | `fd907c0` | docs(logs): add TB2 section in report log | Registro de versiones del informe para la entrega (Leyla) | 30/11/2026 |
+| stockia-report | feature/student-outcome-leyla | `e468cba` | docs(outcome): add TB2 Leyla's outcome | Student Outcome de Leyla (Leyla) | 30/11/2026 |
+| stockia-report | develop | `8736a02` | Merge pull request #91 from upc-pre-202602-1ASI0729-7747-databit/feature/student-outcome-leyla | Integración de `feature/student-outcome-leyla` (PR #91) (Leyla) | 30/11/2026 |
+| stockia-report | feature/sprint-4 | `xxxxxxx` | docs(user-stories): add US23, US24, US25 and TS15 to TS19 | Historias y Technical Stories del Sprint 4 en el Capítulo III (Aldo) | 01/12/2026 |
+| stockia-report | feature/sprint-4 | `xxxxxxx` | docs(product-backlog): add the sprint 4 items | Ítems 46 a 53 del Product Backlog (Aldo) | 01/12/2026 |
+| stockia-report | feature/sprint-4 | `xxxxxxx` | docs(sprint-4): add sprint planning 4 | 5.2.4 y 5.2.4.1 (Aldo) | 01/12/2026 |
+| stockia-report | feature/sprint-4 | `xxxxxxx` | docs(sprint-4): add aspect leaders and collaborators for sprint 4 | 5.2.4.2 (Aldo) | 01/12/2026 |
+| stockia-report | feature/sprint-4 | `xxxxxxx` | docs(sprint-4): add sprint backlog 4 | 5.2.4.3 (Aldo) | 01/12/2026 |
+| stockia-report | feature/sprint-4 | `xxxxxxx` | docs(sprint-4): add development evidence for sprint review 4 | 5.2.4.4 (Aldo) | 01/12/2026 |
+| stockia-report | feature/sprint-4-evidence | `xxxxxxx` | docs(assets): add the sprint 4 execution and swagger screenshots | Imágenes `s4-exec-*` y `s4-swagger-*` (Carla) | 01/12/2026 |
+| stockia-report | feature/sprint-4-evidence | `xxxxxxx` | docs(sprint-4): add execution evidence for sprint review 4 | 5.2.4.5 (Carla) | 01/12/2026 |
+| stockia-report | feature/sprint-4-evidence | `xxxxxxx` | docs(sprint-4): add services documentation evidence for sprint 4 | 5.2.4.6 (Carla) | 01/12/2026 |
+| stockia-report | feature/sprint-4-deployment | `xxxxxxx` | docs(assets): add the sprint 4 deployment and collaboration screenshots | Imágenes `s4-deploy-*`, `s4-jira-*`, `s4-contributors-*` y `s4-network-*` (Ronal) | 01/12/2026 |
+| stockia-report | feature/sprint-4-deployment | `xxxxxxx` | docs(sprint-4): add software deployment evidence for sprint review 4 | 5.2.4.7 (Ronal) | 01/12/2026 |
+| stockia-report | feature/sprint-4-deployment | `xxxxxxx` | docs(sprint-4): add team collaboration insights during sprint 4 | 5.2.4.8 (Ronal) | 01/12/2026 |
+| stockia-report | feature/sprint-4-deployment | `xxxxxxx` | docs(content-table): add sprint 4 to the table of contents | Índice del Capítulo V (Ronal) | 01/12/2026 |
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+En el Sprint 4 se publicó la versión 1.1.0 de StockIA. Las capturas corresponden a la Landing Page (https://stockia-website.vercel.app/), la Web Application (https://stockia-webapp.vercel.app/) y el RESTful API (https://stockia-platform-api-ycil.onrender.com/swagger-ui.html) en producción, y muestran cada flujo con la User Story que lo respalda.
+
+**1. Landing Page conectada a la Web Application (TS18):** logo final, botones de Iniciar sesión y Crear cuenta, menú móvil y un botón por plan que abre el registro con el plan elegido.
+
+<p align="center"><img alt="Home de la Landing Page" src="assets/img/chapter-05/s4-exec-01-landing-home.png" width="800" /><br/><i>Figura: Home con el logo final y los accesos a la Web Application (TS18)</i></p>
+
+<p align="center"><img alt="Menú móvil" src="assets/img/chapter-05/s4-exec-02-landing-mobile-menu.png" width="320" /><br/><i>Figura: menú móvil con Iniciar sesión y Crear cuenta (TS18)</i></p>
+
+<p align="center"><img alt="Planes de la Landing Page" src="assets/img/chapter-05/s4-exec-03-landing-pricing.png" width="800" /><br/><i>Figura: botón de cada plan hacia el registro en la Web Application (TS18)</i></p>
+
+<p align="center"><img alt="Registro con plan elegido" src="assets/img/chapter-05/s4-exec-04-sign-up-plan.png" width="800" /><br/><i>Figura: registro abierto desde el plan Profesional de la Landing Page (US19, TS18)</i></p>
+
+
+**Alcance implementado por escenario**
+
+| **Ítem** | **Escenarios implementados en el Sprint 4** | **Escenarios que quedan para Sprints siguientes** |
+| :--- | :--- | :--- |
+| US19 | Límites de usuarios, insumos e IA por plan en el API y la Web Application; plan elegido desde la Landing Page; datos de pago protegidos | Renovación automática programada |
+| US22 | Pago aprobado con Stripe Checkout en modo de prueba, pago cancelado o no confirmado y datos de tarjeta fuera de StockIA | Cobro en modo real (live) y webhooks de Stripe |
+| US23 | Ganancias por periodo, comparación con el periodo anterior y precio estimado cuando falta el precio de venta | — |
+| US24 | Recomendaciones según el clima de hoy, insumos a revisar y bloqueo en el plan Esencial | — |
+| US25 | Pronóstico de 1, 7 o 30 días con rezagos recursivos y climatología después del día 16, y periodo inválido | — |
+| TS18 | Botones a la Web Application, logo final y menú móvil | — |
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+En el Sprint 4 se agregaron y ampliaron endpoints del RESTful API, documentados con OpenAPI (springdoc) igual que en el Sprint 3: prefijo `/api/v1`, encabezado `Authorization: Bearer {token}` y errores RFC 9457 con `title` estable y `detail` en inglés o español según `Accept-Language`. Los errores nuevos son `PlanLimitReached` (409), `PlanUpgradeRequired` (403), `CheckoutRequired` (409), `CheckoutNotPaid` (402), `PaymentProviderUnavailable` (502) e `InvalidPeriod` (400).
+
+* **Repositorio del RESTful API:** https://github.com/upc-pre-202602-1ASI0729-7747-databit/stockia-platform-api
+* **URL del API desplegado:** https://stockia-platform-api-ycil.onrender.com/api/v1
+* **URL de Swagger UI:** https://stockia-platform-api-ycil.onrender.com/swagger-ui/index.html
+* **Documento OpenAPI:** https://stockia-platform-api-ycil.onrender.com/v3/api-docs
+
+**Subscription & Payments (Leyla) — US19, US22**
+
+| **Endpoint** | **Verbo** | **Parámetros** | **Response de muestra** | **Commit** | **US** |
+| :--- | :---: | :--- | :--- | :---: | :---: |
+| `/api/v1/subscriptions/current/limits` | GET | — | `200 OK` con `planName`, `maxUsers`, `maxSupplies` (`null` = ilimitado), `demandForecast` e `iotSensors`. | `6918f1e` | US19 |
+| `/api/v1/subscriptions/stripe-checkout` | POST | Body: `planId` | `200 OK` con `sessionId` y `url` de la página de pago de Stripe; `502 PaymentProviderUnavailable` si Stripe no responde. | `6918f1e` | US22 |
+| `/api/v1/subscriptions/stripe-checkout/{sessionId}/confirmation` | POST | Path: `sessionId` | `200 OK` con la suscripción activa y su nueva fecha de renovación; `402 CheckoutNotPaid` si Stripe no reporta la sesión como pagada o es de otro restaurante. | `6918f1e` | US22 |
+| `/api/v1/subscriptions` | POST | Body: `planId`, `paymentMethod` | Con Stripe activo, `409 CheckoutRequired` si se intenta activar un plan de pago con `STRIPE` sin pasar por el checkout. | `ceb8ec0` | US22 |
+| `/api/v1/users` (IAM) | POST | Body: igual que en el Sprint 3 | `409 PlanLimitReached` cuando el equipo ya tiene los usuarios del plan. | `ece7ab6` | US19 |
+| `/api/v1/inventory-items` (Stock Management) | POST | Body: igual que en el Sprint 3 | `409 PlanLimitReached` cuando un insumo nuevo supera los 50 del plan Esencial. | `40923a2` | US19 |
+
+<p align="center"><img alt="Swagger Subscription" src="assets/img/chapter-05/s4-swagger-01-subscription.png" width="800" /><br/><i>Figura: OpenAPI de Subscription & Payments con los endpoints de Stripe y límites</i></p>
+
+**ML & Recommendations (Leyla) — US24, US25**
+
+| **Endpoint** | **Verbo** | **Parámetros** | **Response de muestra** | **Commit** | **US** |
+| :--- | :---: | :--- | :--- | :---: | :---: |
+| `/api/v1/demand-forecasts` | POST | Body opcional: `period` (`DAY`, `WEEK` o `MONTH`) | `201 Created` con el pronóstico de 1, 7 o 30 días (`dataPoints` por día con las unidades por plato, `tempMaxC` y `precipitationMm`); `400 InvalidPeriod`; `403 PlanUpgradeRequired` en el plan Esencial. | `529fee0` | US25 |
+| `/api/v1/weather-recommendations/today` | GET | — | `200 OK` con `condition`, `tempMaxC`, `usualTempMaxC`, `precipitationMm` y `recommendations` (`dishName`, `profile`, `action`, `expectedUnits`, `usualUnits`, `changePercent`, `reason`, `suppliesToCheck`); `403 PlanUpgradeRequired` en el plan Esencial. | `529fee0` | US24 |
+
+<p align="center"><img alt="Swagger ML" src="assets/img/chapter-05/s4-swagger-02-ml.png" width="800" /><br/><i>Figura: OpenAPI de ML & Recommendations con el periodo y el clima de hoy</i></p>
+
+**Analytics & Dashboard y Recipes Management (Leyla) — US23**
+
+| **Endpoint** | **Verbo** | **Parámetros** | **Response de muestra** | **Commit** | **US** |
+| :--- | :---: | :--- | :--- | :---: | :---: |
+| `/api/v1/dashboard/earnings` | GET | Query: `period` (`DAY`, `WEEK` o `MONTH`; `WEEK` por defecto) | `200 OK` con `revenue`, `cost`, `profit`, `marginPercent`, `profitChangePercent`, `estimatedPrices`, `series` por día y `topDishes`; `400 InvalidPeriod`. Solo Administrador. | `9a8e37a` | US23 |
+| `/api/v1/recipes` | POST / PUT | Body: `dishName`, `ingredients`, `salePrice` | `201 Created` o `200 OK` con la receta, su costo (`price`) y su precio de venta (`salePrice`). | `c19863a` | US23 |
+
+<p align="center"><img alt="Swagger Dashboard" src="assets/img/chapter-05/s4-swagger-03-dashboard.png" width="800" /><br/><i>Figura: OpenAPI de Analytics & Dashboard con las ganancias</i></p>
+
+<p align="center"><img alt="Swagger Recipes" src="assets/img/chapter-05/s4-swagger-04-recipes.png" width="800" /><br/><i>Figura: OpenAPI de Recipes Management con el precio de venta</i></p>
+
+**Ejemplos de interacción**
+
+Recomendaciones por clima de un restaurante con el plan Esencial (US24), con mensaje en español:
+
+```http
+GET https://stockia-platform-api-ycil.onrender.com/api/v1/weather-recommendations/today
+Authorization: Bearer {token}
+Accept-Language: es
+```
+
+```json
+{
+    "type": "https://httpstatuses.com/403",
+    "title": "PlanUpgradeRequired",
+    "status": 403,
+    "detail": "El plan Esencial no incluye la predicción de demanda con IA. Mejora a Profesional o IoT Completo.",
+    "instance": "/api/v1/weather-recommendations/today"
+}
+```
+
+Inicio del pago del plan Profesional (US22):
+
+```http
+POST https://stockia-platform-api-ycil.onrender.com/api/v1/subscriptions/stripe-checkout
+Authorization: Bearer {token}
+Content-Type: application/json
+
+{
+  "planId": 2
+}
+```
+
+```json
+{
+    "sessionId": "cs_test_…",
+    "url": "https://checkout.stripe.com/c/pay/cs_test_…"
+}
+```
+
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+En el Sprint 4 se publicó la versión 1.1.0 del RESTful API en Render y de la Web Application en Vercel, y la nueva versión de la Landing Page en Vercel. La base de datos MySQL en AWS no necesitó una migración manual: Hibernate agregó la columna `recipes.sale_price` al arrancar la nueva versión.
+
+<p align="center"><img alt="Integración continua del API" src="assets/img/chapter-05/s4-deploy-ci-api.png" width="800" /><br/><i>Figura: integración continua del API en verde antes del paso a main</i></p>
+
+<p align="center"><img alt="Integración continua de la Web Application" src="assets/img/chapter-05/s4-deploy-ci-webapp.png" width="800" /><br/><i>Figura: build, pruebas y prueba de punta a punta de la Web Application en verde</i></p>
+
+
+**Actividades de despliegue realizadas**
+
+1. Se corrigieron los mensajes en español (UTF-8), el nombre del bean de la fachada ACL de IAM y la prueba de punta a punta, y se integraron en `develop` con el CI en verde.
+2. Se agregó el CHANGELOG de la versión 1.1.0 y se abrieron los Pull Requests `develop` → `main` del API (PR #20) y de la Web Application (PR #45).
+3. Render desplegó el API desde `main` con el perfil `prod`; se agregaron las variables `STOCKIA_PAYMENTS_PROVIDER=stripe` y `STOCKIA_STRIPE_SECRET_KEY` (clave de prueba de Stripe), sin incluirlas en el repositorio, y se verificó `STOCKIA_WEB_APP_URL` para el regreso desde Stripe.
+4. Vercel desplegó la Web Application y la Landing Page desde `main`; la Web Application no necesitó variables nuevas.
+5. Se verificaron `/api/v1/health`, los endpoints nuevos en Swagger y un pago de prueba de punta a punta con la tarjeta de prueba de Stripe.
+
+* **URL del RESTful API desplegado:** https://stockia-platform-api-ycil.onrender.com/api/v1
+* **URL de Swagger UI:** https://stockia-platform-api-ycil.onrender.com/swagger-ui.html
+* **URL de la Web Application desplegada:** https://stockia-webapp.vercel.app/
+* **URL de la Landing Page desplegada:** https://stockia-website.vercel.app/
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+**Dinámica de trabajo**
+
+En el Sprint 4 Leyla implementó en el RESTful API los cambios de Subscription & Payments, ML & Recommendations, Recipes Management y Analytics & Dashboard en tres ramas (`feature/plan-limits-and-stripe`, `feature/forecast-period-and-weather` y `feature/earnings-dashboard`), y Jesús implementó en la Web Application las pantallas de esas mismas tres ramas, con el mismo nombre, para que cada par de Pull Requests se revisara junto. Aldo conectó la Landing Page con la Web Application, corrigió la integración y publicó la versión 1.1.0; Carla insertó los videos en la Landing Page y continúa la documentación OpenAPI de los controladores; y Ronal verificó que con Stripe Checkout la plataforma no recibe ni guarda datos de tarjeta. Siguiendo la retrospectiva del Sprint 3, todos los cambios entraron por Pull Request, la prueba de punta a punta del CI se corrió contra el API de `main` y cada publicación quedó registrada en un CHANGELOG. Se registraron 5 Pull Requests en el API (#16 al #20), 5 en `stockia-webapp` (#42 al #46) y 4 en `stockia-website` (#8 al #11). Las tareas se gestionaron en Jira (proyecto SO, Sprint 4); la comunicación diaria se mantuvo por WhatsApp y las reuniones de sincronización por Google Meet.
+
+**Aporte por integrante**
+
+| **Integrante** | **GitHub** | **Aporte principal en el Sprint 4** | **Horas asignadas** | **Commits en los productos** |
+| :--- | :--- | :--- | :---: | :---: |
+| Gallardo Morales, Carla Alejandra | Carlsss28 | Videos *About the Product* y *About the Team* en la Landing Page (TS18); documentación OpenAPI de controladores (TS12, en proceso); evidencias de ejecución y de servicios en el informe | 3 | 3 (`stockia-website`) |
+| Huaman Oscco, Aldo Jesus | Jesusho22 | Landing Page conectada a la Web Application, logo y menú móvil (TS18); prueba de punta a punta (TS10); correcciones y publicación de la versión 1.1.0 (TS19); Sprint Planning, Sprint Backlog y evidencias de desarrollo en el informe | 9.5 | 25 (5 API, 3 Web App, 17 Landing) |
+| Miranda Cordova, Jesus Angel Yvan | Jesus-Miranda-678 | Web Application: pago con Stripe y límites del plan (US22, US19), ganancias y precio de venta (US23), periodo del pronóstico y clima de hoy (US25, US24) | 14.5 | 24 (`stockia-webapp`) |
+| Ortiz Laura, Leyla Alisson | Leylaa-O | RESTful API: Stripe Checkout y límites por plan (US22, US19), recomendaciones por clima y pronóstico por periodo (US24, US25), precio de venta y ganancias (US23) | 29 | 40 (39 API, 1 Landing) |
+| Toro Turpo, Ronal | Ronal345 | Protección de los datos de pago con Stripe Checkout (US19); evidencias de despliegue y de colaboración en el informe | 1.5 | 0 (aporte en `stockia-report`) |
+
+**Evidencia: tablero del Sprint 4 en Jira**
+
+<p align="center"><img alt="Tablero del Sprint 4" src="assets/img/chapter-05/s4-jira-sprint4.jpeg" width="800" /><br/><i>Artefacto: tablero del Sprint 4 en Jira</i></p>
+
+**Evidencia: Pull Requests del Sprint 4**
+
+<p align="center"><img alt="Pull Requests del API" src="assets/img/chapter-05/s4-pull-requests-backend.png" width="800" /><br/><i>Artefacto: Pull Requests #16 a #20 de stockia-platform-api</i></p>
+
+<p align="center"><img alt="Pull Requests de la Web Application" src="assets/img/chapter-05/s4-pull-requests-webapp.png" width="800" /><br/><i>Artefacto: Pull Requests #42 a #46 de stockia-webapp</i></p>
+
+**Evidencia: contribuciones por integrante**
+
+<p align="center"><img alt="Contributors del API" src="assets/img/chapter-05/s4-contributors-backend.png" width="800" /><br/><i>Artefacto: contribuciones en stockia-platform-api</i></p>
+
+<p align="center"><img alt="Contributors de la Web Application" src="assets/img/chapter-05/s4-contributors-webapp.png" width="800" /><br/><i>Artefacto: contribuciones en stockia-webapp</i></p>
+
+
+---
+
 ## 5.3. Validation Interviews
 
 ### 5.3.1. Diseño de Entrevistas
@@ -5475,7 +5971,7 @@ Datos de la entrevistada:
 * Edad: 45 años
 * Distrito: Ate
 * Timing: 0:03
-* Link: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415088_upc_edu_pe/IQBwgvp6WqTTSZNB4LZtdwO0AZG8f-7IQzZS0RVptYe3ch0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=YhceNd">Entrevista</a>
+* Link: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415088_upc_edu_pe/IQBYHPxZ6-u2RociuPNGTC1WAcUWJmiHpu8F9cYkAtLr99s?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=QciYJI">Entrevista</a>
 
 
 <p align="center"><img alt="Entrevista-LeylaOrtiz" src="assets/img/chapter-05/evidencia-entrevista-2.jpg" /></p>
@@ -5501,6 +5997,25 @@ Datos de la entrevistada:
 <p align="center"><i>Evidencia de entrevista: David </i></p>
 
 **Resumen descriptivo:** El entrevistado mostró una buena recepción hacia StockIA, resaltando principalmente lo práctico y ordenado que resulta el entorno desde el primer contacto. Señaló que la página inicial comunica de forma directa para qué sirve el sistema, permitiendo ubicar sus funciones principales sin confusiones. Además, valoró que el recorrido entre secciones sea fluido, con controles bien diferenciados y notificaciones claras que guían cada acción sin interrupciones ni demoras al operar. Como observaciones puntuales, menciono que los aspectos funcionales bastan para el uso que se le dara a la aplicacion pero que no tiene inconvenientes ni solicitudes de mejora. No obstante, aclaró que estos detalles aplicado mejoran el uso diario, pues la herramienta usa elementos visuales que facilitan y mantiene una estructura coherente. En síntesis, el usuario prioriza una experiencia ágil y fácil de entender, confirmando que conservar un flujo limpio y directo es clave para que la plataforma sea adoptada sin resistencia.
+
+**Entrevista 4:**
+<br>
+**Entrevistador(a):** Carla Alejandra Gallardo Morales
+
+Datos de la entrevistada:
+
+* Nombre: Isabel
+* Apellido: Cubillas
+* Edad: 30 años
+* Distrito: Villa Maria
+* Timing: 9:48
+* Link: <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414970_upc_edu_pe/IQA_JWHsovG3RJPyAje32fCSAdlZYmIET31GOKsnm3MD6AA?e=bZyR6jnav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D">Entrevista</a>
+
+
+<p align="center"><img alt="Entrevista-AldoHuaman" src="assets/img/chapter-05/entrevista-isa.png" /></p>
+<p align="center"><i>Evidencia de entrevista: Isabel </i></p>
+
+**Resumen descriptivo:** En la entrevista de validación, Carla Gallardo, del equipo DataBit, le presentó StockIA a Isabel, administradora de un restaurante. Primero le mostró el landing page, con la propuesta de valor, las características, el funcionamiento y los planes (prueba gratuita y planes pagados profesional o con IoT, mensuales o anuales). Luego recorrieron la web app: el dashboard, el registro de insumos en el inventario, las recetas con descuento automático por venta, el pronóstico de demanda, las alertas por WhatsApp, las recomendaciones de compra de la IA y la gestión de roles. Isabel consideró que el landing page se entiende muy bien y destacó la sección de planes porque le permite comparar el plan gratuito con los demás; mostró interés en adquirir el plan con IoT. La funcionalidad que le pareció más importante fue el control de inventario con alertas de productos por vencer o con stock bajo enviadas a WhatsApp, porque la libera de preocupaciones en su gestión como administradora. Como mejora, sugirió explicar con más claridad cómo se relacionan el clima y el modelo de machine learning en el pronóstico de demanda. En general, la entrevista validó que la propuesta es clara, útil y de interés para su segmento objetivo.
 
 ### 5.3.3. Evaluaciones según heurísticas
 **UX Heuristics & Principles Evaluation**  
@@ -5643,7 +6158,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad
 
 El video *About-the-Product* presenta **StockIA**, la plataforma web de DataBit que convierte el inventario de un restaurante en información útil para decidir qué comprar, qué preparar y cuándo actuar. En menos de dos minutos explica el problema que resolvemos, cómo funciona la solución y qué gana el restaurante al usarla.
 
-**Modelo de negocio.** StockIA se ofrece como un servicio por suscripción (SaaS) para restaurantes y cadenas de restaurantes. El administrador registra su restaurante, elige un plan y luego invita a su equipo. Desde *Settings* puede comparar planes y cambiar su suscripción en cualquier momento.
+**Modelo de negocio.** StockIA se ofrece como un servicio por suscripción (SaaS) para restaurantes. El administrador registra su restaurante, elige un plan y luego invita a su equipo. Desde *Settings* puede comparar planes y cambiar su suscripción en cualquier momento.
 
 **Estructura del video:**
 
@@ -5742,14 +6257,22 @@ El video publicado en YouTube está incrustado en la sección *About* del Landin
 * **Proceso:** el equipo corrigió las observaciones del AV1 (segmento único, User Stories alineadas a objetivos estratégicos, RNF medibles, modelo de dominio por Bounded Context) y trabajó la Web Application con ramas feature y Pull Requests en `stockia-webapp` (ver 5.2.2.4 y 5.2.2.8).
 * **Limitaciones reconocidas:** la Web Application usa una API simulada (json-server) y todavía no tiene internacionalización. Las integraciones externas (Stripe, SendGrid) quedan en el roadmap.
 
-**Recomendaciones (roadmap hacia el TB2)**
+**TB2**
 
-1. **Corregir los hallazgos de severidad 3 de la evaluación heurística:** reorganizar el dashboard priorizando los insumos vencidos o por vencer y agregar una confirmación con el detalle del efecto antes de aplicar una recomendación.
-2. **Completar la internacionalización:** traducir también los contenidos generados por el API (alertas, recomendaciones e impactos) según el idioma elegido por el usuario.
-3. **Hacer comprensible el pronóstico de demanda:** explicar en lenguaje del restaurante qué significa la confianza del modelo, diferenciar visualmente lo real de lo proyectado y mostrar el detalle por plato.
-4. **Reemplazar las integraciones simuladas por las reales:** correo con SendGrid (US21), cobro con Stripe (US22) y alertas por WhatsApp.
-5. **Ejecutar un piloto con restaurantes reales** durante al menos 4 semanas para medir el baseline y el avance de las hipótesis de 1.2.2.3 y de los criterios de éxito de 1.2.2.1, y reentrenar el modelo de pronóstico con sus ventas reales.
-6. **Revisar el segmento objetivo** con los resultados de la validación, ampliando el rango de edad de los administradores, y alinear el Lean UX Problem Statement con el alcance de un restaurante individual.
+* **Problem Statement:** en el TB2, StockIA pasó de ser una herramienta de control de inventario a un producto que el restaurante puede contratar y pagar. La versión 1.1.0 cobra los planes con Stripe Checkout, aplica a cada plan los límites publicados en la Landing Page y suma información que responde preguntas del administrador que surgieron en las entrevistas de validación: cuánto gana su restaurante por día, semana y mes (US23), qué preparar hoy según el clima (US24) y cuánto venderá en el día, la semana o el mes (US25). La Landing Page lleva al visitante a la Web Application con el plan elegido, de modo que el recorrido completo, de conocer StockIA a usarla, funciona en producción.
+* **Assumptions frente al comportamiento real del segmento:** la viabilidad del modelo por suscripción (assumption 2) cuenta ahora con el soporte técnico necesario para ponerla a prueba, porque el pago, la activación del plan y sus límites son reales; sin embargo, la disposición a pagar de los restaurantes todavía no se ha medido, porque Stripe funciona en modo de prueba. La reducción de desperdicio (user outcome 2) se ataca de forma más directa con la recomendación de preparar más o menos según el clima y con el pronóstico por periodo, pero su efecto en la operación aún no se ha comprobado con datos reales.
+* **Hypothesis Statements y criterios de éxito:** las hipótesis de 1.2.2.3 y los criterios de éxito de 1.2.2.1 se mantienen como hipótesis. El TB2 agrega una base para medirlas: las ganancias por periodo, con su comparación frente al periodo anterior, permiten registrar el margen del restaurante antes y después de usar las recomendaciones durante un piloto.
+* **Respuesta a las recomendaciones del AV2:** se cumplió el cobro con Stripe (parte de la recomendación 4, en modo de prueba) y se alineó el Lean UX Problem Statement con el alcance de un restaurante individual (parte de la recomendación 6). Las correcciones de la evaluación heurística (recomendaciones 1 a 3) se registraron como TS15, TS16 y TS17 en el Product Backlog, y el correo con SendGrid (US21), las alertas por WhatsApp y el piloto con restaurantes (recomendación 5) quedan pendientes.
+* **Proceso:** el equipo mantuvo GitFlow con Pull Requests hacia `develop` y publicaciones a `main` solo desde `develop`, con un CHANGELOG por versión y una prueba de punta a punta que valida la Web Application contra el RESTful API de `main`. Como aprendizaje, tres Pull Requests del API y tres de la Web Application se integraron con la integración continua en rojo; los errores se corrigieron antes de publicar, pero muestran la necesidad de bloquear el merge cuando el CI falla.
+* **Limitaciones reconocidas:** Stripe opera en modo de prueba y sin webhooks, por lo que la renovación de la suscripción no es automática; el plan IoT Completo se ofrece en la Landing Page, pero los sensores IoT aún no están implementados; el modelo de pronóstico sigue entrenado con datos sintéticos; las notificaciones por WhatsApp, correo y SMS siguen simuladas; y la documentación OpenAPI de los controladores (TS12) continúa en proceso.
+
+**Recomendaciones (trabajo futuro)**
+
+1. **Corregir los hallazgos de la evaluación heurística:** implementar TS15 (dashboard con lo urgente primero y accesos directos), TS16 (contenidos del API en el idioma del usuario) y TS17 (pronóstico explicado con real frente a proyectado y detalle por plato).
+2. **Completar las integraciones reales:** importación de ventas desde el punto de venta (US20), alertas críticas por correo con SendGrid (US21) y por WhatsApp, y Stripe en modo real con webhooks para la confirmación y la renovación automática de la suscripción.
+3. **Cumplir la oferta del plan IoT Completo:** implementar la lectura de sensores de cocina o retirar esa característica de la Landing Page hasta que esté disponible.
+4. **Ejecutar un piloto con restaurantes reales** durante al menos 4 semanas: medir el baseline de mermas y margen con las ganancias por periodo, validar la disposición a pagar el plan Profesional y reentrenar el modelo de pronóstico con ventas reales.
+5. **Asegurar la calidad de cada integración:** proteger `develop` y `main` para que ningún Pull Request se integre con el CI en rojo, terminar la documentación OpenAPI de los controladores (TS12) y mantener la versión del producto igual en `pom.xml`, `package.json`, Swagger y el CHANGELOG.
 
 
 # Video About-the-Team
@@ -5758,7 +6281,7 @@ El video *About-the-Team* muestra cómo trabajó el equipo **DataBit** durante e
 
 También presenta la retrospectiva: las mejoras a partir del feedback recibido (segmento objetivo unificado, user stories alineadas al negocio, requisitos no funcionales medibles y modelo de dominio por bounded context) y el siguiente reto del equipo, administrar mejor los tiempos antes de cada entrega. Al final, cada integrante cuenta en su testimonio sus aportes, logros y competencias desarrolladas.
 
-#### Pauta de secuencias de contenido (timing)
+**Pauta de secuencias de contenido (timing)**
 
 | Inicio | Contenido |
 |---|---|
@@ -5815,26 +6338,37 @@ United Nations Environment Programme. (2024). Food Waste Index Report 2024: Thin
 
 
 # Anexos
-**URL del repositorio (stockia-report):** https://github.com/upc-pre-202602-1ASI0729-7747-databit/stockia-report.git|
+**Repositorios del equipo:**
+
+**URL del repositorio (stockia-report):** https://github.com/upc-pre-202602-1ASI0729-7747-databit/stockia-report.git
 
 **URL del repositorio (stockia-website)** https://github.com/upc-pre-202602-1ASI0729-7747-databit/stockia-website
+
+**URL del Repositorio de la plataforma:** https://github.com/upc-pre-202602-1ASI0729-7747-databit/stockia-platform-api
+
+**URL del Repositorio de la webApp en Github:** https://github.com/upc-pre-202602-1ASI0729-7747-databit/stockia-webapp.git
+
+**Productos de Software:**
+
+**URL del EventStorming (Miro):** https://miro.com/app/board/uXjVHpm-h94=/?inviteKey=SG5SWGdzTFJPRXlnUXVrWGVEcnhkK01yVlErUVVta1JYbUlYb0JNbFQwOGtKQWdpdDNXNkJobVVyRUdmSDNFbmVyanlCcmQ1Q05paks4U3UwdXVoc3ExSlpnNFR4aHA4bGE2WHBxNDB1T2ZmdlpIUnM2M0QyZ2RjR2JpMllvQWhBd044SHFHaVlWYWk0d3NxeHNmeG9BPT0hdjE%3D
 
 **URL de landing page (vercel):** https://stockia-website.vercel.app/index.html
 
 **URL de webapp:** https://stockia-webapp.vercel.app/
 
-**AV1 Expo:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h067_upc_edu_pe/IQDEOleKp0hNTLzONouiVj-wARDzRNQtkhIAFRriY9p5BvY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=XhsNyB
-
-**Link del EventStorming (Miro):** https://miro.com/app/board/uXjVHpm-h94=/?inviteKey=SG5SWGdzTFJPRXlnUXVrWGVEcnhkK01yVlErUVVta1JYbUlYb0JNbFQwOGtKQWdpdDNXNkJobVVyRUdmSDNFbmVyanlCcmQ1Q05paks4U3UwdXVoc3ExSlpnNFR4aHA4bGE2WHBxNDB1T2ZmdlpIUnM2M0QyZ2RjR2JpMllvQWhBd044SHFHaVlWYWk0d3NxeHNmeG9BPT0hdjE%3D
-
-**Repositorio de la API simulada:** https://github.com/upc-pre-202602-1ASI0729-7747-databit/stockia-mock-api.git
-
-**Repositorio de la webApp en Github:** https://github.com/upc-pre-202602-1ASI0729-7747-databit/stockia-webapp.git
-
-**TB1 Expo:**  https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h067_upc_edu_pe/IQA-C8piH8qDQKzZq-JA_7PYAaJsZ0mESYc_tdA62twaH7Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=8g49nb
-
 **URL de la API simulada desplegada:** https://stockia-mock-api.onrender.com/api/v1
 
+**Videos de Expo:**
 
+**AV1 Expo:**[Ver Exposición](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h067_upc_edu_pe/IQDEOleKp0hNTLzONouiVj-wARDzRNQtkhIAFRriY9p5BvY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=XhsNyB)
 
+**TB1 Expo:** [Ver Exposición](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h067_upc_edu_pe/IQA-C8piH8qDQKzZq-JA_7PYAaJsZ0mESYc_tdA62twaH7Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=8g49nb)
 
+**AV2 Expo:** [Ver Exposición](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414970_upc_edu_pe/IQCdYQaKauWZQq-iXDc1dYH8AZ0Gbb8MX2TOkDxz59JIa4k?e=mJt4BAnav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+
+**TB2 Expo:** [Ver Exposición](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415088_upc_edu_pe/IQCClgaK7k7-QYhDOW8ffbHWAZkJi2mV8NpMLPt97a0ydPI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=JG03fO)
+
+**Videos About:**
+
+**Video About the team:** [Ver video](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414970_upc_edu_pe/IQAlKhmdPnxRQ591WwCPgqhaAWJBSwzufNG6Aiu86CqJhM8?e=expibMnav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+**Video About the product:** [Ver video](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414970_upc_edu_pe/IQDSEMFTQYGjRL6XsRuLJAd-AU_3hBanEPV7wpN_Rrp6SD4?e=SeoAWFnav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
