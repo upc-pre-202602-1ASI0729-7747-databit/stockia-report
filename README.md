@@ -5457,6 +5457,31 @@ En el Sprint 3 el equipo trabajó por Bounded Context: cada integrante implement
 
 <p align="center"><img alt="Contributors webapp" src="assets/img/chapter-05/s3-contributors-webapp.png" width="800" /><br/><i>Artefacto: contribuciones en stockia-webapp</i></p>
 
+## 5.2.4. Sprint 4
+
+El Sprint 4 se dedicó a convertir StockIA en un producto que un restaurante puede contratar y pagar, y a darle al administrador información de negocio más útil, a partir de lo aprendido en las entrevistas de validación (5.3). Se reemplazó el checkout simulado por **Stripe Checkout en modo de prueba** (US22), se aplicaron los **límites de cada plan** publicados en la Landing Page (US19), se agregaron las **ganancias por día, semana y mes** con el precio de venta de cada plato (US23), las **recomendaciones de preparación según el clima del día** (US24) y el **pronóstico de demanda para hoy, la semana o el mes** (US25), y se **conectó la Landing Page con la Web Application** (TS18). Los cambios se publicaron como la **versión 1.1.0** del RESTful API y de la Web Application (TS19). Cada integrante trabajó con ramas `feature/*` o `fix/*` y Pull Requests hacia `develop`, y todo llegó a `main` solo desde `develop` (GitFlow).
+
+**Alcance y exclusiones.** La importación de ventas desde el punto de venta (US20), el envío real de alertas críticas por correo con SendGrid (US21) y las correcciones de la evaluación heurística (TS15, TS16 y TS17) quedan priorizadas en el Product Backlog para el siguiente Sprint. Stripe funciona en **modo de prueba**: no se mueve dinero real y el API nunca recibe el número de la tarjeta. El clima sigue viniendo de un servicio real de terceros (Open-Meteo).
+
+#### 5.2.4.1. Sprint Planning 4
+
+| **Sprint #** | Sprint 4 |
+| :--- | :--- |
+| **Sprint Planning Background** | |
+| **Date** | 16/11/2026 |
+| **Time** | 11:00 am |
+| **Location** | Google Meet (virtual) |
+| **Prepared By** | Huaman Oscco, Aldo Jesus (Jesusho22) |
+| **Attendees (to planning meeting)** | Gallardo Morales, Carla Alejandra / Huaman Oscco, Aldo Jesus / Miranda Cordova, Jesus Angel Yvan / Ortiz Laura, Leyla Alisson / Toro Turpo, Ronal |
+| **Sprint 3 Review Summary** | Se presentó la versión 1.0.0 del RESTful API de StockIA en Spring Boot, con los ocho Bounded Contexts, persistencia en MySQL (AWS RDS), autenticación JWT, documentación OpenAPI y despliegue con Docker en Render, consumido por la Web Application en Vercel. Se completaron 46 de los 50 Story Points comprometidos; quedaron en proceso T-TS12-2 (anotar los controladores con OpenAPI) y T-US19-1 (protección de los datos de pago). Las entrevistas de validación y la evaluación heurística (5.3) mostraron que los administradores quieren saber cuánto gana su restaurante y qué preparar cada día, y que el pago de la suscripción y los límites de cada plan debían ser reales para que la oferta de la Landing Page tenga sentido. |
+| **Sprint 3 Retrospective Summary** | Funcionó: el trabajo por Bounded Context con una rama y un Pull Request por contexto, la integración continua con GitHub Actions y la prueba de humo contra MySQL. A mejorar: (1) dos contextos del API se integraron en `develop` sin Pull Request, por lo que todo cambio entra por PR; (2) la Web Application y el API se probaron juntos recién al final, por lo que la prueba de punta a punta del CI se corre contra el API de `main` en cada PR de la Web Application; y (3) el paso a `main` se hizo al cierre del Sprint, por lo que se agrega un CHANGELOG y una versión por publicación. |
+| **Sprint Goal & User Stories** | |
+| **Sprint 4 Goal** | **Contexto:** Con el RESTful API y la Web Application en producción, el equipo convierte StockIA en un producto que el restaurante puede contratar, pagar y usar para decidir: cuánto gana, qué preparar hoy según el clima y cuánto vender en la semana o el mes.<br><br>**Sprint Goal:**<br>*"Our focus is on turning StockIA into a product a restaurant can subscribe to and pay for, and on giving administrators clearer business information: real card payments with Stripe, limits per plan, earnings per period, preparation recommendations based on today's weather and a demand forecast for today, the week or the month, with the Landing Page connected to the Web Application. We believe it delivers to restaurant administrators a plan they can choose and pay online that defines what they can use, a clear view of how much they earn, and a daily guide of what to prepare. This will be confirmed when, in the deployed application, an administrator chooses a plan from the Landing Page, pays it in Stripe test mode, sees the earnings of the day, the week and the month, and generates the forecast for the chosen period together with today's weather recommendations."* |
+| **Sprint 4 Velocity** | 46 Story Points (completados en el Sprint 3). |
+| **Sum of Story Points** | 28 Story Points comprometidos en 9 ítems (5 US y 4 TS) |
+
+El compromiso del Sprint 4 (28 SP) es la suma de los Story Points que el Product Backlog (sección 3.3) asigna a los 9 ítems del Sprint: US22, US23, US24, US25 y US19 (que se completa con los límites por plan y la protección de los datos de pago), TS10 (verificación de la Web Application contra el API real), TS12 (que continúa con T-TS12-2), TS18 y TS19. El compromiso es menor que la velocidad porque en este Sprint el equipo también realizó las entrevistas de validación, la evaluación heurística, los videos *About the Product* y *About the Team* y la documentación del informe. Se mantiene la disponibilidad de 45 horas por integrante: las 57.5 horas planificadas en el Sprint Backlog equivalen al 26 % de la capacidad (225 horas).
+
 ## 5.3. Validation Interviews
 
 ### 5.3.1. Diseño de Entrevistas
