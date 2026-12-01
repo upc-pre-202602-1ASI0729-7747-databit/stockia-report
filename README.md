@@ -5833,14 +5833,13 @@ El video publicado en YouTube está incrustado en la sección *About* del Landin
 * **Proceso:** el equipo mantuvo GitFlow con Pull Requests hacia `develop` y publicaciones a `main` solo desde `develop`, con un CHANGELOG por versión y una prueba de punta a punta que valida la Web Application contra el RESTful API de `main`. Como aprendizaje, tres Pull Requests del API y tres de la Web Application se integraron con la integración continua en rojo; los errores se corrigieron antes de publicar, pero muestran la necesidad de bloquear el merge cuando el CI falla.
 * **Limitaciones reconocidas:** Stripe opera en modo de prueba y sin webhooks, por lo que la renovación de la suscripción no es automática; el plan IoT Completo se ofrece en la Landing Page, pero los sensores IoT aún no están implementados; el modelo de pronóstico sigue entrenado con datos sintéticos; las notificaciones por WhatsApp, correo y SMS siguen simuladas; y la documentación OpenAPI de los controladores (TS12) continúa en proceso.
 
-**Recomendaciones (roadmap hacia el TB2)**
+**Recomendaciones (trabajo futuro)**
 
-1. **Corregir los hallazgos de severidad 3 de la evaluación heurística:** reorganizar el dashboard priorizando los insumos vencidos o por vencer y agregar una confirmación con el detalle del efecto antes de aplicar una recomendación.
-2. **Completar la internacionalización:** traducir también los contenidos generados por el API (alertas, recomendaciones e impactos) según el idioma elegido por el usuario.
-3. **Hacer comprensible el pronóstico de demanda:** explicar en lenguaje del restaurante qué significa la confianza del modelo, diferenciar visualmente lo real de lo proyectado y mostrar el detalle por plato.
-4. **Reemplazar las integraciones simuladas por las reales:** correo con SendGrid (US21), cobro con Stripe (US22) y alertas por WhatsApp.
-5. **Ejecutar un piloto con restaurantes reales** durante al menos 4 semanas para medir el baseline y el avance de las hipótesis de 1.2.2.3 y de los criterios de éxito de 1.2.2.1, y reentrenar el modelo de pronóstico con sus ventas reales.
-6. **Revisar el segmento objetivo** con los resultados de la validación, ampliando el rango de edad de los administradores, y alinear el Lean UX Problem Statement con el alcance de un restaurante individual.
+1. **Corregir los hallazgos de la evaluación heurística:** implementar TS15 (dashboard con lo urgente primero y accesos directos), TS16 (contenidos del API en el idioma del usuario) y TS17 (pronóstico explicado con real frente a proyectado y detalle por plato).
+2. **Completar las integraciones reales:** importación de ventas desde el punto de venta (US20), alertas críticas por correo con SendGrid (US21) y por WhatsApp, y Stripe en modo real con webhooks para la confirmación y la renovación automática de la suscripción.
+3. **Cumplir la oferta del plan IoT Completo:** implementar la lectura de sensores de cocina o retirar esa característica de la Landing Page hasta que esté disponible.
+4. **Ejecutar un piloto con restaurantes reales** durante al menos 4 semanas: medir el baseline de mermas y margen con las ganancias por periodo, validar la disposición a pagar el plan Profesional y reentrenar el modelo de pronóstico con ventas reales.
+5. **Asegurar la calidad de cada integración:** proteger `develop` y `main` para que ningún Pull Request se integre con el CI en rojo, terminar la documentación OpenAPI de los controladores (TS12) y mantener la versión del producto igual en `pom.xml`, `package.json`, Swagger y el CHANGELOG.
 
 
 # Video About-the-Team
