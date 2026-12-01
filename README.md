@@ -5496,6 +5496,56 @@ En esta sección se presenta la **Leadership-and-Collaboration Matrix (LACX)** d
 
 > **Leyenda:** **L:** Líder del aspecto · **C:** Colaborador
 
+#### 5.2.4.3. Sprint Backlog 4
+
+**Periodo:** 16/11/2026 – 03/12/2026
+
+**Objetivo del Sprint:** Cobrar los planes con Stripe Checkout en modo de prueba y aplicar sus límites de usuarios, insumos e inteligencia artificial; mostrar las ganancias del restaurante por día, semana y mes; recomendar qué preparar según el clima de hoy; pronosticar la demanda de hoy, la semana o el mes; conectar la Landing Page con la Web Application, y publicar la versión 1.1.0 del RESTful API y de la Web Application.
+
+| **User Story Id** | **Título de la Historia** | **Task Id** | **Título de la Tarea** | **Descripción de la Tarea** | **Est. (Hrs)** | **Asignado** | **Status** |
+| :--- | :--- | :--- | :--- | :--- | :---: | :--- | :---: |
+| **US22** | Pagar la suscripción con tarjeta mediante Stripe | T-US22-1 | Integrar Stripe Checkout en modo de prueba | Crear el puerto `PaymentGateway`, `StripePaymentGateway` con la API REST de Stripe (Checkout Session de un mes del plan en soles, clave `sk_test_` solo en Render) y `SimulatedPaymentGateway` para desarrollo local y pruebas (`STOCKIA_PAYMENTS_PROVIDER`). | 4 | Leyla | Done |
+|  |  | T-US22-2 | Confirmar el pago consultando la sesión de Stripe | Crear `POST /api/v1/subscriptions/stripe-checkout/{sessionId}/confirmation`, que consulta la Checkout Session en Stripe, verifica `payment_status = paid` y que la sesión sea del restaurante del token, y recién entonces activa el plan por 30 días. | 3 | Leyla | Done |
+|  |  | T-US22-3 | Manejar el pago cancelado o no confirmado | Responder `CheckoutRequired` (409), `CheckoutNotPaid` (402) y `PaymentProviderUnavailable` (502) en inglés y español, y volver a la Web Application con `checkout=cancelled` sin cambiar el plan. | 2 | Leyla | Done |
+|  |  | T-US22-4 | Redirigir al checkout desde la Web Application | Botón **Pagar con Stripe** en Settings → Plans: pide la sesión al API, redirige a la página de pago de Stripe y, al volver con `checkout=success&session_id=…`, confirma el pago y muestra el plan activo. | 3 | Jesús | Done |
+| **US19** | Elegir o cambiar el plan de suscripción | T-US19-1 | Proteger los datos de pago | Verificar que con Stripe Checkout la plataforma no recibe ni almacena números de tarjeta: el pago se hace en la página de Stripe y StockIA guarda solo el método de pago y la referencia de la sesión. | 1.5 | Ronal | Done |
+|  |  | T-US19-8 | Limitar usuarios, insumos e inteligencia artificial según el plan | Crear `PlanLimits` (Esencial: 1 usuario, 50 insumos, sin IA; Profesional: 5 usuarios, insumos ilimitados e IA; IoT Completo: ilimitado), exponerlo a los demás contextos con la fachada ACL y verificarlo en IAM (`409 PlanLimitReached`), Stock Management (`409 PlanLimitReached`) y ML & Recommendations (`403 PlanUpgradeRequired`); exponer `GET /api/v1/subscriptions/current/limits`. | 4 | Leyla | Done |
+|  |  | T-US19-9 | Mostrar los límites del plan y el plan elegido en la Landing Page | Mostrar los avisos de límite en Roles & permissions, Inventory y Demand forecast, y abrir Settings → Plans con el plan elegido en la Landing Page marcado al registrarse con `/auth/sign-up?plan=…`. | 3 | Jesús | Done |
+| **US23** | Consultar las ganancias del restaurante por día, semana y mes | T-US23-1 | Registrar el precio de venta de cada plato | Agregar `salePrice` al aggregate `Recipe` (columna `sale_price`), a sus comandos y a los endpoints de `/api/v1/recipes`, y exponer las ventas por día y plato en la fachada ACL de Recipes Management. | 2.5 | Leyla | Done |
+|  |  | T-US23-2 | Calcular las ganancias por periodo | Crear el Earnings Calculator (ventas a precio de carta, costo de insumos, ganancia bruta, margen, comparación con el periodo anterior, ganancia por día y 5 platos con más ganancia) y `GET /api/v1/dashboard/earnings?period=DAY\|WEEK\|MONTH`. | 3.5 | Leyla | Done |
+|  |  | T-US23-3 | Mostrar las ganancias y el precio de venta en la Web Application | Reemplazar la tarjeta Ahorro semanal del dashboard por la tarjeta Ganancias (Hoy / 7 días / 30 días) y agregar el campo Precio de venta con la ganancia por porción en Recipes. | 3.5 | Jesús | Done |
+| **US24** | Recibir recomendaciones de preparación según el clima del día | T-US24-1 | Implementar el algoritmo de recomendaciones por clima | Crear `WeatherRecommendationPolicy`: efecto del modelo ONNX con el clima de hoy frente al clima usual del mes, perfil térmico del plato (WARM, COOL, NEUTRAL), ajuste de ±4 % por °C y ±10 % por lluvia, umbral de ±10 % para preparar más o menos e insumos a revisar. | 4 | Leyla | Done |
+|  |  | T-US24-2 | Exponer el clima del día y sus recomendaciones | Crear `GET /api/v1/weather-recommendations/today` con el clima de Open-Meteo, la climatología de Lima como clima usual y el stock utilizable de Stock Management. | 2.5 | Leyla | Done |
+|  |  | T-US24-3 | Mostrar el clima de hoy y qué preparar en la Web Application | Agregar la tarjeta «Clima de hoy y qué preparar» en Demand forecast con la acción, el cambio en porcentaje, el motivo traducido y los insumos a revisar de cada plato. | 3 | Jesús | Done |
+| **US25** | Elegir el periodo del pronóstico: hoy, semana o mes | T-US25-1 | Pronosticar de 1 a 31 días con rezagos recursivos | Aceptar `period` DAY, WEEK o MONTH en `POST /api/v1/demand-forecasts`, pronosticar día por día usando las proyecciones como rezagos después del día 7, Open-Meteo hasta 16 días y climatología después, y comparar las recomendaciones de menú con el periodo anterior de la misma duración. | 3.5 | Leyla | Done |
+|  |  | T-US25-2 | Elegir el periodo en la Web Application | Agregar el selector Hoy / Semana / Mes en Demand forecast y un gráfico compacto con desplazamiento horizontal para 30 días. | 2 | Jesús | Done |
+| **TS10** | Conectar la Web Application al RESTful API real | T-TS10-1 | Verificar la Web Application contra el RESTful API real con la prueba de punta a punta | Ejecutar en el CI la prueba e2e que levanta el RESTful API de `main` con datos demo y recorre la Web Application con el token JWT en cada solicitud; actualizarla para las ganancias y el pago con Stripe. | 1.5 | Aldo | Done |
+| **TS12** | Documentar el RESTful API con OpenAPI y Swagger UI | T-TS12-2 | Documentar controladores y resources | Anotar controladores y resources con resúmenes, códigos de respuesta y ejemplos de request y response. | 2 | Carla | In Progress |
+| **TS18** | Conectar la Landing Page con la Web Application | T-TS18-1 | Reemplazar el logo y agregar el menú móvil | Usar `assets/img/logo.png` en el menú, el footer y el favicon de las 4 páginas sin repetir el nombre como texto, y agregar el menú ☰ desde 1024 px. | 2.5 | Aldo | Done |
+|  |  | T-TS18-2 | Enlazar los botones y los planes a la Web Application | Enlazar Iniciar sesión, Crear cuenta y los botones de cada plan (`?plan=esencial\|profesional\|iot-completo`), el cambio de plan con sesión iniciada y Términos y Privacidad hacia `/terms`. | 2 | Aldo | Done |
+|  |  | T-TS18-3 | Insertar los videos About the Product y About the Team | Insertar el video de demostración del producto en el Home y el video de presentación del equipo en Nosotros. | 1 | Carla | Done |
+| **TS19** | Publicar la versión 1.1.0 del RESTful API y la Web Application | T-TS19-1 | Corregir la integración de la versión 1.1.0 | Guardar los mensajes en español en UTF-8, dar un nombre propio al bean `iamExternalSubscriptionService` y actualizar la prueba e2e a la tarjeta de ganancias y al pago con Stripe. | 2 | Aldo | Done |
+|  |  | T-TS19-2 | Desplegar la versión 1.1.0 en Render y Vercel | Agregar el CHANGELOG 1.1.0, abrir los Pull Requests `develop` → `main` del RESTful API y de la Web Application, verificar el despliegue automático en Render y Vercel y cargar las variables de Stripe en Render. | 1.5 | Aldo | Done |
+| **TOTAL** | | | | **Esfuerzo total estimado para el Sprint** | **57.5** | | |
+
+**Capacidad del Sprint 4**
+
+| Integrante | Disponibilidad declarada (h) | Horas asignadas | N.° de tareas | Uso de la capacidad |
+| :--- | :---: | :---: | :---: | :---: |
+| Gallardo Morales, Carla Alejandra | 45 | 3 | 2 | 7 % |
+| Huaman Oscco, Aldo Jesus | 45 | 9.5 | 5 | 21 % |
+| Miranda Cordova, Jesus Angel Yvan | 45 | 14.5 | 5 | 32 % |
+| Ortiz Laura, Leyla Alisson | 45 | 29 | 9 | 64 % |
+| Toro Turpo, Ronal | 45 | 1.5 | 1 | 3 % |
+| **Total** | **225** | **57.5** | **22** | **26 %** |
+
+ **Resumen Técnico**
+
+- **Total de horas:** 57.5 horas en 22 tareas.
+- **Distribución:** la capacidad libre se dedicó a las entrevistas de validación y la evaluación heurística (5.3), a los videos (5.4 y *About-the-Team*) y a la documentación del Sprint en el informe, que no forman parte del Sprint Backlog del producto.
+- **Story Points:** 28 comprometidos; 26 Story Points completados al 30/11/2026. T-TS12-2 (anotar controladores con OpenAPI) continúa en proceso.
+- **Entregable principal:** versión 1.1.0 del RESTful API y de la Web Application, con pago por Stripe en modo de prueba, límites por plan, ganancias por periodo, recomendaciones por clima y pronóstico de hoy, la semana o el mes, más la Landing Page conectada a la Web Application.
+
 ## 5.3. Validation Interviews
 
 ### 5.3.1. Diseño de Entrevistas
