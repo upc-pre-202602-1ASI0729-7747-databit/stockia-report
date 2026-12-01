@@ -5482,6 +5482,20 @@ El Sprint 4 se dedicó a convertir StockIA en un producto que un restaurante pue
 
 El compromiso del Sprint 4 (28 SP) es la suma de los Story Points que el Product Backlog (sección 3.3) asigna a los 9 ítems del Sprint: US22, US23, US24, US25 y US19 (que se completa con los límites por plan y la protección de los datos de pago), TS10 (verificación de la Web Application contra el API real), TS12 (que continúa con T-TS12-2), TS18 y TS19. El compromiso es menor que la velocidad porque en este Sprint el equipo también realizó las entrevistas de validación, la evaluación heurística, los videos *About the Product* y *About the Team* y la documentación del informe. Se mantiene la disponibilidad de 45 horas por integrante: las 57.5 horas planificadas en el Sprint Backlog equivalen al 26 % de la capacidad (225 horas).
 
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+En esta sección se presenta la **Leadership-and-Collaboration Matrix (LACX)** del Sprint 4. Los aspectos corresponden a los Bounded Contexts que cambiaron en este Sprint, a las dos aplicaciones de frontend y a los aspectos transversales de pagos, documentación y despliegue.
+
+| Team Member | GitHub Username | Subscription & Payments (Stripe y límites por plan) | ML & Recommendations (periodo y clima) | Analytics & Dashboard (ganancias) | Recipes Management (precio de venta) | Web Application | Landing Page | Seguridad de los datos de pago | OpenAPI y videos | Integración, pruebas y despliegue |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Ortiz Laura, Leyla Alisson | Leylaa-O | L | L | L | L | C | C | C | C | C |
+| Toro Turpo, Ronal | Ronal345 | C | C | C | C | C | C | L | C | C |
+| Huaman Oscco, Aldo Jesus | Jesusho22 | C | C | C | C | C | L | C | C | L |
+| Miranda Cordova, Jesus Angel Yvan | Jesus-Miranda-678 | C | C | C | C | L | C | C | C | C |
+| Gallardo Morales, Carla Alejandra | Carlsss28 | C | C | C | C | C | C | C | L | C |
+
+> **Leyenda:** **L:** Líder del aspecto · **C:** Colaborador
+
 ## 5.3. Validation Interviews
 
 ### 5.3.1. Diseño de Entrevistas
