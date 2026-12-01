@@ -2,23 +2,24 @@
 <img width="80" height="80" alt="logo" src="https://github.com/user-attachments/assets/246a4dfb-6dd5-4909-a472-6cdce8319986"/>
 
 Universidad Peruana de Ciencias Aplicadas
-Facultad de Ingeniería
+
 Carrera de Ingeniería de Software
+
+<br>
 
 **1ASI0729**
 
 **Desarrollo de Aplicaciones Open Source**
 
-NRC 
+NRC
 
 **7747**
 
-**Informe del AV2**
+**Informe del Trabajo Final**
 
 Docente:
-**Robles Fernández, Ivan**
 
-<br>
+**Robles Fernández, Ivan**
 
 Equipo:
 
@@ -28,12 +29,10 @@ Proyecto:
 
 **StockIA**
 
-<br>
-
 **Integrantes:**
 
-| Código | Apellidos y Nombres |
-|---|---|
+| **Código** | **Apellidos y Nombres** |
+|:---|:---|
 | U202414970 | Gallardo Morales, Carla Alejandra|
 | U20231H067 | Huaman Oscco, Aldo Jesus |
 | U202411261 | Miranda Cordova, Jesus Angel Yvan |
@@ -227,7 +226,20 @@ Los avances técnicos fueron documentados en el Capítulo V: Product Implementat
 Finalmente, se llevaron a cabo las Validation Interviews, permitiendo recopilar retroalimentación de usuarios potenciales respecto a la propuesta de valor y a los artefactos desarrollados. Los resultados obtenidos proporcionaron información relevante para identificar oportunidades de mejora, validar decisiones de diseño y orientar las siguientes iteraciones del proyecto. La gestión colaborativa continuó realizándose mediante GitHub, asegurando la trazabilidad de cambios, la coordinación del equipo y el registro cronológico de las contribuciones realizadas por cada integrante.
 ![insight-av2](assets/img/chapter-01/insight-av2.png)
 
+**Cuarta Entrega (TB2)**
+
+Durante esta última etapa, el equipo realizó diversas correcciones al informe con el objetivo de fortalecer la calidad académica y técnica del documento, incorporando mejoras de redacción, consistencia, sustentación de decisiones y presentación general. Asimismo, se desarrollaron las secciones de Conclusiones y Recomendaciones, las cuales sintetizan los principales resultados alcanzados durante el proyecto y plantean oportunidades de mejora y continuidad para futuras iteraciones.
+
+En paralelo, se ejecutaron las actividades correspondientes al Sprint 4, consolidando el desarrollo del producto mediante la implementación de nuevas funcionalidades en los distintos componentes de la solución. Se desplegó una nueva versión de la Landing Page, incorporando mejoras orientadas a la experiencia del usuario y a la comunicación de la propuesta de valor. De igual forma, se integró la plataforma de pagos Stripe con la Web Application, permitiendo establecer una base funcional para la gestión de suscripciones y servicios dentro del ecosistema de la solución.
+
+Adicionalmente, se desarrollaron nuevas funcionalidades en la Web Application y en el Web Services (Platform API), ampliando las capacidades del sistema y fortaleciendo la integración entre sus componentes. Estas mejoras permitieron consolidar una versión más completa y robusta del producto, alineada con los requerimientos funcionales y los objetivos planteados desde el inicio del proyecto.
+
+La gestión colaborativa se mantuvo a través de GitHub, herramienta que permitió coordinar el desarrollo, registrar los cambios efectuados mediante commits y asegurar la trazabilidad de las contribuciones realizadas por cada integrante. El historial de versiones y las métricas de colaboración evidencian el trabajo continuo del equipo durante la culminación del proyecto y la preparación de la entrega final.
+
+![insight-tb2](assets/img/chapter-01/insight-tb2.png)
+
 ---
+
 # Student Outcome
 
 El curso contribuye al cumplimiento del Student Outcome ABET:
