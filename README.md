@@ -525,7 +525,6 @@ del ABET – EAC - Student Outcome 3.
     - [5.3.3. Evaluaciones según heurísticas](#533-evaluaciones-según-heurísticas)
   - [5.4. Video About-the-Product](#54-video-about-the-product)
 
-- [Conclusiones](#conclusiones)
 - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
 - [Video About-the-Team](#video-about-the-team)
 - [Bibliografía](#bibliografía)
@@ -5824,6 +5823,15 @@ El video publicado en YouTube está incrustado en la sección *About* del Landin
 * **Assumptions e hipótesis:** las hipótesis de 1.2.2.3 siguen siendo hipótesis. Su baseline y su medición dependen del piloto con restaurantes, que se ejecutará cuando el RESTful API (TS09) esté desplegado. En el TB1 se validó la factibilidad técnica del flujo, no todavía el impacto en mermas.
 * **Proceso:** el equipo corrigió las observaciones del AV1 (segmento único, User Stories alineadas a objetivos estratégicos, RNF medibles, modelo de dominio por Bounded Context) y trabajó la Web Application con ramas feature y Pull Requests en `stockia-webapp` (ver 5.2.2.4 y 5.2.2.8).
 * **Limitaciones reconocidas:** la Web Application usa una API simulada (json-server) y todavía no tiene internacionalización. Las integraciones externas (Stripe, SendGrid) quedan en el roadmap.
+
+**TB2**
+
+* **Problem Statement:** en el TB2, StockIA pasó de ser una herramienta de control de inventario a un producto que el restaurante puede contratar y pagar. La versión 1.1.0 cobra los planes con Stripe Checkout, aplica a cada plan los límites publicados en la Landing Page y suma información que responde preguntas del administrador que surgieron en las entrevistas de validación: cuánto gana su restaurante por día, semana y mes (US23), qué preparar hoy según el clima (US24) y cuánto venderá en el día, la semana o el mes (US25). La Landing Page lleva al visitante a la Web Application con el plan elegido, de modo que el recorrido completo, de conocer StockIA a usarla, funciona en producción.
+* **Assumptions frente al comportamiento real del segmento:** la viabilidad del modelo por suscripción (assumption 2) cuenta ahora con el soporte técnico necesario para ponerla a prueba, porque el pago, la activación del plan y sus límites son reales; sin embargo, la disposición a pagar de los restaurantes todavía no se ha medido, porque Stripe funciona en modo de prueba. La reducción de desperdicio (user outcome 2) se ataca de forma más directa con la recomendación de preparar más o menos según el clima y con el pronóstico por periodo, pero su efecto en la operación aún no se ha comprobado con datos reales.
+* **Hypothesis Statements y criterios de éxito:** las hipótesis de 1.2.2.3 y los criterios de éxito de 1.2.2.1 se mantienen como hipótesis. El TB2 agrega una base para medirlas: las ganancias por periodo, con su comparación frente al periodo anterior, permiten registrar el margen del restaurante antes y después de usar las recomendaciones durante un piloto.
+* **Respuesta a las recomendaciones del AV2:** se cumplió el cobro con Stripe (parte de la recomendación 4, en modo de prueba) y se alineó el Lean UX Problem Statement con el alcance de un restaurante individual (parte de la recomendación 6). Las correcciones de la evaluación heurística (recomendaciones 1 a 3) se registraron como TS15, TS16 y TS17 en el Product Backlog, y el correo con SendGrid (US21), las alertas por WhatsApp y el piloto con restaurantes (recomendación 5) quedan pendientes.
+* **Proceso:** el equipo mantuvo GitFlow con Pull Requests hacia `develop` y publicaciones a `main` solo desde `develop`, con un CHANGELOG por versión y una prueba de punta a punta que valida la Web Application contra el RESTful API de `main`. Como aprendizaje, tres Pull Requests del API y tres de la Web Application se integraron con la integración continua en rojo; los errores se corrigieron antes de publicar, pero muestran la necesidad de bloquear el merge cuando el CI falla.
+* **Limitaciones reconocidas:** Stripe opera en modo de prueba y sin webhooks, por lo que la renovación de la suscripción no es automática; el plan IoT Completo se ofrece en la Landing Page, pero los sensores IoT aún no están implementados; el modelo de pronóstico sigue entrenado con datos sintéticos; las notificaciones por WhatsApp, correo y SMS siguen simuladas; y la documentación OpenAPI de los controladores (TS12) continúa en proceso.
 
 **Recomendaciones (roadmap hacia el TB2)**
 
