@@ -252,20 +252,20 @@ del ABET – EAC - Student Outcome 3.
       <td>
             <b>Gallardo Morales, Carla Alejandra</b><br>
             <u>AV1</u><br>
-            Sustenté el Ubiquitous Language y las Style Guidelines empleando un lenguaje centrado en la experiencia del usuario, comprensible tanto para audiencias técnicas como para evaluadores sin perfil de diseño. Al exponer la Information Architecture y los prototipos navegables, orientó su comunicación hacia la validación de la interfaz, utilizando wireframes y mockups como medios audiovisuales que facilitaron la comprensión de la propuesta de diseño.
+            Sustenté el Ubiquitous Language y las Style Guidelines empleando un lenguaje centrado en la experiencia del usuario, comprensible tanto para audiencias técnicas como para evaluadores sin perfil de diseño. Al exponer la Information Architecture y los prototipos navegables, orienté mi comunicación hacia la validación de la interfaz, utilizando wireframes y mockups como medios audiovisuales que facilitaron la comprensión de la propuesta de diseño.
             <br>           
             <u>TB1</u><br>
             Expuse el frontend de la aplicación web desarrollado para esta entrega, empleando un lenguaje claro y accesible que permitió a audiencias técnicas y no técnicas comprender el funcionamiento de las vistas implementadas. Al presentar las correcciones del AV1, en especial las de los diseños UX/UI, orienté la comunicación hacia la justificación de los cambios realizados, utilizando la aplicación en ejecución y los mockups actualizados como apoyo audiovisual para validar la coherencia entre el diseño y la implementación.
             <br>
             <u>AV2</u><br>
-            Durante la entrega del AV2 realicé la elaboracioón del backend de mi bounded context Suscription, además que se realiza la mejora continua del TB1, desarrollando mejoras en nuestra webapp y website. Me comuniqué de manera efectiva con la ayuda de la eleboración de los videos y entrevistas de validación y apartir de ellas realizar la mejora continua de la webapp.
+            Durante la entrega del AV2 elaboré el backend de mi bounded context Subscription & Payments, además de continuar la mejora del TB1, desarrollando mejoras en nuestra webapp y website. Me comuniqué de manera efectiva con la ayuda de la elaboración de los videos y de las entrevistas de validación, y a partir de ellas continué la mejora de la webapp.
             <br>
             <u>TB2</u><br>
-            ...
+            En el TB2 expuse los videos About the Product y About the Team, ya insertados en la Landing Page, explicando a visitantes sin perfil técnico qué problema resuelve StockIA y quiénes lo construyen. Ante los evaluadores presenté las evidencias de ejecución de la versión 1.1.0 y la documentación de los servicios nuevos del RESTful API (planes, pagos, ganancias y clima), mostrando en Swagger UI cada endpoint con su request y su response para que el equipo y el docente pudieran probarlos sin leer el código.
             <br><br>            
             <b>Huaman Oscco, Aldo Jesus</b><br>
             <u>AV1</u><br>
-            Expuse las Lean UX Hypothesis y las User Stories empleando un lenguaje accesible que permitió a audiencias generales comprender los criterios de aceptación. Al presentar el Product Backlog y el diseño de la landing page, orientó la comunicación hacia la priorización de funcionalidades y la coherencia visual del sistema, utilizando diagramas y prototipos como apoyo audiovisual.
+            Expuse las Lean UX Hypothesis y las User Stories empleando un lenguaje accesible que permitió a audiencias generales comprender los criterios de aceptación. Al presentar el Product Backlog y el diseño de la landing page, orienté la comunicación hacia la priorización de funcionalidades y la coherencia visual del sistema, utilizando diagramas y prototipos como apoyo audiovisual.
             <br>           
             <u>TB1</u><br>
             Expuse a mi equipo el método de trabajo a emplear para el entregable siguiendo la metodología Scrum para un trabajo colaborativo eficaz, empleando un lenguaje claro y accesible que permitió a audiencias técnicas y no técnicas comprender el funcionamiento de las vistas implementadas. Comuniqué eficazmente los puntos a corregir del informe anterior para seguir un trabajo escalable.
@@ -274,11 +274,11 @@ del ABET – EAC - Student Outcome 3.
             Durante esta entrega expuse el bounded context de ML & Recommendations y el despliegue de la solución, explicando el pronóstico de demanda y las recomendaciones de compra en términos de beneficios para el restaurante ante audiencias no técnicas, y detallando la arquitectura por capas, la integración con el servicio de clima Open-Meteo y el despliegue en Render, Vercel y AWS ante audiencias técnicas. Asimismo, realicé y presenté una entrevista de validación, comunicando de forma clara a la entrevistada el objetivo de la sesión y las tareas a realizar sin inducir sus respuestas.
             <br>
             <u>TB2</u><br>
-            ...
+            En el TB2 dirigí el Sprint Planning 4: expuse al equipo el Sprint Goal, el reparto de tareas y su alineación con el tablero de Jira, y coordiné la integración final con revisiones de Pull Request. Ante audiencias no técnicas expliqué el recorrido completo del cliente, desde elegir un plan en la Landing Page hasta pagarlo y usar la Web Application; ante los evaluadores detallé la publicación de la versión 1.1.0, la integración continua con la prueba de punta a punta y la configuración segura de Stripe en Render, reconociendo los errores de integración encontrados y cómo se corrigieron.
             <br><br> 
             <b>Miranda Cordova, Jesus Angel Yvan</b><br>
             <u>AV1</u><br>
-            Expuse el análisis de competidores y el Needfinding con un lenguaje claro y centrado en el usuario, diferenciando hallazgos de hipótesis. Durante la presentación del EventStorming y los diagramas C4 y UML, orientó la comunicación hacia la delimitación de bounded contexts, empleando tableros y diagramas como medios visuales que facilitaron la comprensión de la estructura técnica del sistema.
+            Expuse el análisis de competidores y el Needfinding con un lenguaje claro y centrado en el usuario, diferenciando hallazgos de hipótesis. Durante la presentación del EventStorming y los diagramas C4 y UML, orienté la comunicación hacia la delimitación de bounded contexts, empleando tableros y diagramas como medios visuales que facilitaron la comprensión de la estructura técnica del sistema.
             <br>           
             <u>TB1</u><br>
              Expuse las correcciones realizadas al AV1 en los diagramas de clases y en el análisis competitivo, empleando un lenguaje claro que permitió a audiencias técnicas y no técnicas comprender los cambios y su justificación. Al presentar el modelo de dominio, expliqué que los diagramas de clases pasaron de describir solo la estructura del Front-End a representar el dominio de cada Bounded Context, con sus Aggregate Roots, Entities, Value Objects, Domain Services, Domain Events, Repositories, invariantes y Enums, y que el material de Front-End se conservó como complemento
@@ -287,11 +287,11 @@ del ABET – EAC - Student Outcome 3.
             Durante esta entrega expuse el diseño y la ejecución de la entrevista de validación junto con su respectivo análisis, adaptando la comunicación para que los hallazgos fueran comprensibles tanto para perfiles técnicos como comerciales. Asimismo, presenté las mejoras y el desarrollo técnico implementado en los módulos del backend y frontend (Stock Management y Recipes Management), explicando la integración funcional de los componentes y respaldando la exposición con evidencias de ejecución y código para validar el cumplimiento de los objetivos del sprint.
             <br>
             <u>TB2</u><br>
-            ...
+            En el TB2 presenté las nuevas pantallas de la Web Application: el pago del plan con Stripe, los avisos de límite de cada plan, la tarjeta de ganancias del dashboard y el pronóstico por periodo con la recomendación del clima de hoy. Expliqué cada pantalla en términos del negocio del restaurante (cuánto gana, qué platos dejan más margen y qué preparar hoy) para audiencias no técnicas, y detallé ante los evaluadores cómo cada vista consume los endpoints del RESTful API desde la capa de infraestructura de su bounded context.
             <br><br> 
             <b>Ortiz Laura, Leyla Alisson</b><br>
             <u>AV1</u><br>
-            Presenté las User Stories y el Impact Mapping empleando un lenguaje accesible que articuló metas de negocio con funcionalidades técnicas. Al exponer el diseño de entrevistas y las interfaces de la aplicación web, utilizó prototipos y diagramas como apoyo audiovisual, validando con el equipo y evaluadores la experiencia de usuario. Además, explicó los lineamientos de Software Configuration Management enfocando la comunicación en la organización del trabajo colaborativo.
+            Presenté las User Stories y el Impact Mapping empleando un lenguaje accesible que articuló metas de negocio con funcionalidades técnicas. Al exponer el diseño de entrevistas y las interfaces de la aplicación web, utilicé prototipos y diagramas como apoyo audiovisual, validando con el equipo y evaluadores la experiencia de usuario. Además, expliqué los lineamientos de Software Configuration Management enfocando la comunicación en la organización del trabajo colaborativo.
             <br>           
             <u>TB1</u><br>
             Expuse las correcciones realizadas en Interviews & Needfinding, la propuesta de valor y en todo el reporte en general para mejorar la comunicación y su calidad, empleando un lenguaje claro y accesible que permitió a audiencias técnicas y no técnicas comprender los ajustes realizados. Al presentar la parte del dashboard y los alerts en el repositorio de la web app, orienté la comunicación hacia la validación del funcionamiento real de los componentes.
@@ -304,7 +304,7 @@ del ABET – EAC - Student Outcome 3.
             <br><br> 
             <b>Toro Turpo, Ronal</b><br>
             <u>AV1</u><br>
-            Presenté la descripción de la startup, los antecedentes y segmentos empleando un lenguaje accesible para audiencias no técnicas. Al exponer el EventStorming y los diagramas C4 y UML, adaptó el nivel técnico del discurso a la audiencia evaluadora, utilizando diagramas como apoyo audiovisual para validar la comprensión de la arquitectura. También explicó el diseño de base de datos enfocando cada explicación hacia el objetivo específico del artefacto expuesto.
+            Presenté la descripción de la startup, los antecedentes y segmentos empleando un lenguaje accesible para audiencias no técnicas. Al exponer el EventStorming y los diagramas C4 y UML, adapté el nivel técnico del discurso a la audiencia evaluadora, utilizando diagramas como apoyo audiovisual para validar la comprensión de la arquitectura. También expliqué el diseño de base de datos enfocando cada explicación hacia el objetivo específico del artefacto expuesto.
             <br>
             <u>TB1</u><br>
             Realicé las correcciones realizadas en el proceso de Lean UX, segmentos objetivos y arquitectura, según las observaciones. Esto ayuda a que el lector tenga una mejor idea de los usuarios; además, el Lean UX Canvas ayuda a validar el dominio del negocio.
@@ -313,7 +313,7 @@ del ABET – EAC - Student Outcome 3.
             En esta entrega expuse los avances de los módulos de registro de restaurante y de autenticación y equipo, explicando cómo el usuario crea su cuenta, inicia sesión, recupera su contraseña y administra los roles de su equipo, adaptando el nivel de detalle para audiencias técnicas y no técnicas y apoyándome en la aplicación en ejecución.
             <br>
             <u>TB2</u><br>
-            ...
+            En el TB2 expliqué con un lenguaje sencillo por qué el pago con Stripe Checkout protege al restaurante: la tarjeta se ingresa en la página de Stripe y StockIA solo guarda el método de pago y la referencia de la sesión. Además, presenté las evidencias de despliegue de la versión 1.1.0 y la dinámica de trabajo del equipo en el Sprint 4, adaptando el detalle técnico según la audiencia.
             <br><br>
         </td>
         <td>
@@ -326,7 +326,7 @@ del ABET – EAC - Student Outcome 3.
             Durante el AV2, el equipo adaptó su comunicación a dos audiencias distintas: con los usuarios del segmento objetivo, en las entrevistas de validación, utilizó un lenguaje cotidiano y tareas basadas en sus objetivos, sin términos técnicos; con los evaluadores, explicó la arquitectura del RESTful API, sus bounded contexts y el despliegue de la solución con el nivel técnico adecuado. Además, los videos About-the-Product y About-the-Team permitieron comunicar la propuesta de valor y el proceso de trabajo a visitantes del Landing Page sin perfil técnico.
             <br>
             <u>TB2</u><br>
-            ...
+            Durante el TB2, el equipo presentó el producto completo como una propuesta que un restaurante puede contratar: elegir un plan en la Landing Page, pagarlo con Stripe y usar en la Web Application las ganancias por periodo, la recomendación de qué preparar según el clima y el pronóstico de hoy, la semana o el mes. Ante usuarios y visitantes, el equipo habló en términos del negocio del restaurante (ganancia, margen, desperdicio); ante los evaluadores, explicó la arquitectura por bounded contexts, el puerto de pagos con su implementación de Stripe y el flujo de integración y despliegue continuo. El equipo también comunicó con transparencia lo que quedó pendiente y lo aprendido en el Sprint.
             <br><br>
         </td>
     </tr>
@@ -335,20 +335,20 @@ del ABET – EAC - Student Outcome 3.
       <td>
             <b>Gallardo Morales, Carla Alejandra</b><br>
             <u>AV1</u><br>
-            Redacté el Ubiquitous Language y las Style Guidelines con un lenguaje claro y centrado en la experiencia del usuario, verificando que la redacción fuera coherente con el público objetivo del informe. Documentó la Information Architecture y los prototipos con descripciones escritas que complementaban los diagramas visuales, permitiendo que lectores con diferentes perfiles comprendieran la lógica de navegación y diseño de la aplicación.
+            Redacté el Ubiquitous Language y las Style Guidelines con un lenguaje claro y centrado en la experiencia del usuario, verificando que la redacción fuera coherente con el público objetivo del informe. Documenté la Information Architecture y los prototipos con descripciones escritas que complementaban los diagramas visuales, permitiendo que lectores con diferentes perfiles comprendieran la lógica de navegación y diseño de la aplicación.
             <br>
             <u>TB1</u><br>
             Redacté las correcciones del AV1 en el informe, principalmente las referidas a los diseños UX/UI, con un lenguaje claro y estructurado, asegurando que los ajustes fueran comprensibles para lectores con distintos perfiles. Documenté mediante commits el desarrollo del frontend de la aplicación web con descripciones precisas, garantizando trazabilidad entre los diseños corregidos y las vistas implementadas. Mi redacción permitió mantener coherencia entre la documentación del informe y el estado funcional del producto.
             <br>
             <u>AV2</u><br>
-            Para el desarrollo de esta competencia lo apliqué mediante la redacción del informe, asimismo de las entrevistas de validación hice un resumen apropiado y que validé las necesidades del usuario. También producí el video about the team y about the product con las características principales de nuestro proyecto. Finalmente documenté la información necesario para cada video.
+            Desarrollé esta competencia mediante la redacción del informe, asimismo, hice un resumen de las entrevistas de validación con el que validé las necesidades del usuario. También produje los videos About the Team y About the Product con las características principales de nuestro proyecto. Finalmente, documenté la información necesaria para cada video.
             <br>
             <u>TB2</u><br>
-            ...
+            En el TB2 inserté en la Landing Page los videos About the Product y About the Team, y redacté en el informe las evidencias de ejecución (5.2.4.5) y la documentación de los servicios (5.2.4.6) del Sprint 4, describiendo cada endpoint con sus parámetros, respuestas y errores en un formato que pueden usar tanto desarrolladores como lectores no técnicos. Además, continué la anotación OpenAPI de los controladores para que la documentación de Swagger explique por sí sola cada servicio.
             <br><br>
             <b>Huaman Oscco, Aldo Jesus</b><br>
             <u>AV1</u><br>
-            Redacté las Lean UX Hypothesis y las User Stories siguiendo el formato estándar del informe, utilizando un lenguaje orientado al usuario que permitió a lectores no técnicos comprender las hipótesis y criterios de aceptación. Documentó el Product Backlog y el diseño de la landing page con descripciones escritas estructuradas, asegurando que los objetivos técnicos fueran comprensibles para diferentes rangos de audiencia. Su redacción integró coherencia entre la planificación del sprint y la implementación de la aplicación y servicios.
+            Redacté las Lean UX Hypothesis y las User Stories siguiendo el formato estándar del informe, utilizando un lenguaje orientado al usuario que permitió a lectores no técnicos comprender las hipótesis y criterios de aceptación. Documenté el Product Backlog y el diseño de la landing page con descripciones escritas estructuradas, asegurando que los objetivos técnicos fueran comprensibles para diferentes rangos de audiencia. Mi redacción integró coherencia entre la planificación del sprint y la implementación de la aplicación y servicios.
             <br>           
             <u>TB1</u><br>
             Redacté las correcciones del AV1 en el informe; me enfoqué en desarrollar y corregir lo relacionado a la parte documentaria de la metodología ágil Scrum, desde las user stories hasta los sprint, dividiendo el trabajo de manera eficaz con la metodología aplicada. Documenté mediante commits el desarrollo del Scrum para el trabajo colaborativo eficaz.
@@ -357,24 +357,24 @@ del ABET – EAC - Student Outcome 3.
             En esta entrega documenté la implementación del bounded context de ML & Recommendations (US18), la estructura base del proyecto (TS11) y los perfiles de persistencia (TS13), y registré la entrevista de validación que realicé con su resumen descriptivo. Además, redacté guías de despliegue y de flujo de trabajo con GitFlow y Conventional Commits, con rutas y comandos paso a paso, para que los integrantes del equipo pudieran integrar sus ramas y desplegar la solución de forma autónoma.
             <br>
             <u>TB2</u><br>
-            ...
+            En el TB2 redacté el Sprint Planning 4, el Sprint Backlog 4 y las evidencias de desarrollo del Sprint 4, con tablas de commits reales que el lector puede verificar en GitHub y con el mismo Sprint Goal, historias y responsables que el tablero de Jira. También agregué al Product Backlog y a las User Stories los ítems nuevos con criterios de aceptación en formato Given/When/Then, escribí el CHANGELOG de la versión 1.1.0 con Conventional Commits y preparé guías paso a paso para que cada integrante integrara y documentara su parte de forma autónoma.
             <br><br>
             <b>Miranda Cordova, Jesus Angel Yvan</b><br>
             <u>AV1</u><br>
-            Redacté el análisis de competidores y el Needfinding con un lenguaje centrado en el usuario, permitiendo que lectores sin perfil técnico comprendieran las hipótesis planteadas. Documentó el EventStorming y los diagramas C4 y UML con descripciones escritas que acompañaban cada vista del sistema, utilizando un lenguaje técnico preciso para evaluadores de ingeniería, pero comprensible para audiencias generales. Su redacción aseguró trazabilidad y coherencia entre bounded contexts y artefactos técnicos.
+            Redacté el análisis de competidores y el Needfinding con un lenguaje centrado en el usuario, permitiendo que lectores sin perfil técnico comprendieran las hipótesis planteadas. Documenté el EventStorming y los diagramas C4 y UML con descripciones escritas que acompañaban cada vista del sistema, utilizando un lenguaje técnico preciso para evaluadores de ingeniería, pero comprensible para audiencias generales. Mi redacción aseguró trazabilidad y coherencia entre bounded contexts y artefactos técnicos.
             <br>           
             <u>TB1</u><br>
-             Redacté las correcciones del AV1 correspondientes a los diagramas de clases y al análisis competitivo.En el modelo de dominio, documenté para cada Bounded Context sus agregados, entidades, objetos de valor, servicios de dominio, eventos, repositorios, enumeraciones e invariantes, separando de forma explícita el modelo de dominio de los diagramas del Front-End y manteniendo la correspondencia con el Event Storming, el C4 y la base de datos. En el análisis competitivo, reescribí el enfoque y reemplacé la afirmación de ser el "único que combina" estas capacidades por una formulación sustentada en las fuentes del análisis. Esta redacción permitió mantener la trazabilidad y la coherencia entre los artefactos técnicos y la propuesta de valor del informe.
+             Redacté las correcciones del AV1 correspondientes a los diagramas de clases y al análisis competitivo. En el modelo de dominio, documenté para cada Bounded Context sus agregados, entidades, objetos de valor, servicios de dominio, eventos, repositorios, enumeraciones e invariantes, separando de forma explícita el modelo de dominio de los diagramas del Front-End y manteniendo la correspondencia con el Event Storming, el C4 y la base de datos. En el análisis competitivo, reescribí el enfoque y reemplacé la afirmación de ser el "único que combina" estas capacidades por una formulación sustentada en las fuentes del análisis. Esta redacción permitió mantener la trazabilidad y la coherencia entre los artefactos técnicos y la propuesta de valor del informe.
             <br>
             <u>AV2</u><br>
             En esta entrega documenté la realización y el análisis de la entrevista de validación, elaboré el apartado de diseño de entrevistas y participé en la actualización y corrección integral del informe para asegurar su consistencia narrativa. Además, registré formalmente los avances técnicos y la lógica desarrollada en el backend y el frontend para los módulos de Stock Management y Recipes Management, empleando una redacción clara y estructurada que garantizó la trazabilidad entre la documentación escrita y la implementación funcional del sistema.
             <br>
             <u>TB2</u><br>
-            ...
+            En el TB2 escribí en inglés y en español todos los textos de las pantallas nuevas de la Web Application (pago, límites del plan, ganancias, periodo del pronóstico y clima de hoy), cuidando que los avisos y mensajes de error indicaran al usuario qué pasó y qué puede hacer, por ejemplo mejorar el plan. Además, registré mis avances con commits descriptivos por bounded context, lo que permitió vincular cada cambio de la interfaz con su historia de usuario en el informe.
             <br><br>
             <b>Ortiz Laura, Leyla Alisson</b><br>
             <u>AV1</u><br>
-            Redacté las User Stories y el Impact Mapping con un lenguaje claro y estructurado, articulando metas de negocio con funcionalidades técnicas. Documentó el diseño de entrevistas y las interfaces de la aplicación web con descripciones escritas que acompañaban los prototipos, permitiendo que lectores sin experiencia en diseño comprendieran la propuesta. Además, elaboró los lineamientos de Software Configuration Management con un lenguaje técnico preciso, asegurando orden y trazabilidad en el trabajo colaborativo.
+            Redacté las User Stories y el Impact Mapping con un lenguaje claro y estructurado, articulando metas de negocio con funcionalidades técnicas. Documenté el diseño de entrevistas y las interfaces de la aplicación web con descripciones escritas que acompañaban los prototipos, permitiendo que lectores sin experiencia en diseño comprendieran la propuesta. Además, elaboré los lineamientos de Software Configuration Management con un lenguaje técnico preciso, asegurando orden y trazabilidad en el trabajo colaborativo.
             <br>           
             <u>TB1</u><br>
             Redacté las correcciones de Interviews & Needfinding, la propuesta de valor siguiendo un formato técnico estructurado, asegurando que los cambios fueran comprensibles para distintos rangos de audiencia. Documenté mediante commits la implementación del dashboard y los alerts en la web app con descripciones claras garantizando trazabilidad con los objetivos del sprint. Mi escritura permitió mantener coherencia entre la documentación técnica y el estado funcional del sistema.
@@ -387,7 +387,7 @@ del ABET – EAC - Student Outcome 3.
             <br><br>
             <b>Toro Turpo, Ronal</b><br>
             <u>AV1</u><br>
-            Redacté la descripción de la startup y el análisis de antecedentes y problemática siguiendo los estándares del informe técnico, sintetizando la propuesta de valor y el contexto del sistema en un lenguaje claro y accesible. Documentó los segmentos objetivo y el EventStorming con descripciones escritas estructuradas, y elaboró los diagramas C4, UML y de base de datos con notaciones estandarizadas, garantizando que fueran comprensibles tanto para perfiles técnicos como para revisores del proyecto.
+            Redacté la descripción de la startup y el análisis de antecedentes y problemática siguiendo los estándares del informe técnico, sintetizando la propuesta de valor y el contexto del sistema en un lenguaje claro y accesible. Documenté los segmentos objetivo y el EventStorming con descripciones escritas estructuradas, y elaboré los diagramas C4, UML y de base de datos con notaciones estandarizadas, garantizando que fueran comprensibles tanto para perfiles técnicos como para revisores del proyecto.
             <br>           
             <u>TB1</u><br>
             Redacté las correcciones del Lean UX Canvas de manera que los segmentos objetivos y los business outcomes tengan más formas y evidencia de medición, y no solo estadísticas, además que en la parte de arquitectura se realizaron las correcciones con respecto a inconsistencias y mejoras en el modelo de clases y bases de datos.
@@ -396,7 +396,7 @@ del ABET – EAC - Student Outcome 3.
             En esta entrega documenté los módulos de registro de restaurante y de autenticación y equipo, describiendo sus funcionalidades principales y sus reglas de negocio, y registré los avances mediante commits descriptivos, asegurando que la documentación fuera comprensible para distintos perfiles de lector.
             <br>
             <u>TB2</u><br>
-            ...
+            En el TB2 documenté la verificación de la protección de los datos de pago con Stripe Checkout y redacté en el informe las evidencias de despliegue (5.2.4.7) y los Team Collaboration Insights del Sprint 4 (5.2.4.8), incluido el índice del capítulo, con un lenguaje claro y con evidencias verificables para distintos perfiles de lector.
             <br><br>
         </td>
         <td>
@@ -409,11 +409,12 @@ del ABET – EAC - Student Outcome 3.
             En la documentación del AV2, el equipo registró el Sprint 3 con evidencias verificables (commits, Pull Requests, capturas de Swagger y del despliegue), documentó el RESTful API con OpenAPI para que otros desarrolladores puedan consumirlo, y redactó las entrevistas de validación y la evaluación heurística con un lenguaje descriptivo y orientado a la mejora del producto. Las conclusiones y recomendaciones se actualizaron contrastando los supuestos del Lean UX con los resultados obtenidos de los usuarios.
             <br>
             <u>TB2</u><br>
-            ...
+            En la documentación del TB2, el equipo registró el Sprint 4 con evidencias verificables (commits, Pull Requests, ejecuciones de la integración continua, capturas de la Landing Page, de la Web Application y de Swagger) y mantuvo el informe alineado con el tablero de Jira en historias, responsables y Story Points. Las User Stories nuevas se redactaron con criterios de aceptación medibles, la Web Application y los mensajes del RESTful API se ofrecieron en inglés y en español, y el informe distinguió con honestidad lo implementado, lo pendiente y los errores de integración que el equipo corrigió, contrastando los resultados con los supuestos del Lean UX.
             <br><br>
         </td>
     </tr>
 </table>
+
 
 ---
 # Contenido
