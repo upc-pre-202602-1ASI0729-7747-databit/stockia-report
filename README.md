@@ -2,23 +2,24 @@
 <img width="80" height="80" alt="logo" src="https://github.com/user-attachments/assets/246a4dfb-6dd5-4909-a472-6cdce8319986"/>
 
 Universidad Peruana de Ciencias Aplicadas
-Facultad de Ingeniería
+
 Carrera de Ingeniería de Software
+
+<br>
 
 **1ASI0729**
 
 **Desarrollo de Aplicaciones Open Source**
 
-NRC 
+NRC
 
 **7747**
 
-**Informe del AV2**
+**Informe del Trabajo Final**
 
 Docente:
-**Robles Fernández, Ivan**
 
-<br>
+**Robles Fernández, Ivan**
 
 Equipo:
 
@@ -28,12 +29,10 @@ Proyecto:
 
 **StockIA**
 
-<br>
-
 **Integrantes:**
 
-| Código | Apellidos y Nombres |
-|---|---|
+| **Código** | **Apellidos y Nombres** |
+|:---|:---|
 | U202414970 | Gallardo Morales, Carla Alejandra|
 | U20231H067 | Huaman Oscco, Aldo Jesus |
 | U202411261 | Miranda Cordova, Jesus Angel Yvan |
