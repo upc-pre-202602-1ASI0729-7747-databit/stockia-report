@@ -5725,6 +5725,169 @@ En esta sección se presentan los avances de implementación del Sprint 4 median
 | stockia-report | feature/sprint-4-deployment | `xxxxxxx` | docs(sprint-4): add team collaboration insights during sprint 4 | 5.2.4.8 (Ronal) | 01/12/2026 |
 | stockia-report | feature/sprint-4-deployment | `xxxxxxx` | docs(content-table): add sprint 4 to the table of contents | Índice del Capítulo V (Ronal) | 01/12/2026 |
 
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+En el Sprint 4 se publicó la versión 1.1.0 de StockIA. Las capturas corresponden a la Landing Page (https://stockia-website.vercel.app/), la Web Application (https://stockia-webapp.vercel.app/) y el RESTful API (https://stockia-platform-api-ycil.onrender.com/swagger-ui.html) en producción, y muestran cada flujo con la User Story que lo respalda.
+
+**1. Landing Page conectada a la Web Application (TS18):** logo final, botones de Iniciar sesión y Crear cuenta, menú móvil y un botón por plan que abre el registro con el plan elegido.
+
+<p align="center"><img alt="Home de la Landing Page" src="assets/img/chapter-05/s4-exec-01-landing-home.png" width="800" /><br/><i>Figura: Home con el logo final y los accesos a la Web Application (TS18)</i></p>
+
+<p align="center"><img alt="Menú móvil" src="assets/img/chapter-05/s4-exec-02-landing-mobile-menu.png" width="320" /><br/><i>Figura: menú móvil con Iniciar sesión y Crear cuenta (TS18)</i></p>
+
+<p align="center"><img alt="Planes de la Landing Page" src="assets/img/chapter-05/s4-exec-03-landing-pricing.png" width="800" /><br/><i>Figura: botón de cada plan hacia el registro en la Web Application (TS18)</i></p>
+
+<p align="center"><img alt="Registro con plan elegido" src="assets/img/chapter-05/s4-exec-04-sign-up-plan.png" width="800" /><br/><i>Figura: registro abierto desde el plan Profesional de la Landing Page (US19, TS18)</i></p>
+
+
+**Alcance implementado por escenario**
+
+| **Ítem** | **Escenarios implementados en el Sprint 4** | **Escenarios que quedan para Sprints siguientes** |
+| :--- | :--- | :--- |
+| US19 | Límites de usuarios, insumos e IA por plan en el API y la Web Application; plan elegido desde la Landing Page; datos de pago protegidos | Renovación automática programada |
+| US22 | Pago aprobado con Stripe Checkout en modo de prueba, pago cancelado o no confirmado y datos de tarjeta fuera de StockIA | Cobro en modo real (live) y webhooks de Stripe |
+| US23 | Ganancias por periodo, comparación con el periodo anterior y precio estimado cuando falta el precio de venta | — |
+| US24 | Recomendaciones según el clima de hoy, insumos a revisar y bloqueo en el plan Esencial | — |
+| US25 | Pronóstico de 1, 7 o 30 días con rezagos recursivos y climatología después del día 16, y periodo inválido | — |
+| TS18 | Botones a la Web Application, logo final y menú móvil | — |
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+En el Sprint 4 se agregaron y ampliaron endpoints del RESTful API, documentados con OpenAPI (springdoc) igual que en el Sprint 3: prefijo `/api/v1`, encabezado `Authorization: Bearer {token}` y errores RFC 9457 con `title` estable y `detail` en inglés o español según `Accept-Language`. Los errores nuevos son `PlanLimitReached` (409), `PlanUpgradeRequired` (403), `CheckoutRequired` (409), `CheckoutNotPaid` (402), `PaymentProviderUnavailable` (502) e `InvalidPeriod` (400).
+
+* **Repositorio del RESTful API:** https://github.com/upc-pre-202602-1ASI0729-7747-databit/stockia-platform-api
+* **URL del API desplegado:** https://stockia-platform-api-ycil.onrender.com/api/v1
+* **URL de Swagger UI:** https://stockia-platform-api-ycil.onrender.com/swagger-ui/index.html
+* **Documento OpenAPI:** https://stockia-platform-api-ycil.onrender.com/v3/api-docs
+
+**Subscription & Payments (Leyla) — US19, US22**
+
+| **Endpoint** | **Verbo** | **Parámetros** | **Response de muestra** | **Commit** | **US** |
+| :--- | :---: | :--- | :--- | :---: | :---: |
+| `/api/v1/subscriptions/current/limits` | GET | — | `200 OK` con `planName`, `maxUsers`, `maxSupplies` (`null` = ilimitado), `demandForecast` e `iotSensors`. | `6918f1e` | US19 |
+| `/api/v1/subscriptions/stripe-checkout` | POST | Body: `planId` | `200 OK` con `sessionId` y `url` de la página de pago de Stripe; `502 PaymentProviderUnavailable` si Stripe no responde. | `6918f1e` | US22 |
+| `/api/v1/subscriptions/stripe-checkout/{sessionId}/confirmation` | POST | Path: `sessionId` | `200 OK` con la suscripción activa y su nueva fecha de renovación; `402 CheckoutNotPaid` si Stripe no reporta la sesión como pagada o es de otro restaurante. | `6918f1e` | US22 |
+| `/api/v1/subscriptions` | POST | Body: `planId`, `paymentMethod` | Con Stripe activo, `409 CheckoutRequired` si se intenta activar un plan de pago con `STRIPE` sin pasar por el checkout. | `ceb8ec0` | US22 |
+| `/api/v1/users` (IAM) | POST | Body: igual que en el Sprint 3 | `409 PlanLimitReached` cuando el equipo ya tiene los usuarios del plan. | `ece7ab6` | US19 |
+| `/api/v1/inventory-items` (Stock Management) | POST | Body: igual que en el Sprint 3 | `409 PlanLimitReached` cuando un insumo nuevo supera los 50 del plan Esencial. | `40923a2` | US19 |
+
+<p align="center"><img alt="Swagger Subscription" src="assets/img/chapter-05/s4-swagger-01-subscription.png" width="800" /><br/><i>Figura: OpenAPI de Subscription & Payments con los endpoints de Stripe y límites</i></p>
+
+**ML & Recommendations (Leyla) — US24, US25**
+
+| **Endpoint** | **Verbo** | **Parámetros** | **Response de muestra** | **Commit** | **US** |
+| :--- | :---: | :--- | :--- | :---: | :---: |
+| `/api/v1/demand-forecasts` | POST | Body opcional: `period` (`DAY`, `WEEK` o `MONTH`) | `201 Created` con el pronóstico de 1, 7 o 30 días (`dataPoints` por día con las unidades por plato, `tempMaxC` y `precipitationMm`); `400 InvalidPeriod`; `403 PlanUpgradeRequired` en el plan Esencial. | `529fee0` | US25 |
+| `/api/v1/weather-recommendations/today` | GET | — | `200 OK` con `condition`, `tempMaxC`, `usualTempMaxC`, `precipitationMm` y `recommendations` (`dishName`, `profile`, `action`, `expectedUnits`, `usualUnits`, `changePercent`, `reason`, `suppliesToCheck`); `403 PlanUpgradeRequired` en el plan Esencial. | `529fee0` | US24 |
+
+<p align="center"><img alt="Swagger ML" src="assets/img/chapter-05/s4-swagger-02-ml.png" width="800" /><br/><i>Figura: OpenAPI de ML & Recommendations con el periodo y el clima de hoy</i></p>
+
+**Analytics & Dashboard y Recipes Management (Leyla) — US23**
+
+| **Endpoint** | **Verbo** | **Parámetros** | **Response de muestra** | **Commit** | **US** |
+| :--- | :---: | :--- | :--- | :---: | :---: |
+| `/api/v1/dashboard/earnings` | GET | Query: `period` (`DAY`, `WEEK` o `MONTH`; `WEEK` por defecto) | `200 OK` con `revenue`, `cost`, `profit`, `marginPercent`, `profitChangePercent`, `estimatedPrices`, `series` por día y `topDishes`; `400 InvalidPeriod`. Solo Administrador. | `9a8e37a` | US23 |
+| `/api/v1/recipes` | POST / PUT | Body: `dishName`, `ingredients`, `salePrice` | `201 Created` o `200 OK` con la receta, su costo (`price`) y su precio de venta (`salePrice`). | `c19863a` | US23 |
+
+<p align="center"><img alt="Swagger Dashboard" src="assets/img/chapter-05/s4-swagger-03-dashboard.png" width="800" /><br/><i>Figura: OpenAPI de Analytics & Dashboard con las ganancias</i></p>
+
+<p align="center"><img alt="Swagger Recipes" src="assets/img/chapter-05/s4-swagger-04-recipes.png" width="800" /><br/><i>Figura: OpenAPI de Recipes Management con el precio de venta</i></p>
+
+**Ejemplos de interacción**
+
+Recomendaciones por clima de un restaurante con el plan Esencial (US24), con mensaje en español:
+
+```http
+GET https://stockia-platform-api-ycil.onrender.com/api/v1/weather-recommendations/today
+Authorization: Bearer {token}
+Accept-Language: es
+```
+
+```json
+{
+    "type": "https://httpstatuses.com/403",
+    "title": "PlanUpgradeRequired",
+    "status": 403,
+    "detail": "El plan Esencial no incluye la predicción de demanda con IA. Mejora a Profesional o IoT Completo.",
+    "instance": "/api/v1/weather-recommendations/today"
+}
+```
+
+Inicio del pago del plan Profesional (US22):
+
+```http
+POST https://stockia-platform-api-ycil.onrender.com/api/v1/subscriptions/stripe-checkout
+Authorization: Bearer {token}
+Content-Type: application/json
+
+{
+  "planId": 2
+}
+```
+
+```json
+{
+    "sessionId": "cs_test_…",
+    "url": "https://checkout.stripe.com/c/pay/cs_test_…"
+}
+```
+
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+En el Sprint 4 se publicó la versión 1.1.0 del RESTful API en Render y de la Web Application en Vercel, y la nueva versión de la Landing Page en Vercel. La base de datos MySQL en AWS no necesitó una migración manual: Hibernate agregó la columna `recipes.sale_price` al arrancar la nueva versión.
+
+<p align="center"><img alt="Integración continua del API" src="assets/img/chapter-05/s4-deploy-ci-api.png" width="800" /><br/><i>Figura: integración continua del API en verde antes del paso a main</i></p>
+
+<p align="center"><img alt="Integración continua de la Web Application" src="assets/img/chapter-05/s4-deploy-ci-webapp.png" width="800" /><br/><i>Figura: build, pruebas y prueba de punta a punta de la Web Application en verde</i></p>
+
+
+**Actividades de despliegue realizadas**
+
+1. Se corrigieron los mensajes en español (UTF-8), el nombre del bean de la fachada ACL de IAM y la prueba de punta a punta, y se integraron en `develop` con el CI en verde.
+2. Se agregó el CHANGELOG de la versión 1.1.0 y se abrieron los Pull Requests `develop` → `main` del API (PR #20) y de la Web Application (PR #45).
+3. Render desplegó el API desde `main` con el perfil `prod`; se agregaron las variables `STOCKIA_PAYMENTS_PROVIDER=stripe` y `STOCKIA_STRIPE_SECRET_KEY` (clave de prueba de Stripe), sin incluirlas en el repositorio, y se verificó `STOCKIA_WEB_APP_URL` para el regreso desde Stripe.
+4. Vercel desplegó la Web Application y la Landing Page desde `main`; la Web Application no necesitó variables nuevas.
+5. Se verificaron `/api/v1/health`, los endpoints nuevos en Swagger y un pago de prueba de punta a punta con la tarjeta de prueba de Stripe.
+
+* **URL del RESTful API desplegado:** https://stockia-platform-api-ycil.onrender.com/api/v1
+* **URL de Swagger UI:** https://stockia-platform-api-ycil.onrender.com/swagger-ui.html
+* **URL de la Web Application desplegada:** https://stockia-webapp.vercel.app/
+* **URL de la Landing Page desplegada:** https://stockia-website.vercel.app/
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+**Dinámica de trabajo**
+
+En el Sprint 4 Leyla implementó en el RESTful API los cambios de Subscription & Payments, ML & Recommendations, Recipes Management y Analytics & Dashboard en tres ramas (`feature/plan-limits-and-stripe`, `feature/forecast-period-and-weather` y `feature/earnings-dashboard`), y Jesús implementó en la Web Application las pantallas de esas mismas tres ramas, con el mismo nombre, para que cada par de Pull Requests se revisara junto. Aldo conectó la Landing Page con la Web Application, corrigió la integración y publicó la versión 1.1.0; Carla insertó los videos en la Landing Page y continúa la documentación OpenAPI de los controladores; y Ronal verificó que con Stripe Checkout la plataforma no recibe ni guarda datos de tarjeta. Siguiendo la retrospectiva del Sprint 3, todos los cambios entraron por Pull Request, la prueba de punta a punta del CI se corrió contra el API de `main` y cada publicación quedó registrada en un CHANGELOG. Se registraron 5 Pull Requests en el API (#16 al #20), 5 en `stockia-webapp` (#42 al #46) y 4 en `stockia-website` (#8 al #11). Las tareas se gestionaron en Jira (proyecto SO, Sprint 4); la comunicación diaria se mantuvo por WhatsApp y las reuniones de sincronización por Google Meet.
+
+**Aporte por integrante**
+
+| **Integrante** | **GitHub** | **Aporte principal en el Sprint 4** | **Horas asignadas** | **Commits en los productos** |
+| :--- | :--- | :--- | :---: | :---: |
+| Gallardo Morales, Carla Alejandra | Carlsss28 | Videos *About the Product* y *About the Team* en la Landing Page (TS18); documentación OpenAPI de controladores (TS12, en proceso); evidencias de ejecución y de servicios en el informe | 3 | 3 (`stockia-website`) |
+| Huaman Oscco, Aldo Jesus | Jesusho22 | Landing Page conectada a la Web Application, logo y menú móvil (TS18); prueba de punta a punta (TS10); correcciones y publicación de la versión 1.1.0 (TS19); Sprint Planning, Sprint Backlog y evidencias de desarrollo en el informe | 9.5 | 25 (5 API, 3 Web App, 17 Landing) |
+| Miranda Cordova, Jesus Angel Yvan | Jesus-Miranda-678 | Web Application: pago con Stripe y límites del plan (US22, US19), ganancias y precio de venta (US23), periodo del pronóstico y clima de hoy (US25, US24) | 14.5 | 24 (`stockia-webapp`) |
+| Ortiz Laura, Leyla Alisson | Leylaa-O | RESTful API: Stripe Checkout y límites por plan (US22, US19), recomendaciones por clima y pronóstico por periodo (US24, US25), precio de venta y ganancias (US23) | 29 | 40 (39 API, 1 Landing) |
+| Toro Turpo, Ronal | Ronal345 | Protección de los datos de pago con Stripe Checkout (US19); evidencias de despliegue y de colaboración en el informe | 1.5 | 0 (aporte en `stockia-report`) |
+
+**Evidencia: tablero del Sprint 4 en Jira**
+
+<p align="center"><img alt="Tablero del Sprint 4" src="assets/img/chapter-05/s4-jira-sprint4.jpeg" width="800" /><br/><i>Artefacto: tablero del Sprint 4 en Jira</i></p>
+
+**Evidencia: Pull Requests del Sprint 4**
+
+<p align="center"><img alt="Pull Requests del API" src="assets/img/chapter-05/s4-pull-requests-backend.png" width="800" /><br/><i>Artefacto: Pull Requests #16 a #20 de stockia-platform-api</i></p>
+
+<p align="center"><img alt="Pull Requests de la Web Application" src="assets/img/chapter-05/s4-pull-requests-webapp.png" width="800" /><br/><i>Artefacto: Pull Requests #42 a #46 de stockia-webapp</i></p>
+
+**Evidencia: contribuciones por integrante**
+
+<p align="center"><img alt="Contributors del API" src="assets/img/chapter-05/s4-contributors-backend.png" width="800" /><br/><i>Artefacto: contribuciones en stockia-platform-api</i></p>
+
+<p align="center"><img alt="Contributors de la Web Application" src="assets/img/chapter-05/s4-contributors-webapp.png" width="800" /><br/><i>Artefacto: contribuciones en stockia-webapp</i></p>
+
+
 ---
 
 ## 5.3. Validation Interviews
