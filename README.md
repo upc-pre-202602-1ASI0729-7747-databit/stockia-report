@@ -5718,27 +5718,6 @@ En el Sprint 4 se publicó la versión 1.1.0 de StockIA. Las capturas correspond
 
 <p align="center"><img alt="Registro con plan elegido" src="assets/img/chapter-05/s4-exec-04-sign-up-plan.png" width="800" /><br/><i>Figura: registro abierto desde el plan Profesional de la Landing Page (US19, TS18)</i></p>
 
-**2. Planes, límites y pago con Stripe (US19, US22):** plan actual con sus límites, pago en la página de Stripe en modo de prueba y plan activado al volver.
-
-<p align="center"><img alt="Planes y límites" src="assets/img/chapter-05/s4-exec-05-plans-limits.png" width="800" /><br/><i>Figura: Settings → Plans con el plan actual, sus límites y el botón Pagar con Stripe (US19, US22)</i></p>
-
-<p align="center"><img alt="Stripe Checkout" src="assets/img/chapter-05/s4-exec-06-stripe-checkout.png" width="800" /><br/><i>Figura: página de pago de Stripe en modo de prueba (US22)</i></p>
-
-<p align="center"><img alt="Plan activado" src="assets/img/chapter-05/s4-exec-07-plan-activated.png" width="800" /><br/><i>Figura: suscripción activada al volver de Stripe (US22)</i></p>
-
-<p align="center"><img alt="Límite del plan" src="assets/img/chapter-05/s4-exec-08-plan-limit.png" width="800" /><br/><i>Figura: aviso de límite del plan Esencial (US19)</i></p>
-
-**3. Ganancias del restaurante (US23):** precio de venta por plato y ganancias de hoy, 7 días y 30 días.
-
-<p align="center"><img alt="Precio de venta" src="assets/img/chapter-05/s4-exec-09-recipe-sale-price.png" width="800" /><br/><i>Figura: precio de venta y ganancia por porción de un plato (US23)</i></p>
-
-<p align="center"><img alt="Ganancias" src="assets/img/chapter-05/s4-exec-10-dashboard-earnings.png" width="800" /><br/><i>Figura: tarjeta de ganancias del dashboard (US23)</i></p>
-
-**4. Pronóstico por periodo y recomendaciones por clima (US24, US25):** clima de hoy frente al clima usual del mes con qué preparar más o menos, y pronóstico de 30 días.
-
-<p align="center"><img alt="Clima de hoy" src="assets/img/chapter-05/s4-exec-11-weather-recommendations.png" width="800" /><br/><i>Figura: clima de hoy y qué preparar (US24)</i></p>
-
-<p align="center"><img alt="Pronóstico del mes" src="assets/img/chapter-05/s4-exec-12-forecast-month.png" width="800" /><br/><i>Figura: pronóstico de demanda del mes (US25)</i></p>
 
 **Alcance implementado por escenario**
 
@@ -5841,11 +5820,6 @@ En el Sprint 4 se publicó la versión 1.1.0 del RESTful API en Render y de la W
 
 <p align="center"><img alt="Integración continua de la Web Application" src="assets/img/chapter-05/s4-deploy-ci-webapp.png" width="800" /><br/><i>Figura: build, pruebas y prueba de punta a punta de la Web Application en verde</i></p>
 
-<p align="center"><img alt="API en Render" src="assets/img/chapter-05/s4-deploy-render.png" width="800" /><br/><i>Figura: despliegue de la versión 1.1.0 del API en Render</i></p>
-
-<p align="center"><img alt="Web Application en Vercel" src="assets/img/chapter-05/s4-deploy-vercel.png" width="800" /><br/><i>Figura: despliegue de la versión 1.1.0 de la Web Application en Vercel</i></p>
-
-<p align="center"><img alt="Pago en Stripe" src="assets/img/chapter-05/s4-deploy-stripe-payments.png" width="800" /><br/><i>Figura: pago de prueba registrado en Stripe</i></p>
 
 **Actividades de despliegue realizadas**
 
@@ -5878,17 +5852,13 @@ En el Sprint 4 Leyla implementó en el RESTful API los cambios de Subscription &
 
 **Evidencia: tablero del Sprint 4 en Jira**
 
-<p align="center"><img alt="Tablero del Sprint 4" src="assets/img/chapter-05/s4-jira-sprint4.png" width="800" /><br/><i>Artefacto: tablero del Sprint 4 en Jira</i></p>
+<p align="center"><img alt="Tablero del Sprint 4" src="assets/img/chapter-05/s4-jira-sprint4.jpeg" width="800" /><br/><i>Artefacto: tablero del Sprint 4 en Jira</i></p>
 
 **Evidencia: Pull Requests del Sprint 4**
 
 <p align="center"><img alt="Pull Requests del API" src="assets/img/chapter-05/s4-pull-requests-backend.png" width="800" /><br/><i>Artefacto: Pull Requests #16 a #20 de stockia-platform-api</i></p>
 
 <p align="center"><img alt="Pull Requests de la Web Application" src="assets/img/chapter-05/s4-pull-requests-webapp.png" width="800" /><br/><i>Artefacto: Pull Requests #42 a #46 de stockia-webapp</i></p>
-
-**Evidencia: grafo de GitFlow**
-
-<p align="center"><img alt="Network del API" src="assets/img/chapter-05/s4-network-backend.png" width="800" /><br/><i>Artefacto: ramas del Sprint 4 integradas en develop y main en stockia-platform-api</i></p>
 
 **Evidencia: contribuciones por integrante**
 
