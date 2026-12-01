@@ -531,6 +531,15 @@ del ABET – EAC - Student Outcome 3.
       - [5.2.3.6. Services Documentation Evidence for Sprint Review](#5236-services-documentation-evidence-for-sprint-review)
       - [5.2.3.7. Software Deployment Evidence for Sprint Review](#5237-software-deployment-evidence-for-sprint-review)
       - [5.2.3.8. Team Collaboration Insights during Sprint](#5238-team-collaboration-insights-during-sprint)
+    - [5.2.4. Sprint 4](#524-sprint-4)
+      - [5.2.4.1. Sprint Planning 4](#5241-sprint-planning-4)
+      - [5.2.4.2. Aspect Leaders and Collaborators](#5242-aspect-leaders-and-collaborators)
+      - [5.2.4.3. Sprint Backlog 4](#5243-sprint-backlog-4)
+      - [5.2.4.4. Development Evidence for Sprint Review](#5244-development-evidence-for-sprint-review)
+      - [5.2.4.5. Execution Evidence for Sprint Review](#5245-execution-evidence-for-sprint-review)
+      - [5.2.4.6. Services Documentation Evidence for Sprint Review](#5246-services-documentation-evidence-for-sprint-review)
+      - [5.2.4.7. Software Deployment Evidence for Sprint Review](#5247-software-deployment-evidence-for-sprint-review)
+      - [5.2.4.8. Team Collaboration Insights during Sprint](#5248-team-collaboration-insights-during-sprint) 
   - [5.3. Validation Interviews](#53-validation-interviews)
     - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
     - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
@@ -6109,7 +6118,7 @@ El video *About-the-Team* muestra cómo trabajó el equipo **DataBit** durante e
 
 También presenta la retrospectiva: las mejoras a partir del feedback recibido (segmento objetivo unificado, user stories alineadas al negocio, requisitos no funcionales medibles y modelo de dominio por bounded context) y el siguiente reto del equipo, administrar mejor los tiempos antes de cada entrega. Al final, cada integrante cuenta en su testimonio sus aportes, logros y competencias desarrolladas.
 
-#### Pauta de secuencias de contenido (timing)
+**Pauta de secuencias de contenido (timing)**
 
 | Inicio | Contenido |
 |---|---|
@@ -6194,11 +6203,9 @@ United Nations Environment Programme. (2024). Food Waste Index Report 2024: Thin
 
 **AV2 Expo:** [Ver Exposición](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414970_upc_edu_pe/IQCdYQaKauWZQq-iXDc1dYH8AZ0Gbb8MX2TOkDxz59JIa4k?e=mJt4BAnav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
+**TB2 Expo:** [Ver Exposición](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415088_upc_edu_pe/IQCClgaK7k7-QYhDOW8ffbHWAZkJi2mV8NpMLPt97a0ydPI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=JG03fO)
+
 **Videos About:**
 
 **Video About the team:** [Ver video](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414970_upc_edu_pe/IQAlKhmdPnxRQ591WwCPgqhaAWJBSwzufNG6Aiu86CqJhM8?e=expibMnav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 **Video About the product:** [Ver video](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202414970_upc_edu_pe/IQDSEMFTQYGjRL6XsRuLJAd-AU_3hBanEPV7wpN_Rrp6SD4?e=SeoAWFnav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
-
-
-
-
